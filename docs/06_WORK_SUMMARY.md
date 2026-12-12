@@ -70,6 +70,33 @@
 - At 00:49, the scripted challenger invitation appears over the original closing artwork. The 55-second draft is silent with dialogue captions off. [Drive review checkpoint](https://drive.google.com/drive/folders/1zbcdsfFryaPf6xl6bOXfYMzMH7YKqadf)
 - The [v2 shot index](../keyframes/r02-motion-v2/shot-index.json) references v1 poses for the nine shots carried forward. Run `python scripts/render-r02-motion-v2.py` with the v1 dependencies and DejaVu Sans to rebuild the review MP4.
 
+
+## Cross-branch picture checkpoints — 13 December 2026
+
+The following notes are consolidated from the animation agents' branches; their source assets remain on those branches until integration. No picture files changed here.
+
+### Reel 03 — The Uncharted Path
+
+
+- The 55-second picture draft keeps the original Reel 03 cut points. The gold carrier and its three reply fronts arrive at the console. Pico looks up, then turns toward the separate aurora. He scans for its source, accepts the mission, checks his ground navigation, and rolls into the first bend.
+- The cyan route ends at a mapped waypoint short of the gold energy marker. The interface retains the scripted status graphics. The final four seconds hold the scripted “MISSION INITIATED / The unknown awaits.” card. The approved outro and published energy-signal flyer are pending for the release pass.
+- The [shot index](https://github.com/SithumDFernando/robogames_2027_pr_story_reels/blob/reel-03-motion-v1/keyframes/r03-motion-v1/shot-index.json) tracks the numbered portrait poses and their frame intervals. Run `python scripts/render-r03-motion.py` with Pillow, NumPy, OpenCV, DejaVu Sans, and FFmpeg to recreate the poses, shot clips, and silent 1080 × 1920 MP4 under `out/r03-motion-v1/`. [Drive review checkpoint](https://drive.google.com/drive/folders/1oeXo2XIggWj1K1hRj_MkubykgNkGbg6Q)
+
+
+### Reel 04 — The First Challenge
+
+
+- Reel 04 runs 55 seconds at 1080 × 1920 and 30 fps, with 1,650 frames, dialogue captions off, and no audio. The three-beat countdown leads to the scripted **THE CHALLENGE BEGINS** card at 00:52. The official branded outro remains pending. [Drive review checkpoint](https://drive.google.com/drive/folders/14XaYKf5gfLtOLRL73lCc91ci_p7JH47X)
+- At 00:31–00:43, Rave's boots lift, plant, and take weight across the approach and threshold. At 00:43–00:49, the fixed arena angles establish the space between the two competitors, then show Rave settling into his stance. The cut ends before combat.
+- Run `python scripts/render-r04-motion.py` with Pillow, NumPy, SciPy, DejaVu Sans, and FFmpeg to rebuild the 173 review poses, shot clips, and MP4 under `out/r04-motion-v1/`. The motion pass uses local compositing of the original artwork. [Renderer](https://github.com/SithumDFernando/robogames_2027_pr_story_reels/blob/reel-04-motion-v1/scripts/render-r04-motion.py) · [Shot index](https://github.com/SithumDFernando/robogames_2027_pr_story_reels/blob/reel-04-motion-v1/keyframes/r04-motion-v1/shot-index.json)
+
+
+## Voice production V1 — 13 December 2026
+
+All 31 unique Eleven v4 speech generations confirmed completed through individual generation lookups. Three excerpt cues still need extraction from D01 and A01. No music or SFX generated. David (Deep Documentary Narrator), Lip, Jack Smith, Tyler and approved supporting cast used. Owner approved narrator and cast. Review recordings via [ElevenLabs flow](https://elevenlabs.io/app/flows/RK5SAK0LEO0sC8ZyHFCu). The [Drive voice review folder](https://drive.google.com/drive/folders/1d40CaejddhEfHgZ1h6R7xsdCAD6aXI2n) exists; binary transfers are not verified and the upload attempt rejected the provider URL. Do not claim files are archived. See [voice inventory](../audio/v1/VOICE_INVENTORY.md).
+
+Owner feedback: Reel 01 static captions are not satisfactory; use actual speech-aligned dynamic captions in a later pass. Keep clean picture masters intact. R02/R03/R04 dialogue captions remain off. Retiming, actual audio QA, broadcast edits, stems and final branding pending.
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
