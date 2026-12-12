@@ -2,7 +2,8 @@
   "source_commit": "4a0f1dc695bd22a3f1e4999c4ab9fca2172e9e81",
   "fps": 30,
   "frame_ranges": "inclusive start, exclusive end",
-  "status": "approval pending; no generation",
+  "timing_note": "Picture frames set the cue anchors. Seconds are rounded equivalents. Speech placement and the original outro slots remain provisional.",
+  "status": "Dialogue assets verified. Speech placement, sound, music, and outro timing remain provisional.",
   "voices": [
     {
       "id": "N01",
@@ -21,8 +22,8 @@
     {
       "id": "N02",
       "reel": "R01",
-      "start_s": 15.2,
-      "end_s": 18.5,
+      "start_s": 16.433333,
+      "end_s": 20.333333,
       "speaker": "Narrator",
       "text": "But something had found their world.",
       "direction": "Lower register; a pause before “something”.",
@@ -35,8 +36,8 @@
     {
       "id": "P01",
       "reel": "R01",
-      "start_s": 19.3,
-      "end_s": 21.2,
+      "start_s": 25.266667,
+      "end_s": 27.433333,
       "speaker": "Official (Pico world)",
       "text": "Our defenses won’t hold.",
       "direction": "Controlled urgency, not shouting.",
@@ -49,8 +50,8 @@
     {
       "id": "P02",
       "reel": "R01",
-      "start_s": 21.5,
-      "end_s": 24.4,
+      "start_s": 27.633333,
+      "end_s": 30.766667,
       "speaker": "Official (Pico world, second voice)",
       "text": "Is there anyone left who can help us?",
       "direction": "Quiet desperation.",
@@ -63,8 +64,8 @@
     {
       "id": "P03",
       "reel": "R01",
-      "start_s": 25,
-      "end_s": 28.6,
+      "start_s": 32.8,
+      "end_s": 35.6,
       "speaker": "Pico",
       "text": "Perhaps… not in this universe.",
       "direction": "A thoughtful pause, then conviction.",
@@ -77,8 +78,8 @@
     {
       "id": "P04",
       "reel": "R01",
-      "start_s": 29.5,
-      "end_s": 32.2,
+      "start_s": 36.333333,
+      "end_s": 39.133333,
       "speaker": "Official (Pico world)",
       "text": "Can you reach another universe?",
       "direction": "Skeptical but hopeful.",
@@ -91,8 +92,8 @@
     {
       "id": "P05",
       "reel": "R01",
-      "start_s": 33,
-      "end_s": 36.2,
+      "start_s": 39.333333,
+      "end_s": 42.266667,
       "speaker": "Pico",
       "text": "There’s only one way to find out.",
       "direction": "Steady, quietly brave.",
@@ -105,8 +106,8 @@
     {
       "id": "D01",
       "reel": "R01",
-      "start_s": 39.6,
-      "end_s": 50.7,
+      "start_s": 46.366667,
+      "end_s": 55.666667,
       "speaker": "Pico / distress broadcast",
       "text": "To anyone receiving this transmission… our world is under threat. We are searching for a champion.",
       "direction": "Clear, earnest; slight radio treatment added separately.",
@@ -906,7 +907,7 @@
     {
       "reel": "R03",
       "id": "R03-S01-SH01",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 0,
       "end_frame": 90,
       "beat": "Animate waveform and golden pulse in edit.",
@@ -920,7 +921,7 @@
     {
       "reel": "R03",
       "id": "R03-S01-SH02",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 90,
       "end_frame": 210,
       "beat": "Subtle eye change and head turn; no new body parts.",
@@ -934,7 +935,7 @@
     {
       "reel": "R03",
       "id": "R03-S02-SH01",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 210,
       "end_frame": 330,
       "beat": "Separate window, character silhouette, mountains and aurora; gentle drifting glow.",
@@ -948,7 +949,7 @@
     {
       "reel": "R03",
       "id": "R03-S02-SH02",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 330,
       "end_frame": 450,
       "beat": "Animate aurora in restrained waves; subtle cloud drift.",
@@ -960,7 +961,7 @@
     {
       "reel": "R03",
       "id": "R03-S03-SH01",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 450,
       "end_frame": 600,
       "beat": "Animate scan sweep and marker pulse.",
@@ -975,7 +976,7 @@
     {
       "reel": "R03",
       "id": "R03-S03-SH02",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 600,
       "end_frame": 720,
       "beat": "Eye change and small nod.",
@@ -990,7 +991,7 @@
     {
       "reel": "R03",
       "id": "R03-S04-SH01",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 720,
       "end_frame": 870,
       "beat": "Animate route trace ending before marker; overlay actual wording separately.",
@@ -1004,7 +1005,7 @@
     {
       "reel": "R03",
       "id": "R03-S04-SH02",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 870,
       "end_frame": 990,
       "beat": "Tiny nod, interface slides in post.",
@@ -1018,7 +1019,7 @@
     {
       "reel": "R03",
       "id": "R03-S05-SH01",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 990,
       "end_frame": 1080,
       "beat": "Wheel rotates slightly or use alternate frame; no rotor visible.",
@@ -1030,7 +1031,7 @@
     {
       "reel": "R03",
       "id": "R03-S05-SH02",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 1080,
       "end_frame": 1170,
       "beat": "Indicator lights sequence; hand motion optional.",
@@ -1044,7 +1045,7 @@
     {
       "reel": "R03",
       "id": "R03-S05-SH03",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 1170,
       "end_frame": 1260,
       "beat": "Blink, head lift, tiny wheel movement.",
@@ -1058,7 +1059,7 @@
     {
       "reel": "R03",
       "id": "R03-S06-SH01",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 1260,
       "end_frame": 1380,
       "beat": "Slow wheel roll or short translation, background parallax.",
@@ -1072,7 +1073,7 @@
     {
       "reel": "R03",
       "id": "R03-S06-SH02",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 1380,
       "end_frame": 1530,
       "beat": "Pan/zoom out; character movement restrained; road stays fixed.",
@@ -1086,7 +1087,7 @@
     {
       "reel": "R03",
       "id": "R03-END",
-      "version": "manifest provisional",
+      "version": "r03-motion-v1",
       "start_frame": 1530,
       "end_frame": 1650,
       "beat": "Hold one readable hook, then clean cut.",
@@ -1098,7 +1099,7 @@
     {
       "reel": "R04",
       "id": "R04-S01-SH01",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 0,
       "end_frame": 120,
       "beat": "Animate fireworks and smoke separately, parallax city.",
@@ -1112,7 +1113,7 @@
     {
       "reel": "R04",
       "id": "R04-S01-SH02",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 120,
       "end_frame": 210,
       "beat": "Tiny silhouette movement or light sweeps; banners sway.",
@@ -1126,7 +1127,7 @@
     {
       "reel": "R04",
       "id": "R04-S02-SH01",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 210,
       "end_frame": 270,
       "beat": "Two still poses or small rigid motion.",
@@ -1140,7 +1141,7 @@
     {
       "reel": "R04",
       "id": "R04-S02-SH02",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 270,
       "end_frame": 330,
       "beat": "Simple step via pose cut; avoid foot morphing.",
@@ -1154,7 +1155,7 @@
     {
       "reel": "R04",
       "id": "R04-S02-SH03",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 330,
       "end_frame": 420,
       "beat": "Light sweeps, minimal movement.",
@@ -1168,7 +1169,7 @@
     {
       "reel": "R04",
       "id": "R04-S03-SH01",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 420,
       "end_frame": 570,
       "beat": "Subtle eye movement and breathing-like torso motion only; optional 3D seated render.",
@@ -1182,7 +1183,7 @@
     {
       "reel": "R04",
       "id": "R04-S03-SH02",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 570,
       "end_frame": 690,
       "beat": "Eye expression changes from thoughtful to focused.",
@@ -1196,7 +1197,7 @@
     {
       "reel": "R04",
       "id": "R04-S04-SH01",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 690,
       "end_frame": 810,
       "beat": "Use alternate poses or rigid rig; no invented fingers.",
@@ -1210,7 +1211,7 @@
     {
       "reel": "R04",
       "id": "R04-S04-SH02",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 810,
       "end_frame": 930,
       "beat": "Small weight shift and head turn; hold at name call.",
@@ -1225,7 +1226,7 @@
     {
       "reel": "R04",
       "id": "R04-S05-SH01",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 930,
       "end_frame": 1050,
       "beat": "Existing 3D walk clip if verified, otherwise two pose cuts and floor pan.",
@@ -1237,7 +1238,7 @@
     {
       "reel": "R04",
       "id": "R04-S05-SH02",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 1050,
       "end_frame": 1170,
       "beat": "Short 3D walk or layered translation with pose changes; depth push.",
@@ -1249,7 +1250,7 @@
     {
       "reel": "R04",
       "id": "R04-S05-SH03",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 1170,
       "end_frame": 1290,
       "beat": "Light bloom controlled; silhouette movement into light.",
@@ -1261,7 +1262,7 @@
     {
       "reel": "R04",
       "id": "R04-S06-SH01",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 1290,
       "end_frame": 1380,
       "beat": "Small stance adjustment only; crowd light movement.",
@@ -1275,7 +1276,7 @@
     {
       "reel": "R04",
       "id": "R04-S06-SH02",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 1380,
       "end_frame": 1470,
       "beat": "Tiny weight shift and eye focus; no attack.",
@@ -1289,7 +1290,7 @@
     {
       "reel": "R04",
       "id": "R04-S06-SH03",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 1470,
       "end_frame": 1560,
       "beat": "Hold steady, subtle reflection flicker; overlay countdown in post.",
@@ -1303,7 +1304,7 @@
     {
       "reel": "R04",
       "id": "R04-END",
-      "version": "manifest provisional",
+      "version": "r04-motion-v1",
       "start_frame": 1560,
       "end_frame": 1650,
       "beat": "Hold one readable hook, then clean cut.",

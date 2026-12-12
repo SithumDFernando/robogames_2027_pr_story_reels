@@ -1,8 +1,8 @@
 # RoboGames 2027 · Work summary
 
-## From preproduction to the first animatics
+## Creative development, visual review, and the Film Studio
 
-- Developed the series bible, screenplays for all four reels, and the shot prompt library. [Project files](../README.md#project-files)
+- Developed the series bible, screenplays for all four reels, and the shot prompt library for the Pico and Rave motion-comic story. [Project files](../README.md#production-documents)
 - Generated 58 portrait keyframes. The visual audit checked asset integrity, frame size, and continuity, then recorded shot timings, cues, and review notes in a production manifest. [Audit](../review/README.md) · [Manifest](../review/manifest.json)
 - Built the Film Studio on `film-studio-v01`. It reads the manifest for the four reel timelines, and provides playback, shot selection, an inspector, and optional draft subtitles.
 - Rendered **The Last Hope** first and shared it in Google Drive for mobile review. Rendered the remaining three reels using the same settings so the full story can be reviewed together in the project’s Animatics folder.
@@ -45,7 +45,7 @@
 ## Silent picture draft v2 · The Last Hope
 
 - Built 232 story poses and one end-card image across 18 shots, including inserts for the outpost blackout, Pico losing the return, and the tower responding to his press. The shot index records the 30 fps picture timing and each image's provenance. [Pose library and shot index](../keyframes/motion-v2/)
-- The separate 60-second picture checkpoint uses a static status card as the ending. The baseline remains the current export while this pass is in review. [Drive review checkpoint](https://drive.google.com/drive/folders/1N2y9pYGeegBMnnfDrAvbWzrjGvTp5Gd9)
+- The separate 60-second picture checkpoint uses a static status card as the ending. The original slideshow was preserved separately. [Drive review checkpoint](https://drive.google.com/drive/folders/1N2y9pYGeegBMnnfDrAvbWzrjGvTp5Gd9)
 
 ## Pico motion retakes · The Last Hope
 
@@ -84,15 +84,38 @@
 
 ## Voice production V1
 
-All 31 unique Eleven v4 speech generations confirmed completed through individual generation lookups. Three excerpt cues were pending extraction from D01 and A01. No music or SFX generated. David (Deep Documentary Narrator), Lip, Jack Smith, Tyler and approved supporting cast used. Owner approved narrator and cast. Review recordings via [ElevenLabs flow](https://elevenlabs.io/app/flows/RK5SAK0LEO0sC8ZyHFCu). At that checkpoint, the [Drive voice review folder](https://drive.google.com/drive/folders/1d40CaejddhEfHgZ1h6R7xsdCAD6aXI2n) was ready and binary transfer remained pending after the provider URL upload was rejected. See [voice inventory](../audio/v1/VOICE_INVENTORY.md).
-
-Owner feedback: Reel 01 static captions are not satisfactory; use actual speech-aligned dynamic captions in a later pass. Keep clean picture masters intact. R02/R03/R04 dialogue captions remain off. Retiming, actual audio QA, broadcast edits, stems and final branding pending.
+The owner approved David — Deep Documentary Narrator — with Lip, Jack Smith, Tyler, and the supporting cast. The team confirmed all 31 unique Eleven v4 takes in the Creative canvas. Speech production covered the original distress and reply masters and left the three broadcast excerpts for editing. [ElevenLabs flow](https://elevenlabs.io/app/flows/RK5SAK0LEO0sC8ZyHFCu) · [Voice inventory](../audio/v1/VOICE_INVENTORY.md)
 
 ## Audio V1 dialogue delivery
 
 - Retrieved and verified all 31 Eleven v4 dialogue masters through speech history. The production checkout contains the original MP3s and 48 kHz, 24-bit PCM WAV editing copies by reel. [Dialogue masters and excerpts](../audio/v1/voices)
 - Extracted D01X, D01Y, and A01X from D01 and A01. Checked cut boundaries against the spoken audio and verified all 68 files with FFprobe. Retrieval and excerpt preparation used zero generation credits. [Voice inventory and checksums](../audio/v1/VOICE_INVENTORY.md)
 - All 68 files were archived in the existing Google Drive folder and verified against the repository copies by SHA-256. [Drive voice archive](https://drive.google.com/drive/folders/1d40CaejddhEfHgZ1h6R7xsdCAD6aXI2n)
+
+## Production integration · 12 December 2026 UTC
+
+Reel 03, Reel 04, and Audio V1 were merged into the Film Studio branch in that order. The Audio V1 merge reconciled overlapping notes in this summary. The first two merges brought in the original production assets and the audio merge retained the full audio delivery. The two commits unique to the previous `main` were incorporated to preserve its original pull request history. The image generation and visual review tips were already ancestors. [Reel 03 PR #3](https://github.com/SithumDFernando/robogames_2027_pr_story_reels/pull/3) · [Reel 04 PR #4](https://github.com/SithumDFernando/robogames_2027_pr_story_reels/pull/4) · [Audio V1 PR #5](https://github.com/SithumDFernando/robogames_2027_pr_story_reels/pull/5)
+
+### Pre-integration recovery references
+
+| Branch | Remote tip before integration |
+| --- | --- |
+| `main` | `ae4d5ae93e16f0536eb0f2593fe82a6f453d26b1` |
+| `film-studio-v01` | `4a0f1dc695bd22a3f1e4999c4ab9fca2172e9e81` |
+| `reel-03-motion-v1` | `2b30fbbef4a78abbaa351a9a0ea1142f67f1eda8` |
+| `reel-04-motion-v1` | `a9b6429b206f001f36c7bc9d48c2c99207a40aa6` |
+| `audio-v1` | `1b0350c05c747d09dd83f10f7d8b0299e3b75d96` |
+| `image-generation` | `0098e586f802cf267ffa55fb085962a88c7e72e7` |
+| `visual-review` | `326e5cfaf8c5036da05c4501fad13829b892d57a` |
+
+### Verified checkpoint
+
+- R01 Animated V3 has 1,804 frames and retains the clean and historical static-captioned editions. R02 Motion V2 and R03/R04 Motion V1 have 1,650 frames each. All four cuts are silent at 1080 × 1920 and 30 fps. The 57-second slideshow animatics remain in Git LFS. [Picture versions and archives](../README.md#picture-checkpoints)
+- A fresh worktree passed `npm ci`, `npm run validate`, `npm run build`, and Git LFS pointer/object checks. Vite reported its Remotion directive and bundle-size warnings. FFprobe and full decoding verified the four LFS slideshow files and six archived animated picture files. The LFS slideshow hashes match the Drive animatics archive.
+- A disposable worktree reproduced all five animated deliveries byte for byte, using the archived picture master as input for the two Reel 01 editions. A three-frame Remotion render passed with system Chromium outside the command sandbox. All 18 Drive links checked for the overview and production handoffs resolved.
+- The shot indexes and cue sheets agree on the picture ranges. The Reel 01 provisional cue seconds were aligned with their existing V3 frame anchors. The recordings and exact wording were preserved. Media checks covered all 68 dialogue files and the Drive audio hashes. [Dialogue inventory](../audio/v1/VOICE_INVENTORY.md)
+- The next working branch is `post-production-v1` from the integrated `main`. Audition and synchronize dialogue, then review dynamic captions tied to actual speech. The owner found Reel 01's static captions unsatisfactory for release. Keep the archived edition for comparison and use the clean master as the subtitle-free reference.
+- Foley, cinematic effects, ambience, music and recurring motifs, transitions and visual polish, approved branding and outro, the energy-signal flyer, final mixing, and 9:16 promotional exports remain open. The provisional cue and outro anchors need a picture-and-sound review as those decisions are made.
 
 ## Review note template
 

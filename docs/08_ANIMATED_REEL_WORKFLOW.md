@@ -1,6 +1,6 @@
-# Animated reel workflow and Reel 02 handoff
+# Animated reel workflow
 
-Work in [SithumDFernando/robogames_2027_pr_story_reels](https://github.com/SithumDFernando/robogames_2027_pr_story_reels) on `film-studio-v01`. Use the [series bible](00_SERIES_MASTER_BIBLE.md), the reel screenplay, the [production manifest](../review/manifest.json), and the original artwork as production references. The manifest retains the slideshow cut and its caption wording. Each animated picture cut has its own shot index and frame timing.
+The [production overview](../README.md#picture-checkpoints) lists all four current cut versions and archives. Use the [series bible](00_SERIES_MASTER_BIBLE.md), the reel screenplay, the [production manifest](../review/manifest.json), and the original artwork as production references. The manifest retains the slideshow cut and its caption wording. Each animated picture cut has its own shot index and frame timing.
 
 ## Build the picture first
 
@@ -21,9 +21,9 @@ Work in [SithumDFernando/robogames_2027_pr_story_reels](https://github.com/Sithu
 ## Export and archive
 
 1. Render the approved picture at 1080 × 1920, constant 30 fps, H.264 and YUV 4:2:0. Keep the render silent for the picture and caption deliverables. Use fast-start MP4 for phone review. Verify dimensions, frame count, duration, decodability, and the audio stream count with FFprobe and FFmpeg.
-2. Keep a clean version with the original artwork through the closing hold. For the captioned version, reuse the exact cue wording in `review/manifest.json` and retime it against the approved cut in [the animated caption timing](../review/animated-captions.json). Keep editorial status text on the captioned end card. Reel 01's cut ends on the status card while the approved branded outro is pending.
+2. Keep a clean version with the original artwork through the closing hold. The historical Reel 01 static-captioned edition uses the exact cue wording in `review/manifest.json`, retimed against its cut in [the animated caption timing](../review/animated-captions.json), and retains editorial status text on the end card. Future captions will follow recorded speech as described in the [post-production handoff](../README.md#post-production). Reel 01's cut ends on the status card while the approved branded outro is pending.
 3. Keep checkpoints in their archive folders. Place approved deliverables in the three sibling folders below. Upload each MP4 as a new file in its destination, verify its Drive metadata, and preserve the four baseline exports in `reels/current/`.
-4. Commit the source poses, shot index, caption timing, and relevant production notes to `film-studio-v01`. Put local renders in `out/`. Use Drive links in the handoff for the movie files.
+4. Commit the source poses, shot index, caption timing, and relevant production notes on the active production branch. Put local renders in `out/`. Use Drive links in the handoff for the movie files.
 
 | Drive folder | Approved contents |
 | --- | --- |
@@ -41,6 +41,6 @@ python scripts/render-animated-versions.py R01 out/R01-picture-v3/reel-01-the-la
 
 The helper writes `out/animated-delivery/clean/` and `out/animated-delivery/captioned/`. It retains the source picture up to the closing hold in the clean version and uses the original end artwork for the remaining frames.
 
-## Start Reel 02 · The Answer
+## Reel 02 creative handoff · The Answer
 
 Read [The Answer](02_REEL_THE_ANSWER.md) and reel-specific entries in the manifest. Use the [slideshow reference](https://drive.google.com/file/d/1Kj87gZZoM-VBZF4woKE0g4xkZ-yH6iwZ/view?usp=drivesdk) and the original `keyframes/R02-*_v001.png` plates. Establish Rave's bronze and graphite city before showing Pico's emerald signal arrive. Show the recognition and decision, the announcement of an open tournament, the golden gateway stabilizing, and the separate golden reply leaving frame. Keep the green plea, gold gateway, and gold reply visually distinct. The broadcast excerpt uses the same established wording. The champion selection and any crossing belong to later parts of the story.
