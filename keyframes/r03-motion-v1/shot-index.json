@@ -1,0 +1,1836 @@
+{
+  "version": "r03-motion-v1",
+  "reel": "R03 · The Uncharted Path",
+  "fps": 30,
+  "frame_size": [
+    1080,
+    1920
+  ],
+  "delivery_size": [
+    1080,
+    1920
+  ],
+  "frame_range_convention": "Start included, end excluded. Poses are samples from continuous local compositing.",
+  "reference_slideshow": "../../reels/current/reel-03-the-uncharted-path.mp4",
+  "pose_count": 227,
+  "frame_count": 1650,
+  "audio": false,
+  "dialogue_captions": false,
+  "editorial_end_card": true,
+  "shots": [
+    {
+      "id": "R03-S01-SH01",
+      "title": "Someone answered",
+      "start_frame": 0,
+      "end_frame": 90,
+      "start_timecode": "00:00:00",
+      "end_timecode": "00:03:00",
+      "new_shot": false,
+      "beat": "The gold carrier arrives in the cyan receiver and resolves into the three reply wavefronts.",
+      "source_plates": [
+        "../R03-S01-SH01_v001.png",
+        "../R02-S06-SH02_v001.png"
+      ],
+      "clip_file": "R03-S01-SH01.mp4",
+      "poses": [
+        {
+          "file": "R03-S01-SH01/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 0,
+          "timecode": "00:00:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 7,
+          "timecode": "00:00:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 14,
+          "timecode": "00:00:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 21,
+          "timecode": "00:00:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 28,
+          "timecode": "00:00:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 35,
+          "timecode": "00:01:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 42,
+          "timecode": "00:01:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 49,
+          "timecode": "00:01:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 56,
+          "timecode": "00:01:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 63,
+          "timecode": "00:02:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 70,
+          "timecode": "00:02:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 77,
+          "timecode": "00:02:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH01/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 84,
+          "timecode": "00:02:24",
+          "frames_until_next_pose_or_cut": 6
+        }
+      ]
+    },
+    {
+      "id": "R03-S01-SH02",
+      "title": "Someone answered",
+      "start_frame": 90,
+      "end_frame": 210,
+      "start_timecode": "00:03:00",
+      "end_timecode": "00:07:00",
+      "new_shot": false,
+      "beat": "Pico lifts his gaze, widens his eyes, blinks into relief, then notices something off to the side.",
+      "source_plates": [
+        "../R03-S01-SH02_v001.png"
+      ],
+      "clip_file": "R03-S01-SH02.mp4",
+      "poses": [
+        {
+          "file": "R03-S01-SH02/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 90,
+          "timecode": "00:03:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 97,
+          "timecode": "00:03:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 104,
+          "timecode": "00:03:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 111,
+          "timecode": "00:03:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 118,
+          "timecode": "00:03:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 125,
+          "timecode": "00:04:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 132,
+          "timecode": "00:04:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 139,
+          "timecode": "00:04:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 146,
+          "timecode": "00:04:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 153,
+          "timecode": "00:05:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 160,
+          "timecode": "00:05:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 167,
+          "timecode": "00:05:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 174,
+          "timecode": "00:05:24",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-014.webp",
+          "shot_frame": 91,
+          "reel_frame": 181,
+          "timecode": "00:06:01",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-015.webp",
+          "shot_frame": 98,
+          "reel_frame": 188,
+          "timecode": "00:06:08",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-016.webp",
+          "shot_frame": 105,
+          "reel_frame": 195,
+          "timecode": "00:06:15",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-017.webp",
+          "shot_frame": 112,
+          "reel_frame": 202,
+          "timecode": "00:06:22",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S01-SH02/pose-018.webp",
+          "shot_frame": 119,
+          "reel_frame": 209,
+          "timecode": "00:06:29",
+          "frames_until_next_pose_or_cut": 1
+        }
+      ]
+    },
+    {
+      "id": "R03-S02-SH01",
+      "title": "Something in the sky",
+      "start_frame": 210,
+      "end_frame": 330,
+      "start_timecode": "00:07:00",
+      "end_timecode": "00:11:00",
+      "new_shot": false,
+      "beat": "Pico looks toward the ridge. A distant gold aurora strengthens as the console reply settles.",
+      "source_plates": [
+        "../R03-S02-SH01_v001.png"
+      ],
+      "clip_file": "R03-S02-SH01.mp4",
+      "poses": [
+        {
+          "file": "R03-S02-SH01/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 210,
+          "timecode": "00:07:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 217,
+          "timecode": "00:07:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 224,
+          "timecode": "00:07:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 231,
+          "timecode": "00:07:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 238,
+          "timecode": "00:07:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 245,
+          "timecode": "00:08:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 252,
+          "timecode": "00:08:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 259,
+          "timecode": "00:08:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 266,
+          "timecode": "00:08:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 273,
+          "timecode": "00:09:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 280,
+          "timecode": "00:09:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 287,
+          "timecode": "00:09:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 294,
+          "timecode": "00:09:24",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-014.webp",
+          "shot_frame": 91,
+          "reel_frame": 301,
+          "timecode": "00:10:01",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-015.webp",
+          "shot_frame": 98,
+          "reel_frame": 308,
+          "timecode": "00:10:08",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-016.webp",
+          "shot_frame": 105,
+          "reel_frame": 315,
+          "timecode": "00:10:15",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-017.webp",
+          "shot_frame": 112,
+          "reel_frame": 322,
+          "timecode": "00:10:22",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH01/pose-018.webp",
+          "shot_frame": 119,
+          "reel_frame": 329,
+          "timecode": "00:10:29",
+          "frames_until_next_pose_or_cut": 1
+        }
+      ]
+    },
+    {
+      "id": "R03-S02-SH02",
+      "title": "Something in the sky",
+      "start_frame": 330,
+      "end_frame": 450,
+      "start_timecode": "00:11:00",
+      "end_timecode": "00:15:00",
+      "new_shot": false,
+      "beat": "The separate aurora drifts above a remote ridge.",
+      "source_plates": [
+        "../R03-S02-SH02_v001.png"
+      ],
+      "clip_file": "R03-S02-SH02.mp4",
+      "poses": [
+        {
+          "file": "R03-S02-SH02/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 330,
+          "timecode": "00:11:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 337,
+          "timecode": "00:11:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 344,
+          "timecode": "00:11:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 351,
+          "timecode": "00:11:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 358,
+          "timecode": "00:11:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 365,
+          "timecode": "00:12:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 372,
+          "timecode": "00:12:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 379,
+          "timecode": "00:12:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 386,
+          "timecode": "00:12:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 393,
+          "timecode": "00:13:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 400,
+          "timecode": "00:13:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 407,
+          "timecode": "00:13:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 414,
+          "timecode": "00:13:24",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-014.webp",
+          "shot_frame": 91,
+          "reel_frame": 421,
+          "timecode": "00:14:01",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-015.webp",
+          "shot_frame": 98,
+          "reel_frame": 428,
+          "timecode": "00:14:08",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-016.webp",
+          "shot_frame": 105,
+          "reel_frame": 435,
+          "timecode": "00:14:15",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-017.webp",
+          "shot_frame": 112,
+          "reel_frame": 442,
+          "timecode": "00:14:22",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S02-SH02/pose-018.webp",
+          "shot_frame": 119,
+          "reel_frame": 449,
+          "timecode": "00:14:29",
+          "frames_until_next_pose_or_cut": 1
+        }
+      ]
+    },
+    {
+      "id": "R03-S03-SH01",
+      "title": "The discovery",
+      "start_frame": 450,
+      "end_frame": 600,
+      "start_timecode": "00:15:00",
+      "end_timecode": "00:20:00",
+      "new_shot": false,
+      "beat": "Pico operates the scanner. Cyan sweeps resolve to a gold anomaly marker at the map edge.",
+      "source_plates": [
+        "../R03-S03-SH01_v001.png"
+      ],
+      "clip_file": "R03-S03-SH01.mp4",
+      "poses": [
+        {
+          "file": "R03-S03-SH01/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 450,
+          "timecode": "00:15:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 457,
+          "timecode": "00:15:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 464,
+          "timecode": "00:15:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 471,
+          "timecode": "00:15:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 478,
+          "timecode": "00:15:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 485,
+          "timecode": "00:16:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 492,
+          "timecode": "00:16:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 499,
+          "timecode": "00:16:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 506,
+          "timecode": "00:16:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 513,
+          "timecode": "00:17:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 520,
+          "timecode": "00:17:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 527,
+          "timecode": "00:17:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 534,
+          "timecode": "00:17:24",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-014.webp",
+          "shot_frame": 91,
+          "reel_frame": 541,
+          "timecode": "00:18:01",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-015.webp",
+          "shot_frame": 98,
+          "reel_frame": 548,
+          "timecode": "00:18:08",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-016.webp",
+          "shot_frame": 105,
+          "reel_frame": 555,
+          "timecode": "00:18:15",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-017.webp",
+          "shot_frame": 112,
+          "reel_frame": 562,
+          "timecode": "00:18:22",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-018.webp",
+          "shot_frame": 119,
+          "reel_frame": 569,
+          "timecode": "00:18:29",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-019.webp",
+          "shot_frame": 126,
+          "reel_frame": 576,
+          "timecode": "00:19:06",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-020.webp",
+          "shot_frame": 133,
+          "reel_frame": 583,
+          "timecode": "00:19:13",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-021.webp",
+          "shot_frame": 140,
+          "reel_frame": 590,
+          "timecode": "00:19:20",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH01/pose-022.webp",
+          "shot_frame": 147,
+          "reel_frame": 597,
+          "timecode": "00:19:27",
+          "frames_until_next_pose_or_cut": 3
+        }
+      ]
+    },
+    {
+      "id": "R03-S03-SH02",
+      "title": "The discovery",
+      "start_frame": 600,
+      "end_frame": 720,
+      "start_timecode": "00:20:00",
+      "end_timecode": "00:24:00",
+      "new_shot": false,
+      "beat": "Pico checks the off-screen official and gives a small, deliberate nod.",
+      "source_plates": [
+        "../R03-S03-SH02_v001.png"
+      ],
+      "clip_file": "R03-S03-SH02.mp4",
+      "poses": [
+        {
+          "file": "R03-S03-SH02/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 600,
+          "timecode": "00:20:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 607,
+          "timecode": "00:20:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 614,
+          "timecode": "00:20:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 621,
+          "timecode": "00:20:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 628,
+          "timecode": "00:20:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 635,
+          "timecode": "00:21:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 642,
+          "timecode": "00:21:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 649,
+          "timecode": "00:21:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 656,
+          "timecode": "00:21:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 663,
+          "timecode": "00:22:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 670,
+          "timecode": "00:22:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 677,
+          "timecode": "00:22:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 684,
+          "timecode": "00:22:24",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-014.webp",
+          "shot_frame": 91,
+          "reel_frame": 691,
+          "timecode": "00:23:01",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-015.webp",
+          "shot_frame": 98,
+          "reel_frame": 698,
+          "timecode": "00:23:08",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-016.webp",
+          "shot_frame": 105,
+          "reel_frame": 705,
+          "timecode": "00:23:15",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-017.webp",
+          "shot_frame": 112,
+          "reel_frame": 712,
+          "timecode": "00:23:22",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S03-SH02/pose-018.webp",
+          "shot_frame": 119,
+          "reel_frame": 719,
+          "timecode": "00:23:29",
+          "frames_until_next_pose_or_cut": 1
+        }
+      ]
+    },
+    {
+      "id": "R03-S04-SH01",
+      "title": "The mission",
+      "start_frame": 720,
+      "end_frame": 870,
+      "start_timecode": "00:24:00",
+      "end_timecode": "00:29:00",
+      "new_shot": false,
+      "beat": "The cyan route ends at a known waypoint short of the offset gold beacon.",
+      "source_plates": [
+        "../R03-S04-SH01_v001.png"
+      ],
+      "clip_file": "R03-S04-SH01.mp4",
+      "poses": [
+        {
+          "file": "R03-S04-SH01/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 720,
+          "timecode": "00:24:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 727,
+          "timecode": "00:24:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 734,
+          "timecode": "00:24:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 741,
+          "timecode": "00:24:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 748,
+          "timecode": "00:24:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 755,
+          "timecode": "00:25:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 762,
+          "timecode": "00:25:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 769,
+          "timecode": "00:25:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 776,
+          "timecode": "00:25:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 783,
+          "timecode": "00:26:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 790,
+          "timecode": "00:26:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 797,
+          "timecode": "00:26:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 804,
+          "timecode": "00:26:24",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-014.webp",
+          "shot_frame": 91,
+          "reel_frame": 811,
+          "timecode": "00:27:01",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-015.webp",
+          "shot_frame": 98,
+          "reel_frame": 818,
+          "timecode": "00:27:08",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-016.webp",
+          "shot_frame": 105,
+          "reel_frame": 825,
+          "timecode": "00:27:15",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-017.webp",
+          "shot_frame": 112,
+          "reel_frame": 832,
+          "timecode": "00:27:22",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-018.webp",
+          "shot_frame": 119,
+          "reel_frame": 839,
+          "timecode": "00:27:29",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-019.webp",
+          "shot_frame": 126,
+          "reel_frame": 846,
+          "timecode": "00:28:06",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-020.webp",
+          "shot_frame": 133,
+          "reel_frame": 853,
+          "timecode": "00:28:13",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-021.webp",
+          "shot_frame": 140,
+          "reel_frame": 860,
+          "timecode": "00:28:20",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH01/pose-022.webp",
+          "shot_frame": 147,
+          "reel_frame": 867,
+          "timecode": "00:28:27",
+          "frames_until_next_pose_or_cut": 3
+        }
+      ]
+    },
+    {
+      "id": "R03-S04-SH02",
+      "title": "The mission",
+      "start_frame": 870,
+      "end_frame": 990,
+      "start_timecode": "00:29:00",
+      "end_timecode": "00:33:00",
+      "new_shot": false,
+      "beat": "Pico nods his acceptance beside the mission status.",
+      "source_plates": [
+        "../R03-S04-SH02_v001.png"
+      ],
+      "clip_file": "R03-S04-SH02.mp4",
+      "poses": [
+        {
+          "file": "R03-S04-SH02/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 870,
+          "timecode": "00:29:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 877,
+          "timecode": "00:29:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 884,
+          "timecode": "00:29:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 891,
+          "timecode": "00:29:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 898,
+          "timecode": "00:29:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 905,
+          "timecode": "00:30:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 912,
+          "timecode": "00:30:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 919,
+          "timecode": "00:30:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 926,
+          "timecode": "00:30:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 933,
+          "timecode": "00:31:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 940,
+          "timecode": "00:31:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 947,
+          "timecode": "00:31:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 954,
+          "timecode": "00:31:24",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-014.webp",
+          "shot_frame": 91,
+          "reel_frame": 961,
+          "timecode": "00:32:01",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-015.webp",
+          "shot_frame": 98,
+          "reel_frame": 968,
+          "timecode": "00:32:08",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-016.webp",
+          "shot_frame": 105,
+          "reel_frame": 975,
+          "timecode": "00:32:15",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-017.webp",
+          "shot_frame": 112,
+          "reel_frame": 982,
+          "timecode": "00:32:22",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S04-SH02/pose-018.webp",
+          "shot_frame": 119,
+          "reel_frame": 989,
+          "timecode": "00:32:29",
+          "frames_until_next_pose_or_cut": 1
+        }
+      ]
+    },
+    {
+      "id": "R03-S05-SH01",
+      "title": "Preparation",
+      "start_frame": 990,
+      "end_frame": 1080,
+      "start_timecode": "00:33:00",
+      "end_timecode": "00:36:00",
+      "new_shot": false,
+      "beat": "The road wheel engages around its fixed axle.",
+      "source_plates": [
+        "../R03-S05-SH01_v001.png"
+      ],
+      "clip_file": "R03-S05-SH01.mp4",
+      "poses": [
+        {
+          "file": "R03-S05-SH01/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 990,
+          "timecode": "00:33:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 997,
+          "timecode": "00:33:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 1004,
+          "timecode": "00:33:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 1011,
+          "timecode": "00:33:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 1018,
+          "timecode": "00:33:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 1025,
+          "timecode": "00:34:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 1032,
+          "timecode": "00:34:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 1039,
+          "timecode": "00:34:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 1046,
+          "timecode": "00:34:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 1053,
+          "timecode": "00:35:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 1060,
+          "timecode": "00:35:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 1067,
+          "timecode": "00:35:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH01/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 1074,
+          "timecode": "00:35:24",
+          "frames_until_next_pose_or_cut": 6
+        }
+      ]
+    },
+    {
+      "id": "R03-S05-SH02",
+      "title": "Preparation",
+      "start_frame": 1080,
+      "end_frame": 1170,
+      "start_timecode": "00:36:00",
+      "end_timecode": "00:39:00",
+      "new_shot": false,
+      "beat": "The diagnostic indicators come online in sequence.",
+      "source_plates": [
+        "../R03-S05-SH02_v001.png"
+      ],
+      "clip_file": "R03-S05-SH02.mp4",
+      "poses": [
+        {
+          "file": "R03-S05-SH02/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 1080,
+          "timecode": "00:36:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 1087,
+          "timecode": "00:36:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 1094,
+          "timecode": "00:36:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 1101,
+          "timecode": "00:36:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 1108,
+          "timecode": "00:36:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 1115,
+          "timecode": "00:37:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 1122,
+          "timecode": "00:37:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 1129,
+          "timecode": "00:37:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 1136,
+          "timecode": "00:37:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 1143,
+          "timecode": "00:38:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 1150,
+          "timecode": "00:38:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 1157,
+          "timecode": "00:38:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH02/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 1164,
+          "timecode": "00:38:24",
+          "frames_until_next_pose_or_cut": 6
+        }
+      ]
+    },
+    {
+      "id": "R03-S05-SH03",
+      "title": "Preparation",
+      "start_frame": 1170,
+      "end_frame": 1260,
+      "start_timecode": "00:39:00",
+      "end_timecode": "00:42:00",
+      "new_shot": false,
+      "beat": "Pico's visor wakes. He raises his head and looks toward the road.",
+      "source_plates": [
+        "../R03-S05-SH03_v001.png"
+      ],
+      "clip_file": "R03-S05-SH03.mp4",
+      "poses": [
+        {
+          "file": "R03-S05-SH03/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 1170,
+          "timecode": "00:39:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 1177,
+          "timecode": "00:39:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 1184,
+          "timecode": "00:39:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 1191,
+          "timecode": "00:39:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 1198,
+          "timecode": "00:39:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 1205,
+          "timecode": "00:40:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 1212,
+          "timecode": "00:40:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 1219,
+          "timecode": "00:40:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 1226,
+          "timecode": "00:40:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 1233,
+          "timecode": "00:41:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 1240,
+          "timecode": "00:41:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 1247,
+          "timecode": "00:41:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S05-SH03/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 1254,
+          "timecode": "00:41:24",
+          "frames_until_next_pose_or_cut": 6
+        }
+      ]
+    },
+    {
+      "id": "R03-S06-SH01",
+      "title": "The first step",
+      "start_frame": 1260,
+      "end_frame": 1380,
+      "start_timecode": "00:42:00",
+      "end_timecode": "00:46:00",
+      "new_shot": false,
+      "beat": "Pico pauses at the edge of the city and checks the ridge before setting off.",
+      "source_plates": [
+        "../R03-S06-SH01_v001.png"
+      ],
+      "clip_file": "R03-S06-SH01.mp4",
+      "poses": [
+        {
+          "file": "R03-S06-SH01/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 1260,
+          "timecode": "00:42:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 1267,
+          "timecode": "00:42:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 1274,
+          "timecode": "00:42:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 1281,
+          "timecode": "00:42:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 1288,
+          "timecode": "00:42:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 1295,
+          "timecode": "00:43:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 1302,
+          "timecode": "00:43:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 1309,
+          "timecode": "00:43:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 1316,
+          "timecode": "00:43:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 1323,
+          "timecode": "00:44:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 1330,
+          "timecode": "00:44:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 1337,
+          "timecode": "00:44:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 1344,
+          "timecode": "00:44:24",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-014.webp",
+          "shot_frame": 91,
+          "reel_frame": 1351,
+          "timecode": "00:45:01",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-015.webp",
+          "shot_frame": 98,
+          "reel_frame": 1358,
+          "timecode": "00:45:08",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-016.webp",
+          "shot_frame": 105,
+          "reel_frame": 1365,
+          "timecode": "00:45:15",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-017.webp",
+          "shot_frame": 112,
+          "reel_frame": 1372,
+          "timecode": "00:45:22",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH01/pose-018.webp",
+          "shot_frame": 119,
+          "reel_frame": 1379,
+          "timecode": "00:45:29",
+          "frames_until_next_pose_or_cut": 1
+        }
+      ]
+    },
+    {
+      "id": "R03-S06-SH02",
+      "title": "The first step",
+      "start_frame": 1380,
+      "end_frame": 1530,
+      "start_timecode": "00:46:00",
+      "end_timecode": "00:51:00",
+      "new_shot": false,
+      "beat": "Pico recedes into the first bend of the fixed road before the card.",
+      "source_plates": [
+        "../R03-S06-SH02_v001.png"
+      ],
+      "clip_file": "R03-S06-SH02.mp4",
+      "poses": [
+        {
+          "file": "R03-S06-SH02/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 1380,
+          "timecode": "00:46:00",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-002.webp",
+          "shot_frame": 7,
+          "reel_frame": 1387,
+          "timecode": "00:46:07",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-003.webp",
+          "shot_frame": 14,
+          "reel_frame": 1394,
+          "timecode": "00:46:14",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-004.webp",
+          "shot_frame": 21,
+          "reel_frame": 1401,
+          "timecode": "00:46:21",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-005.webp",
+          "shot_frame": 28,
+          "reel_frame": 1408,
+          "timecode": "00:46:28",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-006.webp",
+          "shot_frame": 35,
+          "reel_frame": 1415,
+          "timecode": "00:47:05",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-007.webp",
+          "shot_frame": 42,
+          "reel_frame": 1422,
+          "timecode": "00:47:12",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-008.webp",
+          "shot_frame": 49,
+          "reel_frame": 1429,
+          "timecode": "00:47:19",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-009.webp",
+          "shot_frame": 56,
+          "reel_frame": 1436,
+          "timecode": "00:47:26",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-010.webp",
+          "shot_frame": 63,
+          "reel_frame": 1443,
+          "timecode": "00:48:03",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-011.webp",
+          "shot_frame": 70,
+          "reel_frame": 1450,
+          "timecode": "00:48:10",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-012.webp",
+          "shot_frame": 77,
+          "reel_frame": 1457,
+          "timecode": "00:48:17",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-013.webp",
+          "shot_frame": 84,
+          "reel_frame": 1464,
+          "timecode": "00:48:24",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-014.webp",
+          "shot_frame": 91,
+          "reel_frame": 1471,
+          "timecode": "00:49:01",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-015.webp",
+          "shot_frame": 98,
+          "reel_frame": 1478,
+          "timecode": "00:49:08",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-016.webp",
+          "shot_frame": 105,
+          "reel_frame": 1485,
+          "timecode": "00:49:15",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-017.webp",
+          "shot_frame": 112,
+          "reel_frame": 1492,
+          "timecode": "00:49:22",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-018.webp",
+          "shot_frame": 119,
+          "reel_frame": 1499,
+          "timecode": "00:49:29",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-019.webp",
+          "shot_frame": 126,
+          "reel_frame": 1506,
+          "timecode": "00:50:06",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-020.webp",
+          "shot_frame": 133,
+          "reel_frame": 1513,
+          "timecode": "00:50:13",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-021.webp",
+          "shot_frame": 140,
+          "reel_frame": 1520,
+          "timecode": "00:50:20",
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R03-S06-SH02/pose-022.webp",
+          "shot_frame": 147,
+          "reel_frame": 1527,
+          "timecode": "00:50:27",
+          "frames_until_next_pose_or_cut": 3
+        }
+      ]
+    },
+    {
+      "id": "R03-END",
+      "title": "Hook",
+      "start_frame": 1530,
+      "end_frame": 1650,
+      "start_timecode": "00:51:00",
+      "end_timecode": "00:55:00",
+      "new_shot": false,
+      "beat": "MISSION INITIATED / The unknown awaits.",
+      "source_plates": [
+        "../R03-END_v001.png"
+      ],
+      "clip_file": "R03-END.mp4",
+      "poses": [
+        {
+          "file": "R03-END/pose-001.webp",
+          "shot_frame": 0,
+          "reel_frame": 1530,
+          "timecode": "00:51:00",
+          "frames_until_next_pose_or_cut": 120
+        }
+      ]
+    }
+  ]
+}
