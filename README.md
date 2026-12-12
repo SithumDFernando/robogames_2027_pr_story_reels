@@ -26,3 +26,55 @@ A cinematic, four-part PR story series introducing the journeys of **Pico** and 
 - [`docs/05_IMAGE_GENERATION_PROMPTS.md`](docs/05_IMAGE_GENERATION_PROMPTS.md) — visual prompt library
 
 > Creative Draft V0.1 — pre-production documents, not final approved or released material.
+
+## Film Studio · Phase 1
+
+The studio uses `review/manifest.json` to drive the React preview, Remotion compositions, and shot inspector. Each reel is a 1080 × 1920, 30 fps draft timeline.
+
+### Run locally
+
+Use Node.js 22 or newer. From the repository root, on `film-studio-v01`:
+
+```sh
+npm ci
+npm run dev
+```
+
+Open http://localhost:3000. Choose a reel, then play, scrub, or select a shot thumbnail. Switch between Storyboard and Cinematic to compare the original plate with its draft camera move. Timecodes use minutes, seconds, and frames.
+
+`npm run assets` checks the original PNGs against the manifest hashes and dimensions, stages them in `public/`, and creates smaller thumbnails from the existing files. Development, builds, validation, and rendering all call this step automatically. Allow roughly 300 MB for staged plates and the production build if you keep both.
+
+### Export Reel 01
+
+```sh
+npm run render
+```
+
+The command writes `out/reel-01-the-last-hope.mp4` using H.264 and YUV 4:2:0. It renders the cinematic version with draft subtitles. Remotion can download its own Chromium on first use. To use an installed Chromium on Linux:
+
+```sh
+npm run render -- --browser-executable=/usr/bin/chromium
+```
+
+For a static export with subtitles off, append `--props='{"reelId":"R01","motion":false,"subtitles":false}'`. Keep the prop reel ID the same as the selected composition. The remaining composition IDs are `R02`, `R03` and `R04`.
+
+With FFmpeg installed, inspect the export:
+
+```sh
+ffprobe -v error -select_streams v:0 -count_frames \
+  -show_entries stream=codec_name,width,height,r_frame_rate,nb_read_frames,duration \
+  -of json out/reel-01-the-last-hope.mp4
+```
+
+Reel 01 should contain 1,710 frames over 57 seconds. The end card begins at frame 1,530 and the temporary outro at frame 1,650.
+
+### Validate and extend
+
+```sh
+npm run validate
+npm run build
+```
+
+`src/production.ts` converts manifest time ranges into contiguous frame ranges. `src/Animatic.tsx` renders the plates, editorial graphics and optional subtitles as separate layers. `src/camera.ts` approximates screenplay moves with subtle crop and scale on the still images. Future audio or clip layers can use the same frame ranges and the existing voice cues.
+
+The draft is silent. Timing and subtitles follow the screenplay. The 55–57s placeholder reserves the missing official outro on each reel. Camera motion is a 2D treatment of each original still. Human review status comes directly from the manifest.
