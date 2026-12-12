@@ -21,6 +21,14 @@
 - The other shots use the Film Studio keyframes and camera moves. The draft has no narration, music, sound effects, or subtitles. It includes the end card and temporary outro. All three generated shots have the free HeyGen watermark. The four baseline exports are still the current reel files.
 - [City opener clip](../reels/clips/R01-S01-SH01-city-opening-motion-v1.mp4) · [Transmission tower clip](../reels/clips/R01-S06-SH01-transmission-tower-motion-v1.mp4) · [Drive review checkpoint](https://drive.google.com/drive/folders/17cv4y_oL3W7pQUKnTbCbiT_X-OIoAMFk)
 
+## Standalone threat sequence · The Last Hope
+
+- Built the seven-second scene from the original three threat keyframes with local layer animation. It is a silent portrait review at 720 × 1280 and 30 fps.
+- **00:12–00:14.** The red optic activates in the mist as the outpost comes into view. [Outpost warning](../reels/clips/R01-S03-SH01-outpost-warning-v1.mp4)
+- **00:14–00:16.** The mechanical foot drops into the foreground, sending dust and debris across the shot. [Ground impact](../reels/clips/R01-S03-SH02-ground-impact-v1.mp4)
+- **00:16–00:19.** The antenna buckles and the outpost light fades as the threat’s optic brightens through the haze. [Antenna collapse](../reels/clips/R01-S03-SH03-antenna-collapse-v1.mp4)
+- Review whether the antenna collapse reads as the consequence of the impact on a phone. The sequence is available separately for review before insertion into the reel. [Drive sequence and individual clips](https://drive.google.com/drive/folders/1Mr4el5PGdN1x-q-CPlN-IoWn-rE2ESJ5)
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
