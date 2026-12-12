@@ -104,3 +104,8 @@ npm run build
 `src/production.ts` converts manifest time ranges into contiguous frame ranges. `src/Animatic.tsx` renders the plates, editorial graphics and optional subtitles as separate layers. `src/camera.ts` approximates screenplay moves with subtle crop and scale on the still images. Future audio or clip layers can use the same frame ranges and the existing voice cues.
 
 The draft is silent. Timing and subtitles follow the screenplay. The 55–57s placeholder reserves the missing official outro on each reel. Camera motion is a 2D treatment of each original still. Human review status comes directly from the manifest.
+
+## Audio V1 and current cross-branch handoff
+
+- See [voice inventory](audio/v1/VOICE_INVENTORY.md), [audio plan](audio/v1/PLAN.md) and [work summary](docs/06_WORK_SUMMARY.md). 31 unique recordings confirmed completed at provider; binaries not yet archived. No music or SFX generated. Use D01 and A01 masters for the three excerpt cues.
+- Audio changes belong on `audio-v1`. Reel 03 and 04 motion V1 source indexes reside on `reel-03-motion-v1` and `reel-04-motion-v1` respectively. Do not overwrite concurrent picture work. R01 v3 has clean and static-captioned versions; R02 v2, R03 v1 and R04 v1 are dialogue-caption-free. Next caption pass must be synchronized to recorded speech, with dynamic phrase/word highlighting reviewed by owner. Existing outro pending.
