@@ -29,3 +29,9 @@ The 60-second export contains 1,800 frames, 8 dialogue cues, and 4 selective cap
 Carries the emerald plea into Rave’s arena and highlights the decision, open challenge, gateway, and promise. The brass-colored pulse introduces Rave’s musical motif and the reply echoes the distress signal. [Silent picture source](https://drive.google.com/file/d/17qLJCFF_z3vyxDY8ebrSM8mpYuWR1kZ7/view) · [Edit manifest](R02.json) · [Review MP4](https://drive.google.com/file/d/1vTRQRU0yulh7w50yk4iGnqjqGSGueZnt/view?usp=drivesdk)
 
 The 55-second export contains 1,650 frames, 9 dialogue cues, and 5 selective caption moments. Full decode passed at 1080 × 1920, 30 fps, with a stereo 48 kHz AAC mix at -15.21 LUFS and -1.89 dBTP. The Drive copy matched SHA-256 `f61652c518a3b6db9009b2014875e65ad6a4c2f38b08c07d5567fdbebafa802a`.
+
+### R03 · The Uncharted Path
+
+Lets the reply open the reel, distinguishes the aurora from the broadcast, and highlights the moment Pico commits to finding the gateway. The Pico motif returns with a more active pulse as he rolls out. [Silent picture source](https://drive.google.com/file/d/1h_KMq9JPCW_TIizaxRQF9dmqPHJNcEwg/view) · [Edit manifest](R03.json) · [Review MP4](https://drive.google.com/file/d/1dYTQ3hmT3eY51ikpADUt0jeancBPJuTw/view?usp=drivesdk)
+
+The 55-second export contains 1,650 frames, 10 dialogue cues, and 5 selective caption moments. Full decode passed at 1080 × 1920, 30 fps, with a stereo 48 kHz AAC mix at -15.35 LUFS and -1.37 dBTP. The Drive copy matched SHA-256 `153abd1f674c0a39ef1bbf40b87354a77c2f4f418abab511a678dbb8c8f792ef`.

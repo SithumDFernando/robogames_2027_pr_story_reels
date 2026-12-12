@@ -120,6 +120,7 @@ Reel 03, Reel 04, and Audio V1 were merged into the Film Studio branch in that o
 ## Post-production V1 PR review
 - **R01 · The Last Hope.** Delivered 60 seconds of dialogue, selective speech-aligned captions, and a locally composed sound mix. Establishes Pico’s world, then gives the threat and the call for a champion the largest caption beats. The score makes space for the outpost impact. The four-frame trim is at the end of the existing closing hold to fit a 60-second review export. [Review MP4](https://drive.google.com/file/d/1OU1tqqgS4FLm_t-cIpyTQN8R3sY3n-2x/view?usp=drivesdk)
 - **R02 · The Answer.** Delivered 55 seconds of dialogue, selective speech-aligned captions, and a locally composed sound mix. Carries the emerald plea into Rave’s arena and highlights the decision, open challenge, gateway, and promise. The brass-colored pulse introduces Rave’s musical motif and the reply echoes the distress signal. [Review MP4](https://drive.google.com/file/d/1vTRQRU0yulh7w50yk4iGnqjqGSGueZnt/view?usp=drivesdk)
+- **R03 · The Uncharted Path.** Delivered 55 seconds of dialogue, selective speech-aligned captions, and a locally composed sound mix. Lets the reply open the reel, distinguishes the aurora from the broadcast, and highlights the moment Pico commits to finding the gateway. The Pico motif returns with a more active pulse as he rolls out. [Review MP4](https://drive.google.com/file/d/1dYTQ3hmT3eY51ikpADUt0jeancBPJuTw/view?usp=drivesdk)
 
 ## Review note template
 
