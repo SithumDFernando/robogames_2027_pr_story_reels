@@ -1,0 +1,3203 @@
+{
+  "version": 1,
+  "source_commit": "0098e586f802cf267ffa55fb085962a88c7e72e7",
+  "documents": [
+    "docs/00_SERIES_MASTER_BIBLE.md",
+    "docs/01_REEL_THE_LAST_HOPE.md",
+    "docs/02_REEL_THE_ANSWER.md",
+    "docs/03_REEL_THE_UNCHARTED_PATH.md",
+    "docs/04_REEL_THE_FIRST_CHALLENGE.md",
+    "docs/05_IMAGE_GENERATION_PROMPTS.md"
+  ],
+  "timebase": "Draft seconds from reel start, end exclusive. Outro duration provisional.",
+  "keyframe_bytes": 147595928,
+  "voices": {
+    "N01": {
+      "reel": "R01",
+      "start_s": 0.4,
+      "end_s": 5.8,
+      "speaker": "Narrator",
+      "text": "In a universe built on curiosity, discovery was their greatest strength.",
+      "direction": "Warm, reflective; unhurried."
+    },
+    "N02": {
+      "reel": "R01",
+      "start_s": 15.2,
+      "end_s": 18.5,
+      "speaker": "Narrator",
+      "text": "But something had found their world.",
+      "direction": "Lower register; a pause before “something”."
+    },
+    "P01": {
+      "reel": "R01",
+      "start_s": 19.3,
+      "end_s": 21.2,
+      "speaker": "Official (Pico world)",
+      "text": "Our defenses won’t hold.",
+      "direction": "Controlled urgency, not shouting."
+    },
+    "P02": {
+      "reel": "R01",
+      "start_s": 21.5,
+      "end_s": 24.4,
+      "speaker": "Official (Pico world, second voice)",
+      "text": "Is there anyone left who can help us?",
+      "direction": "Quiet desperation."
+    },
+    "P03": {
+      "reel": "R01",
+      "start_s": 25.0,
+      "end_s": 28.6,
+      "speaker": "Pico",
+      "text": "Perhaps… not in this universe.",
+      "direction": "A thoughtful pause, then conviction."
+    },
+    "P04": {
+      "reel": "R01",
+      "start_s": 29.5,
+      "end_s": 32.2,
+      "speaker": "Official (Pico world)",
+      "text": "Can you reach another universe?",
+      "direction": "Skeptical but hopeful."
+    },
+    "P05": {
+      "reel": "R01",
+      "start_s": 33.0,
+      "end_s": 36.2,
+      "speaker": "Pico",
+      "text": "There’s only one way to find out.",
+      "direction": "Steady, quietly brave."
+    },
+    "D01": {
+      "reel": "R01",
+      "start_s": 39.6,
+      "end_s": 50.7,
+      "speaker": "Pico / distress broadcast",
+      "text": "To anyone receiving this transmission… our world is under threat. We are searching for a champion.",
+      "direction": "Clear, earnest; slight radio treatment added separately."
+    },
+    "N03": {
+      "reel": "R02",
+      "start_s": 0.7,
+      "end_s": 6.2,
+      "speaker": "Narrator",
+      "text": "Beyond their stars lay another world. Here, greatness was earned.",
+      "direction": "Awe, then resolve."
+    },
+    "D01X": {
+      "reel": "R02",
+      "start_s": 7.4,
+      "end_s": 12.6,
+      "speaker": "Distress broadcast excerpt",
+      "text": "…our world is under threat. We are searching for a champion.",
+      "direction": "Use exact excerpt from D01; do not synthesize again."
+    },
+    "R01": {
+      "reel": "R02",
+      "start_s": 13.0,
+      "end_s": 14.8,
+      "speaker": "Official (Rave world)",
+      "text": "Where did this come from?",
+      "direction": "Surprised, inquisitive."
+    },
+    "R02": {
+      "reel": "R02",
+      "start_s": 15.0,
+      "end_s": 18.5,
+      "speaker": "Scientist (Rave world)",
+      "text": "Beyond our universe. We’ve established contact.",
+      "direction": "Precise; astonishment held in check."
+    },
+    "R03": {
+      "reel": "R02",
+      "start_s": 18.7,
+      "end_s": 20.1,
+      "speaker": "Leader (Rave world)",
+      "text": "Then we shall answer.",
+      "direction": "Quiet authority."
+    },
+    "R04": {
+      "reel": "R02",
+      "start_s": 20.5,
+      "end_s": 22.6,
+      "speaker": "Official (Rave world)",
+      "text": "But who will we send?",
+      "direction": "A real question, not rhetorical flourish."
+    },
+    "R05": {
+      "reel": "R02",
+      "start_s": 23.4,
+      "end_s": 30.6,
+      "speaker": "Leader (Rave world)",
+      "text": "Let every challenger step forward. Let strength and skill decide our champion.",
+      "direction": "Ceremonial, inviting; emphasize skill."
+    },
+    "S01": {
+      "reel": "R02",
+      "start_s": 37.4,
+      "end_s": 40.3,
+      "speaker": "System voice",
+      "text": "Interdimensional gateway established.",
+      "direction": "Neutral, clear, synthetic but intelligible."
+    },
+    "A01": {
+      "reel": "R02",
+      "start_s": 41.4,
+      "end_s": 48.8,
+      "speaker": "Rave-world reply broadcast",
+      "text": "Your call has been heard. The gateway is open. We will send you our champion.",
+      "direction": "Measured reassurance; same leader voice or approved broadcaster."
+    },
+    "A01X": {
+      "reel": "R03",
+      "start_s": 0.4,
+      "end_s": 2.6,
+      "speaker": "Reply broadcast excerpt",
+      "text": "Your call has been heard.",
+      "direction": "Reuse first sentence of A01, identical voice and treatment."
+    },
+    "P06": {
+      "reel": "R03",
+      "start_s": 4.5,
+      "end_s": 6.1,
+      "speaker": "Pico",
+      "text": "They answered…",
+      "direction": "Soft disbelief turning into relief."
+    },
+    "S02": {
+      "reel": "R03",
+      "start_s": 7.5,
+      "end_s": 10.1,
+      "speaker": "System voice",
+      "text": "Unknown energy signature detected.",
+      "direction": "Neutral diagnostic alert."
+    },
+    "P07": {
+      "reel": "R03",
+      "start_s": 15.4,
+      "end_s": 18.0,
+      "speaker": "Pico",
+      "text": "It’s beyond the mapped regions.",
+      "direction": "Focused and curious."
+    },
+    "P08": {
+      "reel": "R03",
+      "start_s": 18.7,
+      "end_s": 20.2,
+      "speaker": "Official (Pico world)",
+      "text": "Can you find it?",
+      "direction": "Concern mixed with trust."
+    },
+    "P09": {
+      "reel": "R03",
+      "start_s": 21.2,
+      "end_s": 23.2,
+      "speaker": "Pico",
+      "text": "I can follow it.",
+      "direction": "Quiet confidence; no boast."
+    },
+    "P10": {
+      "reel": "R03",
+      "start_s": 24.5,
+      "end_s": 28.4,
+      "speaker": "Official (Pico world)",
+      "text": "Find the gateway. Guide the champion home.",
+      "direction": "Firm, encouraging; home means Pico’s world."
+    },
+    "P11": {
+      "reel": "R03",
+      "start_s": 29.2,
+      "end_s": 30.4,
+      "speaker": "Pico",
+      "text": "Understood.",
+      "direction": "Brief, sincere."
+    },
+    "S03": {
+      "reel": "R03",
+      "start_s": 38.2,
+      "end_s": 40.5,
+      "speaker": "System voice",
+      "text": "Navigation systems online.",
+      "direction": "Clean, short status readout."
+    },
+    "N04": {
+      "reel": "R03",
+      "start_s": 42.4,
+      "end_s": 50.5,
+      "speaker": "Narrator",
+      "text": "Some journeys begin without a map. They begin with the courage to explore.",
+      "direction": "Warm and expansive; give the final word space."
+    },
+    "T01": {
+      "reel": "R04",
+      "start_s": 0.8,
+      "end_s": 5.7,
+      "speaker": "Tournament announcer",
+      "text": "Challengers from across our world, the time has come!",
+      "direction": "Stadium projection; excited but intelligible."
+    },
+    "T02": {
+      "reel": "R04",
+      "start_s": 7.3,
+      "end_s": 13.8,
+      "speaker": "Tournament announcer",
+      "text": "Many will enter. Each will be tested. Only one will earn the title of champion.",
+      "direction": "Rhythmic, energetic; keep it brisk."
+    },
+    "D01Y": {
+      "reel": "R04",
+      "start_s": 18.0,
+      "end_s": 20.8,
+      "speaker": "Distress broadcast excerpt",
+      "text": "We are searching for a champion.",
+      "direction": "Exact excerpt from D01, heard on a nearby screen."
+    },
+    "N05": {
+      "reel": "R04",
+      "start_s": 23.4,
+      "end_s": 27.7,
+      "speaker": "Narrator",
+      "text": "Greatness begins with the challenge you choose to face.",
+      "direction": "Intimate, grounded; not a sales pitch."
+    },
+    "T03": {
+      "reel": "R04",
+      "start_s": 28.2,
+      "end_s": 30.6,
+      "speaker": "Tournament announcer",
+      "text": "Next challenger… RAVE!",
+      "direction": "Build on the pause, then project the name."
+    },
+    "T04": {
+      "reel": "R04",
+      "start_s": 43.5,
+      "end_s": 46.1,
+      "speaker": "Tournament announcer",
+      "text": "Challengers, prepare yourselves!",
+      "direction": "Clear cue to both competitors."
+    },
+    "T05": {
+      "reel": "R04",
+      "start_s": 49.0,
+      "end_s": 51.8,
+      "speaker": "Tournament announcer",
+      "text": "Three. Two. One.",
+      "direction": "Even one-second beats, final beat cuts to black."
+    }
+  },
+  "outros": [
+    {
+      "id": "R01-OUTRO",
+      "start_s": 55.0,
+      "end_s": 57.0,
+      "source": "Existing approved clip required",
+      "audio": "Existing outro audio."
+    },
+    {
+      "id": "R02-OUTRO",
+      "start_s": 55.0,
+      "end_s": 57.0,
+      "source": "Existing approved clip required",
+      "audio": "Existing outro audio."
+    },
+    {
+      "id": "R03-OUTRO",
+      "start_s": 55.0,
+      "end_s": 57.0,
+      "source": "Existing approved clip required",
+      "audio": "Existing outro audio."
+    },
+    {
+      "id": "R04-OUTRO",
+      "start_s": 55.0,
+      "end_s": 57.0,
+      "source": "Existing approved clip required",
+      "audio": "Existing outro audio."
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "R01-S01-SH01",
+      "reel": "R01",
+      "scene": "R01-S01",
+      "scene_title": "A world worth saving",
+      "image_path": "keyframes/R01-S01-SH01_v001.png",
+      "screenplay_line": 132,
+      "prompt_line": 42,
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "duration_s": 3.0,
+      "camera_movement": "Extreme wide, elevated view; gentle descending push.",
+      "motion_and_edit": "Separate foreground road, city and distant ridge layers; drift mist and tiny light dots.",
+      "visual_target": "A vertical city panorama from an elevated viewpoint: mountain ridges stacked in upper half, terraced engineering city in middle, looping highway in lower foreground; small transport bots for scale.",
+      "voice_refs": [
+        "N01"
+      ],
+      "sound_cues": {
+        "sync": "Wind and first piano note. Narration enters.",
+        "scene_bed": "Soft synth pad, a few piano notes, distant motors and wind. Narration takes foreground; a faint three-note anomaly ends the scene."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Approved Pico city establishing reference once created"
+      ],
+      "reference_shot_ids": [],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 3269082,
+        "sha256": "18dc4f5023470770345f043c9f535fa261b729b85d0bb1b01f67551d4f3077b3",
+        "pixel_sha256": "1bb266ce66348031f48628e419da7644cfdde9e85ff46770a656db9e97042cb5",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Terraces, looping roads and sunrise establish the green valley and scale."
+      }
+    },
+    {
+      "shot_id": "R01-S01-SH02",
+      "reel": "R01",
+      "scene": "R01-S01",
+      "scene_title": "A world worth saving",
+      "image_path": "keyframes/R01-S01-SH02_v001.png",
+      "screenplay_line": 141,
+      "prompt_line": 72,
+      "start_s": 3.0,
+      "end_s": 6.0,
+      "duration_s": 3.0,
+      "camera_movement": "Medium-wide city detail; slow pan.",
+      "motion_and_edit": "Slow pan, small vehicle motion; dissolve no text.",
+      "visual_target": "Street-level elevated route curving past a research tower, two tiny generic utility robots, plants and cyan lighting; observation facility visible in the distance.",
+      "voice_refs": [
+        "N01"
+      ],
+      "sound_cues": {
+        "sync": "Narration finishes; tiny signal chirp.",
+        "scene_bed": "Soft synth pad, a few piano notes, distant motors and wind. Narration takes foreground; a faint three-note anomaly ends the scene."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R01-S01-SH01 city reference"
+      ],
+      "reference_shot_ids": [
+        "R01-S01-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 3280464,
+        "sha256": "284cc917a2e2f69d352c5d3491352a3deff09d883c11b9607c89e465f059b4e9",
+        "pixel_sha256": "ecc3b61f68f31d75ece74cd5ebb3f9e39a0b7422741136689f4eceaffeb8e177",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Two utility vehicles bring the same curved road closer."
+      }
+    },
+    {
+      "shot_id": "R01-S02-SH01",
+      "reel": "R01",
+      "scene": "R01-S02",
+      "scene_title": "Meet Pico",
+      "image_path": "keyframes/R01-S02-SH01_v001.png",
+      "screenplay_line": 170,
+      "prompt_line": 108,
+      "start_s": 6.0,
+      "end_s": 9.0,
+      "duration_s": 3.0,
+      "camera_movement": "Medium over-shoulder, slight push.",
+      "motion_and_edit": "Animate eye expression, subtle head tilt, map glow separately.",
+      "visual_target": "Pico in ground form at curved console, five articulated digits visible if hands appear, box helmet and cyan face in three-quarter profile; mountain view behind; abstract contour map with no letters.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Soft interface clicks.",
+        "scene_bed": "Console hum and two separate beeps; music loses its melodic layer."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R01-S01-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S01-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2803280,
+        "sha256": "c3d5f4c5d2e9e8bd45b1dcfa46525985e80cd3e30ae73907df25afe846e812d1",
+        "pixel_sha256": "7f4fe51c41737c05e68fc168f05a02b9ef8477c4057a1fbe81e703fc3eac4bfa",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Olive shell, cyan eyes and upright wheels read clearly. Frontal view replaces over-shoulder. Human-looking figures at right and an amber warning icon are visible already."
+      }
+    },
+    {
+      "shot_id": "R01-S02-SH02",
+      "reel": "R01",
+      "scene": "R01-S02",
+      "scene_title": "Meet Pico",
+      "image_path": "keyframes/R01-S02-SH02_v001.png",
+      "screenplay_line": 179,
+      "prompt_line": 140,
+      "start_s": 9.0,
+      "end_s": 12.0,
+      "duration_s": 3.0,
+      "camera_movement": "Insert close-up; rack focus effect.",
+      "motion_and_edit": "Map node flickers off; small alert pulses added in edit.",
+      "visual_target": "Dark cyan terrain display with abstract contour lines and one extinguished monitoring node; Pico’s green armored hand near console edge, alert light reflected in visor edge.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Two warning beeps.",
+        "scene_bed": "Console hum and two separate beeps; music loses its melodic layer."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R01-S02-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S02-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2527709,
+        "sha256": "f1230d116839e0fa6482719de6ba51fbebef5c2879509617bbf6378a65055212",
+        "pixel_sha256": "8480d633fcdcfbd0e3af57a9cd7fa247cc061551d4988ee6d94bdee0fea82fd1",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Contour display and dark node read clearly. Amber exclamation icon persists. Five digits visible."
+      }
+    },
+    {
+      "shot_id": "R01-S03-SH01",
+      "reel": "R01",
+      "scene": "R01-S03",
+      "scene_title": "The unknown threat",
+      "image_path": "keyframes/R01-S03-SH01_v001.png",
+      "screenplay_line": 209,
+      "prompt_line": 178,
+      "start_s": 12.0,
+      "end_s": 14.0,
+      "duration_s": 2.0,
+      "camera_movement": "Wide, low horizon; slow push.",
+      "motion_and_edit": "Move dust layer and faint sparks only.",
+      "visual_target": "Abandoned damaged remote monitoring station between steep rocky ridges, bent antenna, trailing dust, barely discernible enormous mechanical mass in far mist.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Wind; music cuts.",
+        "scene_bed": "Low mechanical resonance, foot impact and wind; music drops out before narration."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R01-S01-SH01 for geological style"
+      ],
+      "reference_shot_ids": [
+        "R01-S01-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2798812,
+        "sha256": "ee00604384787a6f5caa7b01ebd82971cda0188295f38e58c6e131b42ee3e585",
+        "pixel_sha256": "da4e8a51aeffaac9582dd138e273feb899e0efe16024a4d58a9938fa52176eff",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Red beam already visible above the damaged station before the foot and optic reveal."
+      }
+    },
+    {
+      "shot_id": "R01-S03-SH02",
+      "reel": "R01",
+      "scene": "R01-S03",
+      "scene_title": "The unknown threat",
+      "image_path": "keyframes/R01-S03-SH02_v001.png",
+      "screenplay_line": 218,
+      "prompt_line": 208,
+      "start_s": 14.0,
+      "end_s": 16.0,
+      "duration_s": 2.0,
+      "camera_movement": "Extreme low close-up; tiny impact shake.",
+      "motion_and_edit": "Lower isolated foot layer a short distance, dust burst and subtle camera shake.",
+      "visual_target": "A single massive graphite mechanical foot partly entering frame above gravel beside a small damaged outpost structure; angular original armor, no recognizable franchise design.",
+      "voice_refs": [
+        "N02"
+      ],
+      "sound_cues": {
+        "sync": "One deep mechanical thud.",
+        "scene_bed": "Low mechanical resonance, foot impact and wind; music drops out before narration."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R01-S03-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S03-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2908248,
+        "sha256": "0df741906d6f1f6ce34d8143807a61953093d9a379acb66f7062b6190d47b478",
+        "pixel_sha256": "815f540507a186864fa1b85c417021bc4d8159de964dc713b0f55a2ef73a7920",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Single foot dominates the station. Dust preserves impact depth."
+      }
+    },
+    {
+      "shot_id": "R01-S03-SH03",
+      "reel": "R01",
+      "scene": "R01-S03",
+      "scene_title": "The unknown threat",
+      "image_path": "keyframes/R01-S03-SH03_v001.png",
+      "screenplay_line": 227,
+      "prompt_line": 238,
+      "start_s": 16.0,
+      "end_s": 19.0,
+      "duration_s": 3.0,
+      "camera_movement": "Telephoto partial silhouette; slow tilt.",
+      "motion_and_edit": "Drift fog over optic; pulse red faintly; cut early.",
+      "visual_target": "Upper portion of an original towering dark robot barely visible behind fog; a narrow red optical strip and vague shoulder outline, outpost in lower edge for scale; no complete face or body.",
+      "voice_refs": [
+        "N02"
+      ],
+      "sound_cues": {
+        "sync": "Narration; low metallic resonance.",
+        "scene_bed": "Low mechanical resonance, foot impact and wind; music drops out before narration."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R01-S03-SH02"
+      ],
+      "reference_shot_ids": [
+        "R01-S03-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2304143,
+        "sha256": "3c4c36875d2d612933412dfbfddf23d4b6b8ef2a9f7cb7b03ebb8d9ec27eeae2",
+        "pixel_sha256": "ea9488edc557149b3921bcbc2d00768b41a6aef82c3d6b14059d8039a2d65854",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Fog conceals the body and isolates the narrow red optic."
+      }
+    },
+    {
+      "shot_id": "R01-S04-SH01",
+      "reel": "R01",
+      "scene": "R01-S04",
+      "scene_title": "Emergency discussion",
+      "image_path": "keyframes/R01-S04-SH01_v001.png",
+      "screenplay_line": 263,
+      "prompt_line": 274,
+      "start_s": 19.0,
+      "end_s": 23.0,
+      "duration_s": 4.0,
+      "camera_movement": "Wide, eye-level group; slow push.",
+      "motion_and_edit": "Subtle map pulses; small silhouettes remain nearly static.",
+      "visual_target": "Small council of three anonymous robot silhouettes around a luminous round map table in the same green facility; Pico visible at near edge, red danger shapes approaching abstract city contours.",
+      "voice_refs": [
+        "P01",
+        "P02"
+      ],
+      "sound_cues": {
+        "sync": "P01 and first part of P02.",
+        "scene_bed": "Low room tone; music nearly absent; leave a half beat after the question."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R01-S02-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S02-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 3004068,
+        "sha256": "f5fb97702bca8099426ce0471f12da8258eced88c63718ba8b042f6e6949fd08",
+        "pixel_sha256": "9b00578bfe2cf372599d62851871d93f446b4f1b57feb0c373fd99aeb3409cd2",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Three angular officials around cyan map with Pico at near edge."
+      }
+    },
+    {
+      "shot_id": "R01-S04-SH02",
+      "reel": "R01",
+      "scene": "R01-S04",
+      "scene_title": "Emergency discussion",
+      "image_path": "keyframes/R01-S04-SH02_v001.png",
+      "screenplay_line": 272,
+      "prompt_line": 306,
+      "start_s": 23.0,
+      "end_s": 26.0,
+      "duration_s": 3.0,
+      "camera_movement": "Close insert on map and officials’ hands.",
+      "motion_and_edit": "Expand red overlay slowly; shallow focus.",
+      "visual_target": "Abstract map of valley with red zone encroaching on cyan settlement nodes, a generic dark hand braced on table, no typography or numbers.",
+      "voice_refs": [
+        "P02",
+        "P03"
+      ],
+      "sound_cues": {
+        "sync": "P02 ends; silence.",
+        "scene_bed": "Low room tone; music nearly absent; leave a half beat after the question."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R01-S04-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S04-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 3006380,
+        "sha256": "7e4b18aa271ef1092af093b6a461b84ece41c2e99328dd1e1dbe3d28aa8c60b2",
+        "pixel_sha256": "617608fd32134821982455863a5bd6e399603b894e7616d4af296337e2b2b413",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Red advance and cyan nodes read clearly behind the braced hand."
+      }
+    },
+    {
+      "shot_id": "R01-S04-SH03",
+      "reel": "R01",
+      "scene": "R01-S04",
+      "scene_title": "Emergency discussion",
+      "image_path": "keyframes/R01-S04-SH03_v001.png",
+      "screenplay_line": 281,
+      "prompt_line": 336,
+      "start_s": 26.0,
+      "end_s": 29.0,
+      "duration_s": 3.0,
+      "camera_movement": "Medium close-up on Pico, slight push.",
+      "motion_and_edit": "Small head lift and eye change; keep geometry stable.",
+      "visual_target": "Pico ground mascot turns his cyan visor upward from the map, thoughtful expression, soft red reflection and green rim, anonymous officials blurred behind.",
+      "voice_refs": [
+        "P03"
+      ],
+      "sound_cues": {
+        "sync": "P03.",
+        "scene_bed": "Low room tone; music nearly absent; leave a half beat after the question."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R01-S04-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S04-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2374074,
+        "sha256": "178d661c7898b116b0b244b9fe2d5552515233a99354bdfed81397b943e691d4",
+        "pixel_sha256": "ac4c3cb7c1c1cfaa5e2df79abf74f07bfff734108f7642b7738194c213b05a6b",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Pico looks up with red rim light against defocused officials."
+      }
+    },
+    {
+      "shot_id": "R01-S05-SH01",
+      "reel": "R01",
+      "scene": "R01-S05",
+      "scene_title": "The last possibility",
+      "image_path": "keyframes/R01-S05-SH01_v001.png",
+      "screenplay_line": 314,
+      "prompt_line": 374,
+      "start_s": 29.0,
+      "end_s": 34.0,
+      "duration_s": 5.0,
+      "camera_movement": "Medium three-quarter view; slow push.",
+      "motion_and_edit": "Animate ring glow and Pico small gesture; no invented lettering.",
+      "visual_target": "Pico beside experimental communications console, concentric abstract star-map rings above the device, window shows distant transmission tower. Anonymous official reflected indistinctly.",
+      "voice_refs": [
+        "P04",
+        "P05"
+      ],
+      "sound_cues": {
+        "sync": "P04 then P05 starts.",
+        "scene_bed": "Rising electronics, brief pause before activation, one tactile click then a rising harmonic tone."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R01-S02-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S02-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2893173,
+        "sha256": "eb440541483fcb7cfc3068aa2dde4eb6a9a0521af75c36e3d86ac604eb2a73f2",
+        "pixel_sha256": "f0a33bd208cfbecc1437634ac9620846477ac5331c336de1064f991ddcfe5304",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Pico appears to touch the pad before the hovering hand insert. Check action order."
+      }
+    },
+    {
+      "shot_id": "R01-S05-SH02",
+      "reel": "R01",
+      "scene": "R01-S05",
+      "scene_title": "The last possibility",
+      "image_path": "keyframes/R01-S05-SH02_v001.png",
+      "screenplay_line": 323,
+      "prompt_line": 406,
+      "start_s": 34.0,
+      "end_s": 39.0,
+      "duration_s": 5.0,
+      "camera_movement": "Macro insert; locked camera.",
+      "motion_and_edit": "Animate simple press via alternate pose or cut; ring lights turn on in post.",
+      "visual_target": "Close-up of green armored five-finger robotic hand poised over a circular physical activation pad, dark interface rings reflected in the metal, central light still dim.",
+      "voice_refs": [
+        "P05"
+      ],
+      "sound_cues": {
+        "sync": "P05 finishes; click and harmonic rise.",
+        "scene_bed": "Rising electronics, brief pause before activation, one tactile click then a rising harmonic tone."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R01-S05-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S05-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2682948,
+        "sha256": "62cb2f7fd4dbe51dd66d7dd152e2ae38ec0d170a6a886e31a83a474061a890a1",
+        "pixel_sha256": "64b894274c2e50fcd28dfa4cc6cd1968b6283d6396eac05f24cdf5f6a7d88d8a",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Four fingers and thumb separate cleanly over the physical pad."
+      }
+    },
+    {
+      "shot_id": "R01-S06-SH01",
+      "reel": "R01",
+      "scene": "R01-S06",
+      "scene_title": "The distress signal",
+      "image_path": "keyframes/R01-S06-SH01_v001.png",
+      "screenplay_line": 353,
+      "prompt_line": 442,
+      "start_s": 39.0,
+      "end_s": 44.0,
+      "duration_s": 5.0,
+      "camera_movement": "Vertical extreme wide; tilt upward.",
+      "motion_and_edit": "Animate light accumulation then a narrow upward pulse; no explosion.",
+      "visual_target": "Tall elegant communications spire with circular antenna assembly rising above the green valley city, luminous emerald energy collecting at apex, darkening sky, visual scale emphasizes verticality.",
+      "voice_refs": [
+        "D01"
+      ],
+      "sound_cues": {
+        "sync": "Signal motif and D01 begins.",
+        "scene_bed": "Signal motif blooms; radio-filtered voice remains intelligible; ambient swell fades into a quiet unresolved tone."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R01-S01-SH01",
+        "R01-S05-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S01-SH01",
+        "R01-S05-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2811531,
+        "sha256": "416d30727736968ce43a7313c3c3b86f44967a20c3544ef1194714dfdaf3c458",
+        "pixel_sha256": "6b208d10a57484ba1c89754675e67b15be9e8f5e6c4878cbc658171c934ec01d",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Tower matches the window view. Emerald pulse against night is clear."
+      }
+    },
+    {
+      "shot_id": "R01-S06-SH02",
+      "reel": "R01",
+      "scene": "R01-S06",
+      "scene_title": "The distress signal",
+      "image_path": "keyframes/R01-S06-SH02_v001.png",
+      "screenplay_line": 362,
+      "prompt_line": 472,
+      "start_s": 44.0,
+      "end_s": 51.0,
+      "duration_s": 7.0,
+      "camera_movement": "Abstract cosmic tracking shot; forward drift.",
+      "motion_and_edit": "Animate streak and rings, receding pulse and fade.",
+      "visual_target": "A small emerald pulse with fine concentric wave ripples travelling upward through dark blue cosmic space, delicate stars and wispy nebula, huge negative space, no physical portal.",
+      "voice_refs": [
+        "D01"
+      ],
+      "sound_cues": {
+        "sync": "D01 finishes; tone fades.",
+        "scene_bed": "Signal motif blooms; radio-filtered voice remains intelligible; ambient swell fades into a quiet unresolved tone."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R01-S06-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S06-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 1430971,
+        "sha256": "68861ec284b2f387b8e9bb7eb1bf6b36fcf512a430c843134ed4eb5adc427520",
+        "pixel_sha256": "dca99df9c47d5f15d408ac918970da752c927bfaff526a2809709422f779bb14",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Green point and curved waves leave room for recession."
+      }
+    },
+    {
+      "shot_id": "R01-END",
+      "reel": "R01",
+      "scene": "R01-END",
+      "scene_title": "Hook",
+      "image_path": "keyframes/R01-END_v001.png",
+      "screenplay_line": 102,
+      "prompt_line": 1868,
+      "start_s": 51.0,
+      "end_s": 55.0,
+      "duration_s": 4.0,
+      "camera_movement": "Static card hold",
+      "motion_and_edit": "Hold one readable hook, then clean cut.",
+      "visual_target": "Dark world-colored card; text composed in edit.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Resolve or hold the last musical texture; no new narration.",
+        "scene_bed": "Resolve or hold the last musical texture; no new narration."
+      },
+      "scene_overlay": "SIGNAL TRANSMITTED / AWAITING RESPONSE…",
+      "visual_dependencies": [],
+      "reference_shot_ids": [],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 1260896,
+        "sha256": "ff4e8a3eef86b95d205b4841787a235f899039e847019748621295ebf85cb05c",
+        "pixel_sha256": "640db35e43fd83c2baee5ebe1aa6e501cb96dfdc73e69c00fb5ea13c790088aa",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Dark green plate with open center and faint arcs, no title baked in."
+      }
+    },
+    {
+      "shot_id": "R02-S01-SH01",
+      "reel": "R02",
+      "scene": "R02-S01",
+      "scene_title": "Another universe",
+      "image_path": "keyframes/R02-S01-SH01_v001.png",
+      "screenplay_line": 134,
+      "prompt_line": 512,
+      "start_s": 0.0,
+      "end_s": 4.0,
+      "duration_s": 4.0,
+      "camera_movement": "Extreme wide city; slow descending camera.",
+      "motion_and_edit": "Parallax buildings and sky; subtle traffic.",
+      "visual_target": "Monumental golden-bronze futuristic city with angular stepped towers and a vast oval championship stadium framed vertically, tiny transport silhouettes, early sunlight.",
+      "voice_refs": [
+        "N03"
+      ],
+      "sound_cues": {
+        "sync": "Narrator begins.",
+        "scene_bed": "Green signal chirp briefly; new rhythmic percussion and warm brass/synth texture."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Approved Rave city reference once created"
+      ],
+      "reference_shot_ids": [],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 3208628,
+        "sha256": "d54eafe7dcb077f6b4fd88fca4f1ee7e37349aae53437a4351635661c0c95f7d",
+        "pixel_sha256": "a25913373046cebfe2c4f5cb14a912720e76034a9e01af2ce64354bda4b0d216",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Angular skyline and oval arena establish the bronze palette."
+      }
+    },
+    {
+      "shot_id": "R02-S01-SH02",
+      "reel": "R02",
+      "scene": "R02-S01",
+      "scene_title": "Another universe",
+      "image_path": "keyframes/R02-S01-SH02_v001.png",
+      "screenplay_line": 143,
+      "prompt_line": 542,
+      "start_s": 4.0,
+      "end_s": 7.0,
+      "duration_s": 3.0,
+      "camera_movement": "Medium-wide public avenue; slow lateral pan.",
+      "motion_and_edit": "Move banner strips and light points; avoid crowd animation.",
+      "visual_target": "Broad graphite-and-bronze avenue leading toward stadium, anonymous compact mechanical competitors and utility robots as small silhouettes, angular banners with no lettering.",
+      "voice_refs": [
+        "N03"
+      ],
+      "sound_cues": {
+        "sync": "Narration concludes.",
+        "scene_bed": "Green signal chirp briefly; new rhythmic percussion and warm brass/synth texture."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S01-SH01"
+      ],
+      "reference_shot_ids": [
+        "R02-S01-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 3102232,
+        "sha256": "82725002041a74741956a13ddc783c76262a9aa85da8f4842095e69717b791d8",
+        "pixel_sha256": "47f693a574465d19eb56ab67a690039d66c3acfe7e6c3022ee509a5bd78f1f9c",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Avenue leads to the stadium with small robots for scale."
+      }
+    },
+    {
+      "shot_id": "R02-S02-SH01",
+      "reel": "R02",
+      "scene": "R02-S02",
+      "scene_title": "An unexpected message",
+      "image_path": "keyframes/R02-S02-SH01_v001.png",
+      "screenplay_line": 176,
+      "prompt_line": 578,
+      "start_s": 7.0,
+      "end_s": 11.0,
+      "duration_s": 4.0,
+      "camera_movement": "Insert close-up; gentle push.",
+      "motion_and_edit": "Animate waveform using vectors, flash gently.",
+      "visual_target": "Amber diagnostic screen with an incoming emerald waveform and circular signal icon, dark bronze housing, green reflection on nearby surface, no generated text.",
+      "voice_refs": [
+        "D01X"
+      ],
+      "sound_cues": {
+        "sync": "D01X begins.",
+        "scene_bed": "Reuse exact D01 excerpt with radio texture; local hum ducks under it."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R01-S06-SH02 as green signal reference"
+      ],
+      "reference_shot_ids": [
+        "R01-S06-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2248090,
+        "sha256": "a2281662612ecb74e3ed642c2dbd68bb2ee56c2437069b146fba4405d73230ec",
+        "pixel_sha256": "c23eddb973d3469fedb49801219060fa03b2044b9fee3265d8cea5d77fa45580",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Emerald waves and pulse echo the incoming signal on bronze housing."
+      }
+    },
+    {
+      "shot_id": "R02-S02-SH02",
+      "reel": "R02",
+      "scene": "R02-S02",
+      "scene_title": "An unexpected message",
+      "image_path": "keyframes/R02-S02-SH02_v001.png",
+      "screenplay_line": 185,
+      "prompt_line": 608,
+      "start_s": 11.0,
+      "end_s": 15.0,
+      "duration_s": 4.0,
+      "camera_movement": "Medium rear three-quarter; slight pan.",
+      "motion_and_edit": "Simple head turn or cut to alternate pose; waveform continues.",
+      "visual_target": "Anonymous angular robot official turns toward a large green waveform inside bronze communications room; silhouette, golden lights and dark consoles.",
+      "voice_refs": [
+        "D01X",
+        "R01"
+      ],
+      "sound_cues": {
+        "sync": "D01X ends; R01.",
+        "scene_bed": "Reuse exact D01 excerpt with radio texture; local hum ducks under it."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S02-SH01"
+      ],
+      "reference_shot_ids": [
+        "R02-S02-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2042443,
+        "sha256": "371a476c2e6f14719eaa240ef596b7e4e6ec244cd7f0ac6ee82a93c637ced85f",
+        "pixel_sha256": "a3e1c8f05ed51f761b89f75c049a1fc75ca2901d13b2ef56bda45454b7b6a686",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Angular official and green reflections carry the same monitor geometry."
+      }
+    },
+    {
+      "shot_id": "R02-S03-SH01",
+      "reel": "R02",
+      "scene": "R02-S03",
+      "scene_title": "The decision",
+      "image_path": "keyframes/R02-S03-SH01_v001.png",
+      "screenplay_line": 221,
+      "prompt_line": 644,
+      "start_s": 15.0,
+      "end_s": 19.0,
+      "duration_s": 4.0,
+      "camera_movement": "Wide tabletop composition; slow push.",
+      "motion_and_edit": "Pulse hologram and gentle depth shift.",
+      "visual_target": "Three anonymous robot officials around angular bronze command table, holographic two separated cosmic fields linked by a thin green path; no text.",
+      "voice_refs": [
+        "R02",
+        "R03"
+      ],
+      "sound_cues": {
+        "sync": "R02.",
+        "scene_bed": "Low thoughtful underscore; pauses between lines; no dramatic crowd sounds."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S02-SH02"
+      ],
+      "reference_shot_ids": [
+        "R02-S02-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2024077,
+        "sha256": "148902a776194f32df6a06d906fdb1b94a1232ed38c5987bc278982e359af12c",
+        "pixel_sha256": "b2683f1ca359f9696ebaff1428f0fe1dec1ffb461a75f50f543a84402ec05b18",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Three officials surround two linked fields on the table."
+      }
+    },
+    {
+      "shot_id": "R02-S03-SH02",
+      "reel": "R02",
+      "scene": "R02-S03",
+      "scene_title": "The decision",
+      "image_path": "keyframes/R02-S03-SH02_v001.png",
+      "screenplay_line": 230,
+      "prompt_line": 674,
+      "start_s": 19.0,
+      "end_s": 23.0,
+      "duration_s": 4.0,
+      "camera_movement": "Medium silhouette close-up; locked frame.",
+      "motion_and_edit": "Small hand movement or subtle push; no lip sync.",
+      "visual_target": "Anonymous leader in restrained angular armor seen in profile against amber backlight, hand resting on table, other officials indistinct.",
+      "voice_refs": [
+        "R03",
+        "R04"
+      ],
+      "sound_cues": {
+        "sync": "R03 then R04 off-camera.",
+        "scene_bed": "Low thoughtful underscore; pauses between lines; no dramatic crowd sounds."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S03-SH01"
+      ],
+      "reference_shot_ids": [
+        "R02-S03-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2017011,
+        "sha256": "3186a53ef63dae71fd56863daf31e7a75e1285671aa7dae4e2f8e6a44bb82358",
+        "pixel_sha256": "7afc7004eaf5ab386a09d9337aacd9b2169d52a8b0381bb261faac2ff87a9d58",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Profile, amber rim and resting hand carry the council beat."
+      }
+    },
+    {
+      "shot_id": "R02-S04-SH01",
+      "reel": "R02",
+      "scene": "R02-S04",
+      "scene_title": "A champion must rise",
+      "image_path": "keyframes/R02-S04-SH01_v001.png",
+      "screenplay_line": 260,
+      "prompt_line": 710,
+      "start_s": 23.0,
+      "end_s": 27.0,
+      "duration_s": 4.0,
+      "camera_movement": "Extreme wide from high stands; gradual descent.",
+      "motion_and_edit": "Sequential lighting, very slow push.",
+      "visual_target": "Empty oval futuristic championship arena, segmented graphite combat floor, amber light banks, stacked audience tiers in darkness, two opposing entrance tunnels, strong vertical depth.",
+      "voice_refs": [
+        "R05"
+      ],
+      "sound_cues": {
+        "sync": "R05 begins.",
+        "scene_bed": "Percussion begins to gather pace; relay clicks and cavernous reverb."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S01-SH01"
+      ],
+      "reference_shot_ids": [
+        "R02-S01-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2980589,
+        "sha256": "971042dbff3ea73168e8154c9b21bdd20b5808eabca5f690af97977976be0e3a",
+        "pixel_sha256": "6d54e5c38b8a373ad5e13adc56bd6195578dad7ef32ede6cd7b7e7e006308381",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Empty radial floor and opposing door align with the city exterior."
+      }
+    },
+    {
+      "shot_id": "R02-S04-SH02",
+      "reel": "R02",
+      "scene": "R02-S04",
+      "scene_title": "A champion must rise",
+      "image_path": "keyframes/R02-S04-SH02_v001.png",
+      "screenplay_line": 269,
+      "prompt_line": 740,
+      "start_s": 27.0,
+      "end_s": 31.0,
+      "duration_s": 4.0,
+      "camera_movement": "Low symmetrical view of ring; slow push.",
+      "motion_and_edit": "Sequential light sweep; tiny dust in beams.",
+      "visual_target": "Ground-level view across the empty arena toward opposite tunnel, architectural lights awakening, overhead bronze girders, no spectators or competitors.",
+      "voice_refs": [
+        "R05"
+      ],
+      "sound_cues": {
+        "sync": "R05 ends, percussion builds.",
+        "scene_bed": "Percussion begins to gather pace; relay clicks and cavernous reverb."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S04-SH01"
+      ],
+      "reference_shot_ids": [
+        "R02-S04-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2920589,
+        "sha256": "089a8dec28a6a58b2edc2de4abff03147485c65f21fbabc17af3d83bda8a44be",
+        "pixel_sha256": "2ce0307b04dbddf4a630965935dc6919cf5d68718ba930fd9e34289e6a42d41f",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Low centered floor view repeats the opposite entrance and amber ribs."
+      }
+    },
+    {
+      "shot_id": "R02-S05-SH01",
+      "reel": "R02",
+      "scene": "R02-S05",
+      "scene_title": "Opening the gateway",
+      "image_path": "keyframes/R02-S05-SH01_v001.png",
+      "screenplay_line": 299,
+      "prompt_line": 776,
+      "start_s": 31.0,
+      "end_s": 36.0,
+      "duration_s": 5.0,
+      "camera_movement": "Low wide, slow upward tilt.",
+      "motion_and_edit": "Rotate graphic rings independently; lights gather at center.",
+      "visual_target": "Huge circular portal apparatus standing upright in bronze graphite engineering chamber, layered mechanical rings, narrow amber light traces, center dark and empty, tiny technician silhouettes far below.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Mechanical rise and deep hum.",
+        "scene_bed": "Mechanical rotation, harmonic buildup, resonant pulse; system line after stabilization."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S03-SH01 for architecture"
+      ],
+      "reference_shot_ids": [
+        "R02-S03-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2222081,
+        "sha256": "08d3ab2d2fb26e9a2666a5eea244fbd4399621e6f8bd1459764c5c9b51dd82ad",
+        "pixel_sha256": "d1870652940a65223989e793663fea14ddf8d1032bc870b7546a2239d1e2aa37",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Inactive upright ring and tiny figures establish scale."
+      }
+    },
+    {
+      "shot_id": "R02-S05-SH02",
+      "reel": "R02",
+      "scene": "R02-S05",
+      "scene_title": "Opening the gateway",
+      "image_path": "keyframes/R02-S05-SH02_v001.png",
+      "screenplay_line": 308,
+      "prompt_line": 806,
+      "start_s": 36.0,
+      "end_s": 41.0,
+      "duration_s": 5.0,
+      "camera_movement": "Medium symmetrical view; slow push.",
+      "motion_and_edit": "Animate rotating rings, distortion and particles; keep chamber geometry stable.",
+      "visual_target": "Same upright ring apparatus now containing a stable luminous golden spatial distortion, concentric arcs and sparse particles, opaque luminous center with no person or recognizable destination.",
+      "voice_refs": [
+        "S01"
+      ],
+      "sound_cues": {
+        "sync": "Resonant pulse; S01.",
+        "scene_bed": "Mechanical rotation, harmonic buildup, resonant pulse; system line after stabilization."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S05-SH01"
+      ],
+      "reference_shot_ids": [
+        "R02-S05-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2322833,
+        "sha256": "abc4e00bae5c57b225673c548c5a0973fe41d1ee24704f7e2bfe5cfd41b89c47",
+        "pixel_sha256": "65b9e5d93639759f38bf6cd96bedd338f9fdee824f30dfe39adeb7ce9d86e4ad",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Gold vortex fills the same ring. No figure crosses."
+      }
+    },
+    {
+      "shot_id": "R02-S06-SH01",
+      "reel": "R02",
+      "scene": "R02-S06",
+      "scene_title": "The promise",
+      "image_path": "keyframes/R02-S06-SH01_v001.png",
+      "screenplay_line": 338,
+      "prompt_line": 842,
+      "start_s": 41.0,
+      "end_s": 45.0,
+      "duration_s": 4.0,
+      "camera_movement": "Close abstract detail; slow pullback.",
+      "motion_and_edit": "Ring shrinks into a streak; glow remains controlled.",
+      "visual_target": "Golden luminous energy ring dissolving into a compact outgoing pulse, dark cosmic backdrop with fine star field, no portal crossing.",
+      "voice_refs": [
+        "A01"
+      ],
+      "sound_cues": {
+        "sync": "A01 starts.",
+        "scene_bed": "Use shared signal motif with a warmer timbre; reply forward and intelligible."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S05-SH02",
+        "R01-S06-SH02"
+      ],
+      "reference_shot_ids": [
+        "R02-S05-SH02",
+        "R01-S06-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 1549894,
+        "sha256": "33984a110a892b81f2563aeafc3fbff8a0537321cd54187ce0d63c9a27d7f19d",
+        "pixel_sha256": "8177e72e2574c8589b79babf87df99969447836998c9d3f6421efdd85743b8a2",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Gold fragments surround the compact reply pulse."
+      }
+    },
+    {
+      "shot_id": "R02-S06-SH02",
+      "reel": "R02",
+      "scene": "R02-S06",
+      "scene_title": "The promise",
+      "image_path": "keyframes/R02-S06-SH02_v001.png",
+      "screenplay_line": 347,
+      "prompt_line": 872,
+      "start_s": 45.0,
+      "end_s": 49.0,
+      "duration_s": 4.0,
+      "camera_movement": "Wide cosmic view; tracking drift.",
+      "motion_and_edit": "Forward motion and fade; add subtle waveform motif.",
+      "visual_target": "Single golden signal pulse moving across deep navy space toward distant darkness, delicate concentric ripples reminiscent of the original green distress pulse.",
+      "voice_refs": [
+        "A01"
+      ],
+      "sound_cues": {
+        "sync": "A01 finishes; hopeful chord.",
+        "scene_bed": "Use shared signal motif with a warmer timbre; reply forward and intelligible."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R01-S06-SH02",
+        "R02-S06-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S06-SH02",
+        "R02-S06-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 1479964,
+        "sha256": "86aefef892651c0187c53c4347667e125e801ff7f7e89b55958df2dfc1767417",
+        "pixel_sha256": "21bee63a9a7932269cb9a39e8e05820581103aade164fde26a4efe453451afc6",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Gold arcs echo the green call but the pulse is similar in scale to the preceding shot. Check the intended widening."
+      }
+    },
+    {
+      "shot_id": "R02-END",
+      "reel": "R02",
+      "scene": "R02-END",
+      "scene_title": "Hook",
+      "image_path": "keyframes/R02-END_v001.png",
+      "screenplay_line": 104,
+      "prompt_line": 1876,
+      "start_s": 49.0,
+      "end_s": 55.0,
+      "duration_s": 6.0,
+      "camera_movement": "Static card hold",
+      "motion_and_edit": "Hold one readable hook, then clean cut.",
+      "visual_target": "Dark world-colored card; text composed in edit.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Resolve or hold the last musical texture; no new narration.",
+        "scene_bed": "Resolve or hold the last musical texture; no new narration."
+      },
+      "scene_overlay": "A CALL TO EVERY CHALLENGER / WHO WILL RISE? / The search for a champion begins.",
+      "visual_dependencies": [],
+      "reference_shot_ids": [],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 1531630,
+        "sha256": "0f31c0403bf93c74373752a9ed63dff45075efa24992ac5cbbbc696429c81c87",
+        "pixel_sha256": "9ef74570a4f23e94ee17093eb9080712754f5486e127c4c1ef4655e3d56bb1a3",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Open center and small gold pulse. Navy dominates instead of the requested graphite-brown."
+      }
+    },
+    {
+      "shot_id": "R03-S01-SH01",
+      "reel": "R03",
+      "scene": "R03-S01",
+      "scene_title": "Someone answered",
+      "image_path": "keyframes/R03-S01-SH01_v001.png",
+      "screenplay_line": 139,
+      "prompt_line": 912,
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "duration_s": 3.0,
+      "camera_movement": "Macro console close-up; slow push.",
+      "motion_and_edit": "Animate waveform and golden pulse in edit.",
+      "visual_target": "Same curved observation console from R01, gold waveform suddenly appearing against cyan contour display, no text, gold reflection on dark metal.",
+      "voice_refs": [
+        "A01X"
+      ],
+      "sound_cues": {
+        "sync": "Signal motif; A01X.",
+        "scene_bed": "Same signal motif, exact A01 excerpt; quiet piano returns, no celebration crowd."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R01-S02-SH02",
+        "R02-S06-SH02"
+      ],
+      "reference_shot_ids": [
+        "R01-S02-SH02",
+        "R02-S06-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2642648,
+        "sha256": "4dcfec8c256439572996222c49a755aeffc46db8ca0ac23c30bfca826b6e9826",
+        "pixel_sha256": "eee4d651588439bf62fd7992689c73de3cf6e3d7ef014d94d04ae34b4ccfaeb6",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Gold reply overlays the cyan terrain. Warning triangle persists from R01."
+      }
+    },
+    {
+      "shot_id": "R03-S01-SH02",
+      "reel": "R03",
+      "scene": "R03-S01",
+      "scene_title": "Someone answered",
+      "image_path": "keyframes/R03-S01-SH02_v001.png",
+      "screenplay_line": 148,
+      "prompt_line": 942,
+      "start_s": 3.0,
+      "end_s": 7.0,
+      "duration_s": 4.0,
+      "camera_movement": "Medium front three-quarter; push-in.",
+      "motion_and_edit": "Subtle eye change and head turn; no new body parts.",
+      "visual_target": "Pico ground robot at the same console, cyan visor eyes open in surprised relief, gold screen reflection, dim observatory and valley window behind.",
+      "voice_refs": [
+        "P06"
+      ],
+      "sound_cues": {
+        "sync": "P06; soft piano.",
+        "scene_bed": "Same signal motif, exact A01 excerpt; quiet piano returns, no celebration crowd."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R01-S02-SH01",
+        "R03-S01-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S02-SH01",
+        "R03-S01-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2770685,
+        "sha256": "e817924c0f09a47b0c77ecabc4f9df4df60c48ade240b3d5315765b827d0daf6",
+        "pixel_sha256": "2de29b9f9a2b9ef2f4482d5d08431e39dd8365c691af9298bbc4143ad985d3d4",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Gold visor reflection and cyan eyes read well. Human-looking background figures recur at right."
+      }
+    },
+    {
+      "shot_id": "R03-S02-SH01",
+      "reel": "R03",
+      "scene": "R03-S02",
+      "scene_title": "Something in the sky",
+      "image_path": "keyframes/R03-S02-SH01_v001.png",
+      "screenplay_line": 178,
+      "prompt_line": 980,
+      "start_s": 7.0,
+      "end_s": 11.0,
+      "duration_s": 4.0,
+      "camera_movement": "Over-shoulder toward window; slow track.",
+      "motion_and_edit": "Separate window, character silhouette, mountains and aurora; gentle drifting glow.",
+      "visual_target": "Pico ground form seen from behind at panoramic observatory window, distant layered mountains in cool twilight, a delicate golden aurora just forming above remote ridge, no visible portal.",
+      "voice_refs": [
+        "S02"
+      ],
+      "sound_cues": {
+        "sync": "S02; airy swell.",
+        "scene_bed": "Diagnostic tone, S02, gentle airy swell; leave a beat of wonder."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R03-S01-SH02"
+      ],
+      "reference_shot_ids": [
+        "R03-S01-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2540264,
+        "sha256": "fe3e0c3b2a121d4cf701b65a0d15b69e90de4ca6044e18c6f8064b57b021c9e7",
+        "pixel_sha256": "93db8e32e8cbc8a02ed5625fc05c3dc73ca6453f2a31b0e596537ba539c28619",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Rear view keeps the upright tires and gold ridge in sight."
+      }
+    },
+    {
+      "shot_id": "R03-S02-SH02",
+      "reel": "R03",
+      "scene": "R03-S02",
+      "scene_title": "Something in the sky",
+      "image_path": "keyframes/R03-S02-SH02_v001.png",
+      "screenplay_line": 187,
+      "prompt_line": 1012,
+      "start_s": 11.0,
+      "end_s": 15.0,
+      "duration_s": 4.0,
+      "camera_movement": "Wide exterior horizon view; locked camera.",
+      "motion_and_edit": "Animate aurora in restrained waves; subtle cloud drift.",
+      "visual_target": "Distant mountains and green technological valley at twilight, slender gold atmospheric ribbon above remote ridge, small city lights below, no ring, no portal, no figure.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Wonder beat; soft signal motif.",
+        "scene_bed": "Diagnostic tone, S02, gentle airy swell; leave a beat of wonder."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R03-S02-SH01",
+        "R01-S01-SH01"
+      ],
+      "reference_shot_ids": [
+        "R03-S02-SH01",
+        "R01-S01-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2029595,
+        "sha256": "6f2a7eaa6f2e7a9d1bc2b94493f5248074c294fa3017967a76fa3008d4aea8f3",
+        "pixel_sha256": "b14e84297eea12aed280159282a69b13df18d339c42b39df5b55c0a4fdedcf06",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Thin gold ribbon tracks the mountain silhouette in cool dusk."
+      }
+    },
+    {
+      "shot_id": "R03-S03-SH01",
+      "reel": "R03",
+      "scene": "R03-S03",
+      "scene_title": "The discovery",
+      "image_path": "keyframes/R03-S03-SH01_v001.png",
+      "screenplay_line": 223,
+      "prompt_line": 1048,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "duration_s": 5.0,
+      "camera_movement": "Over-shoulder hero composition; slow push.",
+      "motion_and_edit": "Animate scan sweep and marker pulse.",
+      "visual_target": "Pico ground mascot studying a broad terrain display with abstract contour lines and a single bright golden energy point near unmapped mountain region; cyan glass, green armor, coherent five-finger hand if shown; leave clean interface space for post text.",
+      "voice_refs": [
+        "P07",
+        "P08"
+      ],
+      "sound_cues": {
+        "sync": "P07; P08 begins.",
+        "scene_bed": "Scanner sweep, diagnostic chirp, voices close and clear; musical pulse builds."
+      },
+      "scene_overlay": "ENERGY SIGNATURE DETECTED",
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R01-S02-SH01",
+        "published energy-signal flyer REQUIRED before locking"
+      ],
+      "reference_shot_ids": [
+        "R01-S02-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2391849,
+        "sha256": "624caf215417e2c926592b5332844a5c5318cf06079722c7aa6a551366b656b1",
+        "pixel_sha256": "827f645ad78aafa3a692a2dba5842bdaa7d3fe518d7e413f32844a273e547e44",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "reference_required",
+        "note": "Gold map point visible. Frontal view replaces over-shoulder. Published flyer comparison still required."
+      }
+    },
+    {
+      "shot_id": "R03-S03-SH02",
+      "reel": "R03",
+      "scene": "R03-S03",
+      "scene_title": "The discovery",
+      "image_path": "keyframes/R03-S03-SH02_v001.png",
+      "screenplay_line": 232,
+      "prompt_line": 1080,
+      "start_s": 20.0,
+      "end_s": 24.0,
+      "duration_s": 4.0,
+      "camera_movement": "Medium close-up, eye-level; hold.",
+      "motion_and_edit": "Eye change and small nod.",
+      "visual_target": "Pico in same room turns toward an off-screen official, confident but humble cyan expression, golden map glow on visor, blurred console behind.",
+      "voice_refs": [
+        "P08",
+        "P09"
+      ],
+      "sound_cues": {
+        "sync": "P08 ends; P09.",
+        "scene_bed": "Scanner sweep, diagnostic chirp, voices close and clear; musical pulse builds."
+      },
+      "scene_overlay": "ENERGY SIGNATURE DETECTED",
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R03-S03-SH01"
+      ],
+      "reference_shot_ids": [
+        "R03-S03-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2311126,
+        "sha256": "6958280451f3285900cc8f7330a21acb7719179ed609e69cd6b8a3757a945371",
+        "pixel_sha256": "d6f75e69ed2d20214cec47f1b5132a252fb982953341bd419f34f1298501b5ff",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Gold reflection crosses visor as Pico turns. Console remains in view."
+      }
+    },
+    {
+      "shot_id": "R03-S04-SH01",
+      "reel": "R03",
+      "scene": "R03-S04",
+      "scene_title": "The mission",
+      "image_path": "keyframes/R03-S04-SH01_v001.png",
+      "screenplay_line": 265,
+      "prompt_line": 1118,
+      "start_s": 24.0,
+      "end_s": 29.0,
+      "duration_s": 5.0,
+      "camera_movement": "Medium-wide map table; gentle orbit illusion.",
+      "motion_and_edit": "Animate route trace ending before marker; overlay actual wording separately.",
+      "visual_target": "Pico beside enlarged abstract terrain map in command alcove, incomplete path fading into unmapped mountain contours, anonymous official silhouette opposite, golden marker offset from route.",
+      "voice_refs": [
+        "P10"
+      ],
+      "sound_cues": {
+        "sync": "P10.",
+        "scene_bed": "Soft map confirmation tone, clear dialogue, rising adventurous score."
+      },
+      "scene_overlay": "DESTINATION: UNKNOWN / OBJECTIVE: LOCATE THE GATEWAY",
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R01-S04-SH01",
+        "R03-S03-SH01"
+      ],
+      "reference_shot_ids": [
+        "R01-S04-SH01",
+        "R03-S03-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2386958,
+        "sha256": "fe6e8b2b2d709d02b4006838c6dc5860e43ba6be0c9b31696b48375ea32a1ea9",
+        "pixel_sha256": "da88e1c10b14fb385fabe265151bfc2d26f88bc9ab316f69a981eae4afe59cc4",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Dotted route appears to reach the beacon. Check whether enough of the path reads as unknown."
+      }
+    },
+    {
+      "shot_id": "R03-S04-SH02",
+      "reel": "R03",
+      "scene": "R03-S04",
+      "scene_title": "The mission",
+      "image_path": "keyframes/R03-S04-SH02_v001.png",
+      "screenplay_line": 274,
+      "prompt_line": 1150,
+      "start_s": 29.0,
+      "end_s": 33.0,
+      "duration_s": 4.0,
+      "camera_movement": "Close-up reaction; gentle push.",
+      "motion_and_edit": "Tiny nod, interface slides in post.",
+      "visual_target": "Pico nods with attentive cyan visor eyes; map light illuminates olive armor, open dark space beside face for a small mission interface added later.",
+      "voice_refs": [
+        "P11"
+      ],
+      "sound_cues": {
+        "sync": "P11; confirmation chime.",
+        "scene_bed": "Soft map confirmation tone, clear dialogue, rising adventurous score."
+      },
+      "scene_overlay": "DESTINATION: UNKNOWN / OBJECTIVE: LOCATE THE GATEWAY",
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R03-S04-SH01"
+      ],
+      "reference_shot_ids": [
+        "R03-S04-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2455517,
+        "sha256": "579d983cbe355f29b25c94b381955b1907cafdc3a1b55e551051e30cc21bc029",
+        "pixel_sha256": "dfd8ce9c7ba2004e7d208b849a44ba744e88085caff659e730ce7207f3ca6fe2",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Cyan motion arcs beside the helmet occupy part of the mission overlay space."
+      }
+    },
+    {
+      "shot_id": "R03-S05-SH01",
+      "reel": "R03",
+      "scene": "R03-S05",
+      "scene_title": "Preparation",
+      "image_path": "keyframes/R03-S05-SH01_v001.png",
+      "screenplay_line": 304,
+      "prompt_line": 1188,
+      "start_s": 33.0,
+      "end_s": 36.0,
+      "duration_s": 3.0,
+      "camera_movement": "Macro wheel detail; short lateral slide.",
+      "motion_and_edit": "Wheel rotates slightly or use alternate frame; no rotor visible.",
+      "visual_target": "Close-up of one of Pico’s four upright thick road wheels with worn rubber tread and mechanical rim, green chassis behind, workshop floor and cyan utility reflections.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Mechanical engagement click.",
+        "scene_bed": "Mechanical clicks, motor spool, S03, music adds light percussion."
+      },
+      "scene_overlay": "NAVIGATION SYSTEMS ONLINE",
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available"
+      ],
+      "reference_shot_ids": [],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2852178,
+        "sha256": "7264a51c1e03d8bb614f93a85f1b8d24c2fd01d62fc7ea9604370e675f207ec8",
+        "pixel_sha256": "88e36f80817f159f2dc1b45d8fe4c20a56d4cbb2c9c4825f780c06c8491fe130",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Upright wheel shows worn tread and spoke detail."
+      }
+    },
+    {
+      "shot_id": "R03-S05-SH02",
+      "reel": "R03",
+      "scene": "R03-S05",
+      "scene_title": "Preparation",
+      "image_path": "keyframes/R03-S05-SH02_v001.png",
+      "screenplay_line": 313,
+      "prompt_line": 1220,
+      "start_s": 36.0,
+      "end_s": 39.0,
+      "duration_s": 3.0,
+      "camera_movement": "Insert diagnostic console; fast cut.",
+      "motion_and_edit": "Indicator lights sequence; hand motion optional.",
+      "visual_target": "Pico ground robot’s green five-finger hand near charging/diagnostic interface in departure bay, simple physical connectors and cyan indicator lights, no typography.",
+      "voice_refs": [
+        "S03"
+      ],
+      "sound_cues": {
+        "sync": "Two tactile clicks.",
+        "scene_bed": "Mechanical clicks, motor spool, S03, music adds light percussion."
+      },
+      "scene_overlay": "NAVIGATION SYSTEMS ONLINE",
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R03-S05-SH01"
+      ],
+      "reference_shot_ids": [
+        "R03-S05-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2892135,
+        "sha256": "664850c164eda2f05c5beb35e70c90c2693911c006045570495284670d4a8a08",
+        "pixel_sha256": "c4cc1d6175dc458fde606e7781e4fc22c0eaac8644d7324b314c0ae23c6f74c4",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Four fingers and thumb visible beside the cyan diagnostic socket."
+      }
+    },
+    {
+      "shot_id": "R03-S05-SH03",
+      "reel": "R03",
+      "scene": "R03-S05",
+      "scene_title": "Preparation",
+      "image_path": "keyframes/R03-S05-SH03_v001.png",
+      "screenplay_line": 322,
+      "prompt_line": 1252,
+      "start_s": 39.0,
+      "end_s": 42.0,
+      "duration_s": 3.0,
+      "camera_movement": "Medium frontal hero frame; slight push.",
+      "motion_and_edit": "Blink, head lift, tiny wheel movement.",
+      "visual_target": "Full ground-form Pico with four upright road wheels, visor bright cyan, standing in workshop doorway with warm light beyond, original proportions intact.",
+      "voice_refs": [
+        "S03"
+      ],
+      "sound_cues": {
+        "sync": "S03; music swells.",
+        "scene_bed": "Mechanical clicks, motor spool, S03, music adds light percussion."
+      },
+      "scene_overlay": "NAVIGATION SYSTEMS ONLINE",
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R03-S05-SH01"
+      ],
+      "reference_shot_ids": [
+        "R03-S05-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2921373,
+        "sha256": "1a4d2dff35b0a3b45c291f1cb98ff28b899716083dba21f03395a1bd19d0e5e9",
+        "pixel_sha256": "ccf366441c339c96a462e7423ca08aca9494b2085c71bea389b5f0d3bcdac5b8",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Three tires clear and part of a fourth behind chassis. Viewer-left hand has four clear digits with possible overlap. Warm daylight beyond door contrasts with twilight road."
+      }
+    },
+    {
+      "shot_id": "R03-S06-SH01",
+      "reel": "R03",
+      "scene": "R03-S06",
+      "scene_title": "The first step",
+      "image_path": "keyframes/R03-S06-SH01_v001.png",
+      "screenplay_line": 352,
+      "prompt_line": 1290,
+      "start_s": 42.0,
+      "end_s": 46.0,
+      "duration_s": 4.0,
+      "camera_movement": "Low rear three-quarter; slow pullback.",
+      "motion_and_edit": "Slow wheel roll or short translation, background parallax.",
+      "visual_target": "Pico ground-form rover at start of winding paved road, city structures behind at edge, tall layered mountains ahead, faint gold aurora on distant ridge, open vertical depth.",
+      "voice_refs": [
+        "N04"
+      ],
+      "sound_cues": {
+        "sync": "N04 begins; motor softly.",
+        "scene_bed": "Adventurous score rises; motor and wind; narrator has room; final sustained note."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R03-S02-SH02",
+        "R03-S05-SH03"
+      ],
+      "reference_shot_ids": [
+        "R03-S02-SH02",
+        "R03-S05-SH03"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2775489,
+        "sha256": "deaedd8684d88418d16637c5be078cb2a18976a76302bd59d35260cf05102e05",
+        "pixel_sha256": "13ba634490509c2ce9c46e0f57566e50739a73a64a8465ebb119d3d3db40a333",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Rear rover silhouette follows cyan road edge toward the ribbon."
+      }
+    },
+    {
+      "shot_id": "R03-S06-SH02",
+      "reel": "R03",
+      "scene": "R03-S06",
+      "scene_title": "The first step",
+      "image_path": "keyframes/R03-S06-SH02_v001.png",
+      "screenplay_line": 361,
+      "prompt_line": 1322,
+      "start_s": 46.0,
+      "end_s": 51.0,
+      "duration_s": 5.0,
+      "camera_movement": "Extreme wide high angle; pullback.",
+      "motion_and_edit": "Pan/zoom out; character movement restrained; road stays fixed.",
+      "visual_target": "Tiny recognizable green Pico driving just a short distance onto a long winding road leading through vast twilight mountains, green city behind, subtle golden sky signal far away, no gateway ring.",
+      "voice_refs": [
+        "N04"
+      ],
+      "sound_cues": {
+        "sync": "N04 ends; adventurous chord.",
+        "scene_bed": "Adventurous score rises; motor and wind; narrator has room; final sustained note."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Pico_school_Cat_Mascot.png",
+        "approved Pico ground style sheet if available",
+        "R03-S06-SH01"
+      ],
+      "reference_shot_ids": [
+        "R03-S06-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2926022,
+        "sha256": "2a078513fd1249af4f4c3ced8ae958b5ea55a1c1240098922aca72220835dbaf",
+        "pixel_sha256": "ae370234cd124e8a971defcd93156f9470d55e4b1f288cfa40f4fa8fa3ceea56",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Wider road view repeats the departure angle. Pico remains relatively large for the requested distant high angle."
+      }
+    },
+    {
+      "shot_id": "R03-END",
+      "reel": "R03",
+      "scene": "R03-END",
+      "scene_title": "Hook",
+      "image_path": "keyframes/R03-END_v001.png",
+      "screenplay_line": 106,
+      "prompt_line": 1884,
+      "start_s": 51.0,
+      "end_s": 55.0,
+      "duration_s": 4.0,
+      "camera_movement": "Static card hold",
+      "motion_and_edit": "Hold one readable hook, then clean cut.",
+      "visual_target": "Dark world-colored card; text composed in edit.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Resolve or hold the last musical texture; no new narration.",
+        "scene_bed": "Resolve or hold the last musical texture; no new narration."
+      },
+      "scene_overlay": "MISSION INITIATED / The unknown awaits.",
+      "visual_dependencies": [],
+      "reference_shot_ids": [],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 1476111,
+        "sha256": "53adbe155833188c72ea6656fa2e1f2836b4f1ede06b2d91a4750a50c2fb5a63",
+        "pixel_sha256": "39ea64e5c45272c6985e889d17a322b8595dde05b4fcc697028db79744a3b99a",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Deep teal center clear for type, warm edge and faint terrain below."
+      }
+    },
+    {
+      "shot_id": "R04-S01-SH01",
+      "reel": "R04",
+      "scene": "R04-S01",
+      "scene_title": "The tournament begins",
+      "image_path": "keyframes/R04-S01-SH01_v001.png",
+      "screenplay_line": 128,
+      "prompt_line": 1364,
+      "start_s": 0.0,
+      "end_s": 4.0,
+      "duration_s": 4.0,
+      "camera_movement": "Extreme wide vertical city night; slow push.",
+      "motion_and_edit": "Animate fireworks and smoke separately, parallax city.",
+      "visual_target": "Same golden-bronze skyline and giant oval stadium at night, fireworks fanning upward above towers, amber streets, spectators only as tiny silhouettes, clean vertical composition.",
+      "voice_refs": [
+        "T01"
+      ],
+      "sound_cues": {
+        "sync": "Firework pops; T01 starts.",
+        "scene_bed": "Crowd ambience, fireworks pops, bold percussion, announcer T01."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S01-SH01"
+      ],
+      "reference_shot_ids": [
+        "R02-S01-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 3347134,
+        "sha256": "e48f169b6533c7b48e661e0e33c34940bb6ae2d3192202af1712920ab90415f5",
+        "pixel_sha256": "98a1d6dc48d3eae4b3bf8439dac21af40eb398d9bd8f866652d982f817c85958",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Fireworks and amber streets preserve the R02 skyline at night."
+      }
+    },
+    {
+      "shot_id": "R04-S01-SH02",
+      "reel": "R04",
+      "scene": "R04-S01",
+      "scene_title": "The tournament begins",
+      "image_path": "keyframes/R04-S01-SH02_v001.png",
+      "screenplay_line": 137,
+      "prompt_line": 1394,
+      "start_s": 4.0,
+      "end_s": 7.0,
+      "duration_s": 3.0,
+      "camera_movement": "Wide approach to stadium; low angle.",
+      "motion_and_edit": "Tiny silhouette movement or light sweeps; banners sway.",
+      "visual_target": "Crowd silhouettes flowing toward monumental arena entrance under gold spotlights, angular architecture and unlettered banners, festival atmosphere without distinct crowd faces.",
+      "voice_refs": [
+        "T01"
+      ],
+      "sound_cues": {
+        "sync": "T01 ends; crowd rises.",
+        "scene_bed": "Crowd ambience, fireworks pops, bold percussion, announcer T01."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R02-S04-SH01",
+        "R04-S01-SH01"
+      ],
+      "reference_shot_ids": [
+        "R02-S04-SH01",
+        "R04-S01-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 3069971,
+        "sha256": "57376f2de7645dcd0541a7cb1956dbfb59a1f604bf471a38a892100335b19291",
+        "pixel_sha256": "045d9a69ebf1809e0741b33fe5d3cf674cd377d9b57fbedf84cc4a3c904e66af",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Crowd and plain chevron banners lead toward the arena."
+      }
+    },
+    {
+      "shot_id": "R04-S02-SH01",
+      "reel": "R04",
+      "scene": "R04-S02",
+      "scene_title": "The challengers",
+      "image_path": "keyframes/R04-S02-SH01_v001.png",
+      "screenplay_line": 167,
+      "prompt_line": 1430,
+      "start_s": 7.0,
+      "end_s": 9.0,
+      "duration_s": 2.0,
+      "camera_movement": "Macro insert; locked frame.",
+      "motion_and_edit": "Two still poses or small rigid motion.",
+      "visual_target": "Anonymous competitor’s dark mechanical fist closing near training rack, angular armor unlike Rave, amber light catching knuckles, no identifiable face.",
+      "voice_refs": [
+        "T02"
+      ],
+      "sound_cues": {
+        "sync": "Metal click; T02 begins.",
+        "scene_bed": "Rhythmic metallic clicks aligned with cuts, announcer T02, crowd muffled."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R04-S01-SH02 for palette"
+      ],
+      "reference_shot_ids": [
+        "R04-S01-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2981831,
+        "sha256": "42c2506f6f13d1789f14c4ad076d8879c864561c52c6f59c18ed3fd29ec12bc7",
+        "pixel_sha256": "a23dda80962c9c84972bfa9e1c5b87132f0b4c8dabd55b417cc8f96be3c97646",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Dark fist and rack read clearly against the outdoor fireworks."
+      }
+    },
+    {
+      "shot_id": "R04-S02-SH02",
+      "reel": "R04",
+      "scene": "R04-S02",
+      "scene_title": "The challengers",
+      "image_path": "keyframes/R04-S02-SH02_v001.png",
+      "screenplay_line": 176,
+      "prompt_line": 1460,
+      "start_s": 9.0,
+      "end_s": 11.0,
+      "duration_s": 2.0,
+      "camera_movement": "Extreme low angle; short slide.",
+      "motion_and_edit": "Simple step via pose cut; avoid foot morphing.",
+      "visual_target": "Anonymous heavy armored robot boots on graphite staging floor, strip lights reflected in metal, other blurred legs far behind, no yellow hero design.",
+      "voice_refs": [
+        "T02"
+      ],
+      "sound_cues": {
+        "sync": "Footstep percussion.",
+        "scene_bed": "Rhythmic metallic clicks aligned with cuts, announcer T02, crowd muffled."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R04-S02-SH01"
+      ],
+      "reference_shot_ids": [
+        "R04-S02-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2832438,
+        "sha256": "53b2f2bd21d1ceba35bcc4c3a9496b99e7f471dd54dfea7e7bfe5e806e0d1c0c",
+        "pixel_sha256": "c8c497755b7e65351e5ee8cf9cd835dfa05821c7691fbf2afbbce7536472fc14",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Low view of graphite boots maintains rack and floor lighting."
+      }
+    },
+    {
+      "shot_id": "R04-S02-SH03",
+      "reel": "R04",
+      "scene": "R04-S02",
+      "scene_title": "The challengers",
+      "image_path": "keyframes/R04-S02-SH03_v001.png",
+      "screenplay_line": 185,
+      "prompt_line": 1490,
+      "start_s": 11.0,
+      "end_s": 14.0,
+      "duration_s": 3.0,
+      "camera_movement": "Medium-wide silhouette line; slow lateral drift.",
+      "motion_and_edit": "Light sweeps, minimal movement.",
+      "visual_target": "Several anonymous competitor silhouettes at staging racks, varied original mechanical shapes, backlit by amber strips, no full facial detail, no weapons foregrounded.",
+      "voice_refs": [
+        "T02"
+      ],
+      "sound_cues": {
+        "sync": "T02 ends; sudden muffled ambience.",
+        "scene_bed": "Rhythmic metallic clicks aligned with cuts, announcer T02, crowd muffled."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "R04-S02-SH01"
+      ],
+      "reference_shot_ids": [
+        "R04-S02-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2772000,
+        "sha256": "a0237753dfba68710afd830af7c81c1cdae99f7e7204484b2d02288c70b44407",
+        "pixel_sha256": "4ebb25005e7f38b9e5d55bd6d261f00e8f7494a0411d6b95dec4866e4ecff0de",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Amber racks and anonymous silhouettes carry staging indoors."
+      }
+    },
+    {
+      "shot_id": "R04-S03-SH01",
+      "reel": "R04",
+      "scene": "R04-S03",
+      "scene_title": "Meet Rave",
+      "image_path": "keyframes/R04-S03-SH01_v001.png",
+      "screenplay_line": 215,
+      "prompt_line": 1526,
+      "start_s": 14.0,
+      "end_s": 19.0,
+      "duration_s": 5.0,
+      "camera_movement": "Medium-wide intimate composition; slow push.",
+      "motion_and_edit": "Subtle eye movement and breathing-like torso motion only; optional 3D seated render.",
+      "visual_target": "Rave mascot seated on graphite bench in quiet angular locker/preparation room, yellow-black weathered armor, rounded box visor and amber eyes, original compact proportions, hands relaxed, small green broadcast screen nearby.",
+      "voice_refs": [
+        "D01Y"
+      ],
+      "sound_cues": {
+        "sync": "Muffled crowd; room tone.",
+        "scene_bed": "Muffled crowd through walls, quiet hum, exact D01 excerpt, score stripped to soft pulse."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Rave_Battlebot_Mascot.png",
+        "approved Rave style sheet if available",
+        "R04-S02-SH03"
+      ],
+      "reference_shot_ids": [
+        "R04-S02-SH03"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2830970,
+        "sha256": "3c41544011ea9a22398d89fb5cfa8b1c20861bb62dced837edb9a21fcb5e13eb",
+        "pixel_sha256": "deab9ea27521f46504ff9ecf2a1396258fc4be761adbefb9d8e532bc3d52cbed",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Weathered yellow compact biped on bench with amber eyes and helmet 03."
+      }
+    },
+    {
+      "shot_id": "R04-S03-SH02",
+      "reel": "R04",
+      "scene": "R04-S03",
+      "scene_title": "Meet Rave",
+      "image_path": "keyframes/R04-S03-SH02_v001.png",
+      "screenplay_line": 224,
+      "prompt_line": 1558,
+      "start_s": 19.0,
+      "end_s": 23.0,
+      "duration_s": 4.0,
+      "camera_movement": "Close-up visor; slight push.",
+      "motion_and_edit": "Eye expression changes from thoughtful to focused.",
+      "visual_target": "Rave looks up toward offscreen display, warm amber eyes and a subtle green reflected waveform on black visor, recognizable helmet and side plate, no human mouth or redesign.",
+      "voice_refs": [
+        "D01Y"
+      ],
+      "sound_cues": {
+        "sync": "D01Y; quiet pulse.",
+        "scene_bed": "Muffled crowd through walls, quiet hum, exact D01 excerpt, score stripped to soft pulse."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Rave_Battlebot_Mascot.png",
+        "approved Rave style sheet if available",
+        "R04-S03-SH01",
+        "R01-S06-SH02"
+      ],
+      "reference_shot_ids": [
+        "R04-S03-SH01",
+        "R01-S06-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2946428,
+        "sha256": "7369d2ddbd495e984fea0746b2b2c0c726c4d9054ad299238a7e1fd46c0f6f9e",
+        "pixel_sha256": "2e21a9c0665556f53e4dfa5a36c0e8e9da788c1923389280b1cc18e0f0af9fa5",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Green reflection and upward gaze are visible. Frame includes legs and bench beyond the scripted visor close-up."
+      }
+    },
+    {
+      "shot_id": "R04-S04-SH01",
+      "reel": "R04",
+      "scene": "R04-S04",
+      "scene_title": "The decision",
+      "image_path": "keyframes/R04-S04-SH01_v001.png",
+      "screenplay_line": 257,
+      "prompt_line": 1596,
+      "start_s": 23.0,
+      "end_s": 27.0,
+      "duration_s": 4.0,
+      "camera_movement": "Close-up hand and torso; subtle upward tilt.",
+      "motion_and_edit": "Use alternate poses or rigid rig; no invented fingers.",
+      "visual_target": "Rave’s original yellow graphite armored hand closing deliberately, matching arm and chest details, shallow depth, muted amber locker light, correct existing hand geometry.",
+      "voice_refs": [
+        "N05"
+      ],
+      "sound_cues": {
+        "sync": "N05; metallic click.",
+        "scene_bed": "Narration N05, one mechanical click, distant announcement T03, score builds."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Rave_Battlebot_Mascot.png",
+        "approved Rave style sheet if available",
+        "R04-S03-SH01"
+      ],
+      "reference_shot_ids": [
+        "R04-S03-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2723676,
+        "sha256": "d3c7de677aaa2644e454e32a67f30f90a11f972e3c4a6a60ee01070595831a22",
+        "pixel_sha256": "2fe56df9673a4877f452a34b66af940a6655302ef72e4d877dd426ac701fdafc",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Already standing with closed fist in full view instead of hand and torso insert."
+      }
+    },
+    {
+      "shot_id": "R04-S04-SH02",
+      "reel": "R04",
+      "scene": "R04-S04",
+      "scene_title": "The decision",
+      "image_path": "keyframes/R04-S04-SH02_v001.png",
+      "screenplay_line": 266,
+      "prompt_line": 1628,
+      "start_s": 27.0,
+      "end_s": 31.0,
+      "duration_s": 4.0,
+      "camera_movement": "Medium full-body three-quarter; slow push.",
+      "motion_and_edit": "Small weight shift and head turn; hold at name call.",
+      "visual_target": "Rave standing in same preparation room facing luminous tunnel doorway, compact bipedal stance, amber eyes focused, yellow and graphite armor unchanged.",
+      "voice_refs": [
+        "N05",
+        "T03"
+      ],
+      "sound_cues": {
+        "sync": "T03; rising percussion.",
+        "scene_bed": "Narration N05, one mechanical click, distant announcement T03, score builds."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Rave_Battlebot_Mascot.png",
+        "approved Rave style sheet if available",
+        "R04-S03-SH01"
+      ],
+      "reference_shot_ids": [
+        "R04-S03-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2764798,
+        "sha256": "2ca80edd861434fef317bc0596e63b9fbecc683fd36239af836095fdb1530749",
+        "pixel_sha256": "16518f4b8b347fab469729f34f5c14b8b9f5ab9bb15e31ae23bb615bc9525fc7",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Near-repeat of preceding standing pose. Slightly raised fist and brighter doorway."
+      }
+    },
+    {
+      "shot_id": "R04-S05-SH01",
+      "reel": "R04",
+      "scene": "R04-S05",
+      "scene_title": "Entering the arena",
+      "image_path": "keyframes/R04-S05-SH01_v001.png",
+      "screenplay_line": 295,
+      "prompt_line": 1666,
+      "start_s": 31.0,
+      "end_s": 35.0,
+      "duration_s": 4.0,
+      "camera_movement": "Low close-up tracking; forward movement.",
+      "motion_and_edit": "Existing 3D walk clip if verified, otherwise two pose cuts and floor pan.",
+      "visual_target": "Rave’s recognizable yellow graphite armored boots stepping along segmented dark tunnel floor, warm arena light stretching ahead, no other fighters.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Two synced heavy footsteps.",
+        "scene_bed": "Footsteps synced, crowd rises from muffled to full, percussion and brass swell; no dialogue."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Rave_Battlebot_Mascot.png",
+        "approved Rave style sheet if available",
+        "R04-S04-SH02"
+      ],
+      "reference_shot_ids": [
+        "R04-S04-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2755409,
+        "sha256": "75320ade4d6a175376f85e23e7fad7178b368bfede97366803e2877b97764641",
+        "pixel_sha256": "c946d6f96547f212b47cad6beb57f3be813f3075e8892c1cff7fda5c86a3ee2d",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Entire walking figure visible instead of low boot detail. Green monitor shifts to viewer left."
+      }
+    },
+    {
+      "shot_id": "R04-S05-SH02",
+      "reel": "R04",
+      "scene": "R04-S05",
+      "scene_title": "Entering the arena",
+      "image_path": "keyframes/R04-S05-SH02_v001.png",
+      "screenplay_line": 304,
+      "prompt_line": 1698,
+      "start_s": 35.0,
+      "end_s": 39.0,
+      "duration_s": 4.0,
+      "camera_movement": "Rear full-body tracking; slow approach.",
+      "motion_and_edit": "Short 3D walk or layered translation with pose changes; depth push.",
+      "visual_target": "Rave viewed from behind walking toward a vast brightly lit arena opening through angular dark bronze tunnel, original compact biped silhouette and yellow armor, luminous gold edges.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Crowd builds; music swells.",
+        "scene_bed": "Footsteps synced, crowd rises from muffled to full, percussion and brass swell; no dialogue."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Rave_Battlebot_Mascot.png",
+        "approved Rave style sheet if available",
+        "R04-S05-SH01",
+        "R02-S04-SH02"
+      ],
+      "reference_shot_ids": [
+        "R04-S05-SH01",
+        "R02-S04-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2948323,
+        "sha256": "093608e1245ca0626a0eb680e0cf7d3d033d73afa33548e4a8e07b13bfce3b43",
+        "pixel_sha256": "ed97d77bc65c012e5ac44d0645b8e8539e984102025b9356737d0faf3e1de159",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Rear silhouette heads into the lit tunnel with clear armor separation."
+      }
+    },
+    {
+      "shot_id": "R04-S05-SH03",
+      "reel": "R04",
+      "scene": "R04-S05",
+      "scene_title": "Entering the arena",
+      "image_path": "keyframes/R04-S05-SH03_v001.png",
+      "screenplay_line": 313,
+      "prompt_line": 1730,
+      "start_s": 39.0,
+      "end_s": 43.0,
+      "duration_s": 4.0,
+      "camera_movement": "Wide silhouette threshold; slow pullback.",
+      "motion_and_edit": "Light bloom controlled; silhouette movement into light.",
+      "visual_target": "Rave stepping out of shadow at arena threshold, bright oval ring ahead, audience tiers hinted beyond gold lights, figure small but clearly yellow/graphite.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Full crowd and musical crest.",
+        "scene_bed": "Footsteps synced, crowd rises from muffled to full, percussion and brass swell; no dialogue."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Rave_Battlebot_Mascot.png",
+        "approved Rave style sheet if available",
+        "R04-S05-SH02",
+        "R02-S04-SH01"
+      ],
+      "reference_shot_ids": [
+        "R04-S05-SH02",
+        "R02-S04-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2832728,
+        "sha256": "e3d5a04fc3176d0950cbb27c83ba179cccd553e56588fdcd4c38a63e717d7310",
+        "pixel_sha256": "ec28d41bce2fba17a72c268b596a5c648ad0e43f32bfe81fed18184b4e6d7ad5",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Smaller figure against the same opening establishes arena scale."
+      }
+    },
+    {
+      "shot_id": "R04-S06-SH01",
+      "reel": "R04",
+      "scene": "R04-S06",
+      "scene_title": "The first challenge",
+      "image_path": "keyframes/R04-S06-SH01_v001.png",
+      "screenplay_line": 346,
+      "prompt_line": 1768,
+      "start_s": 43.0,
+      "end_s": 46.0,
+      "duration_s": 3.0,
+      "camera_movement": "Extreme wide ring view; slow push.",
+      "motion_and_edit": "Small stance adjustment only; crowd light movement.",
+      "visual_target": "Two distinct robot competitors far apart in same enormous oval arena, Rave yellow graphite compact silhouette on near side, anonymous dark neutral opponent far side, tiered crowd reduced to indistinct shapes, dramatic gold lights.",
+      "voice_refs": [
+        "T04"
+      ],
+      "sound_cues": {
+        "sync": "T04.",
+        "scene_bed": "Announcer T04, music drops to pulse, countdown T05, crowd ducks then cut; no impact."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Rave_Battlebot_Mascot.png",
+        "approved Rave style sheet if available",
+        "R02-S04-SH01",
+        "R04-S05-SH03"
+      ],
+      "reference_shot_ids": [
+        "R02-S04-SH01",
+        "R04-S05-SH03"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2729991,
+        "sha256": "5877b3715214050bf03144eac5329ae979ef9232da7057da6792b9844490bf00",
+        "pixel_sha256": "25280c0384a87c4c082bcd50c6ec51dea110ecb5dd673f37563f113ed4157edd",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Two separated competitors on the radial floor match the R02 arena."
+      }
+    },
+    {
+      "shot_id": "R04-S06-SH02",
+      "reel": "R04",
+      "scene": "R04-S06",
+      "scene_title": "The first challenge",
+      "image_path": "keyframes/R04-S06-SH02_v001.png",
+      "screenplay_line": 355,
+      "prompt_line": 1800,
+      "start_s": 46.0,
+      "end_s": 49.0,
+      "duration_s": 3.0,
+      "camera_movement": "Medium low three-quarter; slight push.",
+      "motion_and_edit": "Tiny weight shift and eye focus; no attack.",
+      "visual_target": "Rave in ready stance, recognizable original yellow graphite armor and focused amber visor, opposing competitor soft out-of-focus in distance, clean ring floor.",
+      "voice_refs": [
+        "T04"
+      ],
+      "sound_cues": {
+        "sync": "Music narrows to pulse.",
+        "scene_bed": "Announcer T04, music drops to pulse, countdown T05, crowd ducks then cut; no impact."
+      },
+      "scene_overlay": null,
+      "visual_dependencies": [
+        "Rave_Battlebot_Mascot.png",
+        "approved Rave style sheet if available",
+        "R04-S06-SH01"
+      ],
+      "reference_shot_ids": [
+        "R04-S06-SH01"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 2701527,
+        "sha256": "390c0d120c0bfc99a55dacd8b9b1cbe3ab413a197aab8bf28aaf4637e133b075",
+        "pixel_sha256": "a8c2b56f2dc0507aee401edf21a01d441b8bde8df535594cb1e45297090e88b0",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Yellow ready stance and angled eyes contrast with the soft distant opponent. Helmet 03 visible."
+      }
+    },
+    {
+      "shot_id": "R04-S06-SH03",
+      "reel": "R04",
+      "scene": "R04-S06",
+      "scene_title": "The first challenge",
+      "image_path": "keyframes/R04-S06-SH03_v001.png",
+      "screenplay_line": 364,
+      "prompt_line": 1832,
+      "start_s": 49.0,
+      "end_s": 52.0,
+      "duration_s": 3.0,
+      "camera_movement": "Tight visor close-up; hold.",
+      "motion_and_edit": "Hold steady, subtle reflection flicker; overlay countdown in post.",
+      "visual_target": "Rave’s focused amber eyes on black visor, original helmet detail and gold arena reflection, dark negative space for countdown added in editor, no printed numbers.",
+      "voice_refs": [
+        "T05"
+      ],
+      "sound_cues": {
+        "sync": "T05; cut at one.",
+        "scene_bed": "Announcer T04, music drops to pulse, countdown T05, crowd ducks then cut; no impact."
+      },
+      "scene_overlay": "3 / 2 / 1",
+      "visual_dependencies": [
+        "Rave_Battlebot_Mascot.png",
+        "approved Rave style sheet if available",
+        "R04-S06-SH02"
+      ],
+      "reference_shot_ids": [
+        "R04-S06-SH02"
+      ],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 1528549,
+        "sha256": "d083afe41109ca1b43ea4023478ddbb66939679c29f54e01da3b1a794d004c9a",
+        "pixel_sha256": "6c035afe77380c76a3d8b10b68f636f2970cd52e32ad9494db7986f8c01b59f7",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "check",
+        "note": "Amber eyes, gold light reflection and black lower field match countdown intent. Check placement with T05."
+      }
+    },
+    {
+      "shot_id": "R04-END",
+      "reel": "R04",
+      "scene": "R04-END",
+      "scene_title": "Hook",
+      "image_path": "keyframes/R04-END_v001.png",
+      "screenplay_line": 98,
+      "prompt_line": 1892,
+      "start_s": 52.0,
+      "end_s": 55.0,
+      "duration_s": 3.0,
+      "camera_movement": "Static card hold",
+      "motion_and_edit": "Hold one readable hook, then clean cut.",
+      "visual_target": "Dark world-colored card; text composed in edit.",
+      "voice_refs": [],
+      "sound_cues": {
+        "sync": "Resolve or hold the last musical texture; no new narration.",
+        "scene_bed": "Resolve or hold the last musical texture; no new narration."
+      },
+      "scene_overlay": "THE CHALLENGE BEGINS",
+      "visual_dependencies": [],
+      "reference_shot_ids": [],
+      "technical": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16",
+        "exact_9_16": true,
+        "bytes": 1452365,
+        "sha256": "32f585e83d115e40cc584904c1908b5fd9f49fad9e0539d0430c99b03c5af8e3",
+        "pixel_sha256": "18ae4a58a223a83bbc1f9e97196399bbeb5322d3dad08cd26bcbbd34910045e7",
+        "format": "PNG",
+        "decoded": true,
+        "verified": true,
+        "screenplay_match": true,
+        "prompt_match": true,
+        "duplicate": false
+      },
+      "review_status": "pending",
+      "visual_review": {
+        "flag": "none",
+        "note": "Dark warm plate and faint arcs leave center clear for editorial title."
+      }
+    }
+  ]
+}
