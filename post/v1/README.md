@@ -35,3 +35,9 @@ The 55-second export contains 1,650 frames, 9 dialogue cues, and 5 selective cap
 Lets the reply open the reel, distinguishes the aurora from the broadcast, and highlights the moment Pico commits to finding the gateway. The Pico motif returns with a more active pulse as he rolls out. [Silent picture source](https://drive.google.com/file/d/1h_KMq9JPCW_TIizaxRQF9dmqPHJNcEwg/view) · [Edit manifest](R03.json) · [Review MP4](https://drive.google.com/file/d/1dYTQ3hmT3eY51ikpADUt0jeancBPJuTw/view?usp=drivesdk)
 
 The 55-second export contains 1,650 frames, 10 dialogue cues, and 5 selective caption moments. Full decode passed at 1080 × 1920, 30 fps, with a stereo 48 kHz AAC mix at -15.35 LUFS and -1.37 dBTP. The Drive copy matched SHA-256 `153abd1f674c0a39ef1bbf40b87354a77c2f4f418abab511a678dbb8c8f792ef`.
+
+### R04 · The First Challenge
+
+Opens on the arena invitation, reserves emphasis for the champion stakes and Rave’s call, and leaves the existing visual countdown unobstructed. The original three spoken numbers are cut at their surrounding pauses to land on the baked 49, 50, and 51 second beats. [Silent picture source](https://drive.google.com/file/d/1W6VccCVeTRsKaL_iQ5PFmShGUa4UIAm7/view) · [Edit manifest](R04.json) · [Review MP4](https://drive.google.com/file/d/1CFno5yWbxUwTlYp4aL-l110vr80x-xgf/view?usp=drivesdk)
+
+The 55-second export contains 1,650 frames, 7 dialogue cues, and 5 selective caption moments. Full decode passed at 1080 × 1920, 30 fps, with a stereo 48 kHz AAC mix at -15.07 LUFS and -2.07 dBTP. The Drive copy matched SHA-256 `ba74b9da682574cfd0d85ff9003f8064abbb16c3f557475b42552e305b866e4b`.

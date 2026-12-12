@@ -74,4 +74,4 @@ The R01 helper writes both editions to `out/animated-delivery/`. The other rende
 
 ## Post-production
 
-Work on `post-production-v1` from the integrated `main`. Audition and synchronize dialogue, then build dynamic captions that follow actual speech and read clearly on phones. Preserve the Reel 01 static-captioned edition as a historical reference. Develop Foley, cinematic effects, ambience, score and recurring motifs, then finish picture transitions and polish. Confirm the energy-signal flyer and branded outro, mix audio, and deliver the final 9:16 promotional reels after owner review.
+Four Post-production V1 review exports are ready on `post-production-v1`. They include the approved dialogue, selective speech-aligned captions, original score and sound design, and a RoboGames 2027 text sign-off. The Reel 01 static-captioned edition remains a historical reference. Review these exports on a phone and confirm the official branded outro and energy-signal flyer before public delivery. [Review exports and source edits](post/v1/README.md)
