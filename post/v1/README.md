@@ -23,3 +23,9 @@ Review MP4s are archived together on Drive. The edit manifests and renderer are 
 Establishes Pico’s world, then gives the threat and the call for a champion the largest caption beats. The score makes space for the outpost impact. The four-frame trim is at the end of the existing closing hold to fit a 60-second review export. [Silent picture source](https://drive.google.com/file/d/10Nzvwpq_jV3z7FTd6mmY0erAdKPUcCn1/view) · [Edit manifest](R01.json) · [Review MP4](https://drive.google.com/file/d/1OU1tqqgS4FLm_t-cIpyTQN8R3sY3n-2x/view?usp=drivesdk)
 
 The 60-second export contains 1,800 frames, 8 dialogue cues, and 4 selective caption moments. Full decode passed at 1080 × 1920, 30 fps, with a stereo 48 kHz AAC mix at -15.09 LUFS and -1.35 dBTP. The Drive copy matched SHA-256 `dcd922cbb1e3771c0607473627357d7d593d49f591d34a5512ef5c1f085916e8`.
+
+### R02 · The Answer
+
+Carries the emerald plea into Rave’s arena and highlights the decision, open challenge, gateway, and promise. The brass-colored pulse introduces Rave’s musical motif and the reply echoes the distress signal. [Silent picture source](https://drive.google.com/file/d/17qLJCFF_z3vyxDY8ebrSM8mpYuWR1kZ7/view) · [Edit manifest](R02.json) · [Review MP4](https://drive.google.com/file/d/1vTRQRU0yulh7w50yk4iGnqjqGSGueZnt/view?usp=drivesdk)
+
+The 55-second export contains 1,650 frames, 9 dialogue cues, and 5 selective caption moments. Full decode passed at 1080 × 1920, 30 fps, with a stereo 48 kHz AAC mix at -15.21 LUFS and -1.89 dBTP. The Drive copy matched SHA-256 `f61652c518a3b6db9009b2014875e65ad6a4c2f38b08c07d5567fdbebafa802a`.
