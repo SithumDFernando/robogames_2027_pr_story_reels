@@ -1,0 +1,1347 @@
+{
+  "source_commit": "4a0f1dc695bd22a3f1e4999c4ab9fca2172e9e81",
+  "fps": 30,
+  "frame_ranges": "inclusive start, exclusive end",
+  "timing_note": "Picture frames set the cue anchors. Seconds are rounded equivalents. Speech placement and the original outro slots remain provisional.",
+  "status": "Dialogue assets verified. Speech placement, sound, music, and outro timing remain provisional.",
+  "voices": [
+    {
+      "id": "N01",
+      "reel": "R01",
+      "start_s": 0.4,
+      "end_s": 5.8,
+      "speaker": "Narrator",
+      "text": "In a universe built on curiosity, discovery was their greatest strength.",
+      "direction": "Warm, reflective; unhurried.",
+      "role": "Narrator",
+      "master": "N01",
+      "start_frame": 12,
+      "end_frame": 174,
+      "timing": "R01 v3 caption anchor; provisional speech"
+    },
+    {
+      "id": "N02",
+      "reel": "R01",
+      "start_s": 16.433333,
+      "end_s": 20.333333,
+      "speaker": "Narrator",
+      "text": "But something had found their world.",
+      "direction": "Lower register; a pause before “something”.",
+      "role": "Narrator",
+      "master": "N02",
+      "start_frame": 493,
+      "end_frame": 610,
+      "timing": "R01 v3 caption anchor; provisional speech"
+    },
+    {
+      "id": "P01",
+      "reel": "R01",
+      "start_s": 25.266667,
+      "end_s": 27.433333,
+      "speaker": "Official (Pico world)",
+      "text": "Our defenses won’t hold.",
+      "direction": "Controlled urgency, not shouting.",
+      "role": "Pico official A",
+      "master": "P01",
+      "start_frame": 758,
+      "end_frame": 823,
+      "timing": "R01 v3 caption anchor; provisional speech"
+    },
+    {
+      "id": "P02",
+      "reel": "R01",
+      "start_s": 27.633333,
+      "end_s": 30.766667,
+      "speaker": "Official (Pico world, second voice)",
+      "text": "Is there anyone left who can help us?",
+      "direction": "Quiet desperation.",
+      "role": "Pico official B",
+      "master": "P02",
+      "start_frame": 829,
+      "end_frame": 923,
+      "timing": "R01 v3 caption anchor; provisional speech"
+    },
+    {
+      "id": "P03",
+      "reel": "R01",
+      "start_s": 32.8,
+      "end_s": 35.6,
+      "speaker": "Pico",
+      "text": "Perhaps… not in this universe.",
+      "direction": "A thoughtful pause, then conviction.",
+      "role": "Pico",
+      "master": "P03",
+      "start_frame": 984,
+      "end_frame": 1068,
+      "timing": "R01 v3 caption anchor; provisional speech"
+    },
+    {
+      "id": "P04",
+      "reel": "R01",
+      "start_s": 36.333333,
+      "end_s": 39.133333,
+      "speaker": "Official (Pico world)",
+      "text": "Can you reach another universe?",
+      "direction": "Skeptical but hopeful.",
+      "role": "Pico official A",
+      "master": "P04",
+      "start_frame": 1090,
+      "end_frame": 1174,
+      "timing": "R01 v3 caption anchor; provisional speech"
+    },
+    {
+      "id": "P05",
+      "reel": "R01",
+      "start_s": 39.333333,
+      "end_s": 42.266667,
+      "speaker": "Pico",
+      "text": "There’s only one way to find out.",
+      "direction": "Steady, quietly brave.",
+      "role": "Pico",
+      "master": "P05",
+      "start_frame": 1180,
+      "end_frame": 1268,
+      "timing": "R01 v3 caption anchor; provisional speech"
+    },
+    {
+      "id": "D01",
+      "reel": "R01",
+      "start_s": 46.366667,
+      "end_s": 55.666667,
+      "speaker": "Pico / distress broadcast",
+      "text": "To anyone receiving this transmission… our world is under threat. We are searching for a champion.",
+      "direction": "Clear, earnest; slight radio treatment added separately.",
+      "role": "Pico",
+      "master": "D01",
+      "start_frame": 1391,
+      "end_frame": 1670,
+      "timing": "R01 v3 caption anchor; provisional speech"
+    },
+    {
+      "id": "N03",
+      "reel": "R02",
+      "start_s": 0.7,
+      "end_s": 6.2,
+      "speaker": "Narrator",
+      "text": "Beyond their stars lay another world. Here, greatness was earned.",
+      "direction": "Awe, then resolve.",
+      "role": "Narrator",
+      "master": "N03",
+      "start_frame": 21,
+      "end_frame": 186,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "D01X",
+      "reel": "R02",
+      "start_s": 7.4,
+      "end_s": 12.6,
+      "speaker": "Distress broadcast excerpt",
+      "text": "…our world is under threat. We are searching for a champion.",
+      "direction": "Use exact excerpt from D01; do not synthesize again.",
+      "role": "EXCERPT",
+      "master": "D01",
+      "start_frame": 222,
+      "end_frame": 378,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "R01",
+      "reel": "R02",
+      "start_s": 13,
+      "end_s": 14.8,
+      "speaker": "Official (Rave world)",
+      "text": "Where did this come from?",
+      "direction": "Surprised, inquisitive.",
+      "role": "Rave official",
+      "master": "R01",
+      "start_frame": 390,
+      "end_frame": 444,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "R02",
+      "reel": "R02",
+      "start_s": 15,
+      "end_s": 18.5,
+      "speaker": "Scientist (Rave world)",
+      "text": "Beyond our universe. We’ve established contact.",
+      "direction": "Precise; astonishment held in check.",
+      "role": "Rave scientist",
+      "master": "R02",
+      "start_frame": 450,
+      "end_frame": 555,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "R03",
+      "reel": "R02",
+      "start_s": 18.7,
+      "end_s": 20.1,
+      "speaker": "Leader (Rave world)",
+      "text": "Then we shall answer.",
+      "direction": "Quiet authority.",
+      "role": "Rave leader",
+      "master": "R03",
+      "start_frame": 561,
+      "end_frame": 603,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "R04",
+      "reel": "R02",
+      "start_s": 20.5,
+      "end_s": 22.6,
+      "speaker": "Official (Rave world)",
+      "text": "But who will we send?",
+      "direction": "A real question, not rhetorical flourish.",
+      "role": "Rave official",
+      "master": "R04",
+      "start_frame": 615,
+      "end_frame": 678,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "R05",
+      "reel": "R02",
+      "start_s": 23.4,
+      "end_s": 30.6,
+      "speaker": "Leader (Rave world)",
+      "text": "Let every challenger step forward. Let strength and skill decide our champion.",
+      "direction": "Ceremonial, inviting; emphasize skill.",
+      "role": "Rave leader",
+      "master": "R05",
+      "start_frame": 702,
+      "end_frame": 918,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "S01",
+      "reel": "R02",
+      "start_s": 37.4,
+      "end_s": 40.3,
+      "speaker": "System voice",
+      "text": "Interdimensional gateway established.",
+      "direction": "Neutral, clear, synthetic but intelligible.",
+      "role": "System",
+      "master": "S01",
+      "start_frame": 1122,
+      "end_frame": 1209,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "A01",
+      "reel": "R02",
+      "start_s": 41.4,
+      "end_s": 48.8,
+      "speaker": "Rave-world reply broadcast",
+      "text": "Your call has been heard. The gateway is open. We will send you our champion.",
+      "direction": "Measured reassurance; same leader voice or approved broadcaster.",
+      "role": "Rave leader",
+      "master": "A01",
+      "start_frame": 1242,
+      "end_frame": 1464,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "A01X",
+      "reel": "R03",
+      "start_s": 0.4,
+      "end_s": 2.6,
+      "speaker": "Reply broadcast excerpt",
+      "text": "Your call has been heard.",
+      "direction": "Reuse first sentence of A01, identical voice and treatment.",
+      "role": "EXCERPT",
+      "master": "A01",
+      "start_frame": 12,
+      "end_frame": 78,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "P06",
+      "reel": "R03",
+      "start_s": 4.5,
+      "end_s": 6.1,
+      "speaker": "Pico",
+      "text": "They answered…",
+      "direction": "Soft disbelief turning into relief.",
+      "role": "Pico",
+      "master": "P06",
+      "start_frame": 135,
+      "end_frame": 183,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "S02",
+      "reel": "R03",
+      "start_s": 7.5,
+      "end_s": 10.1,
+      "speaker": "System voice",
+      "text": "Unknown energy signature detected.",
+      "direction": "Neutral diagnostic alert.",
+      "role": "System",
+      "master": "S02",
+      "start_frame": 225,
+      "end_frame": 303,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "P07",
+      "reel": "R03",
+      "start_s": 15.4,
+      "end_s": 18,
+      "speaker": "Pico",
+      "text": "It’s beyond the mapped regions.",
+      "direction": "Focused and curious.",
+      "role": "Pico",
+      "master": "P07",
+      "start_frame": 462,
+      "end_frame": 540,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "P08",
+      "reel": "R03",
+      "start_s": 18.7,
+      "end_s": 20.2,
+      "speaker": "Official (Pico world)",
+      "text": "Can you find it?",
+      "direction": "Concern mixed with trust.",
+      "role": "Pico official A",
+      "master": "P08",
+      "start_frame": 561,
+      "end_frame": 606,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "P09",
+      "reel": "R03",
+      "start_s": 21.2,
+      "end_s": 23.2,
+      "speaker": "Pico",
+      "text": "I can follow it.",
+      "direction": "Quiet confidence; no boast.",
+      "role": "Pico",
+      "master": "P09",
+      "start_frame": 636,
+      "end_frame": 696,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "P10",
+      "reel": "R03",
+      "start_s": 24.5,
+      "end_s": 28.4,
+      "speaker": "Official (Pico world)",
+      "text": "Find the gateway. Guide the champion home.",
+      "direction": "Firm, encouraging; home means Pico’s world.",
+      "role": "Pico official A",
+      "master": "P10",
+      "start_frame": 735,
+      "end_frame": 852,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "P11",
+      "reel": "R03",
+      "start_s": 29.2,
+      "end_s": 30.4,
+      "speaker": "Pico",
+      "text": "Understood.",
+      "direction": "Brief, sincere.",
+      "role": "Pico",
+      "master": "P11",
+      "start_frame": 876,
+      "end_frame": 912,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "S03",
+      "reel": "R03",
+      "start_s": 38.2,
+      "end_s": 40.5,
+      "speaker": "System voice",
+      "text": "Navigation systems online.",
+      "direction": "Clean, short status readout.",
+      "role": "System",
+      "master": "S03",
+      "start_frame": 1146,
+      "end_frame": 1215,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "N04",
+      "reel": "R03",
+      "start_s": 42.4,
+      "end_s": 50.5,
+      "speaker": "Narrator",
+      "text": "Some journeys begin without a map. They begin with the courage to explore.",
+      "direction": "Warm and expansive; give the final word space.",
+      "role": "Narrator",
+      "master": "N04",
+      "start_frame": 1272,
+      "end_frame": 1515,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "T01",
+      "reel": "R04",
+      "start_s": 0.8,
+      "end_s": 5.7,
+      "speaker": "Tournament announcer",
+      "text": "Challengers from across our world, the time has come!",
+      "direction": "Stadium projection; excited but intelligible.",
+      "role": "Announcer",
+      "master": "T01",
+      "start_frame": 24,
+      "end_frame": 171,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "T02",
+      "reel": "R04",
+      "start_s": 7.3,
+      "end_s": 13.8,
+      "speaker": "Tournament announcer",
+      "text": "Many will enter. Each will be tested. Only one will earn the title of champion.",
+      "direction": "Rhythmic, energetic; keep it brisk.",
+      "role": "Announcer",
+      "master": "T02",
+      "start_frame": 219,
+      "end_frame": 414,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "D01Y",
+      "reel": "R04",
+      "start_s": 18,
+      "end_s": 20.8,
+      "speaker": "Distress broadcast excerpt",
+      "text": "We are searching for a champion.",
+      "direction": "Exact excerpt from D01, heard on a nearby screen.",
+      "role": "EXCERPT",
+      "master": "D01",
+      "start_frame": 540,
+      "end_frame": 624,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "N05",
+      "reel": "R04",
+      "start_s": 23.4,
+      "end_s": 27.7,
+      "speaker": "Narrator",
+      "text": "Greatness begins with the challenge you choose to face.",
+      "direction": "Intimate, grounded; not a sales pitch.",
+      "role": "Narrator",
+      "master": "N05",
+      "start_frame": 702,
+      "end_frame": 831,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "T03",
+      "reel": "R04",
+      "start_s": 28.2,
+      "end_s": 30.6,
+      "speaker": "Tournament announcer",
+      "text": "Next challenger… RAVE!",
+      "direction": "Build on the pause, then project the name.",
+      "role": "Announcer",
+      "master": "T03",
+      "start_frame": 846,
+      "end_frame": 918,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "T04",
+      "reel": "R04",
+      "start_s": 43.5,
+      "end_s": 46.1,
+      "speaker": "Tournament announcer",
+      "text": "Challengers, prepare yourselves!",
+      "direction": "Clear cue to both competitors.",
+      "role": "Announcer",
+      "master": "T04",
+      "start_frame": 1305,
+      "end_frame": 1383,
+      "timing": "provisional screenplay anchor"
+    },
+    {
+      "id": "T05",
+      "reel": "R04",
+      "start_s": 49,
+      "end_s": 51.8,
+      "speaker": "Tournament announcer",
+      "text": "Three. Two. One.",
+      "direction": "Even one-second beats, final beat cuts to black.",
+      "role": "Announcer",
+      "master": "T05",
+      "start_frame": 1470,
+      "end_frame": 1554,
+      "timing": "provisional screenplay anchor"
+    }
+  ],
+  "shots": [
+    {
+      "reel": "R01",
+      "id": "R01-S01-SH01",
+      "version": "motion-v3",
+      "start_frame": 0,
+      "end_frame": 102,
+      "beat": "The cargo rover travels into the valley as the camera settles on the curved bridge.",
+      "sync": "Wind and first piano note. Narration enters.",
+      "bed": "Soft synth pad, a few piano notes, distant motors and wind. Narration takes foreground; a faint three-note anomaly ends the scene.",
+      "voice_ids": [
+        "N01"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S01-SH02",
+      "version": "motion-v3",
+      "start_frame": 102,
+      "end_frame": 180,
+      "beat": "The same kind of cargo rover follows the guardrail toward the research district.",
+      "sync": "Narration finishes; tiny signal chirp.",
+      "bed": "Soft synth pad, a few piano notes, distant motors and wind. Narration takes foreground; a faint three-note anomaly ends the scene.",
+      "voice_ids": [
+        "N01"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S02-SH01",
+      "version": "motion-v3",
+      "start_frame": 180,
+      "end_frame": 288,
+      "beat": "An amber alarm and a changing point on the table interrupt Pico. He leans into the display.",
+      "sync": "Soft interface clicks.",
+      "bed": "Console hum and two separate beeps; music loses its melodic layer.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S02-SH02",
+      "version": "motion-v3",
+      "start_frame": 288,
+      "end_frame": 378,
+      "beat": "A cyan monitoring point flashes amber, then red. The three red telemetry marks identify the affected outpost.",
+      "sync": "Two warning beeps.",
+      "bed": "Console hum and two separate beeps; music loses its melodic layer.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S03-SH01",
+      "version": "motion-v3",
+      "start_frame": 378,
+      "end_frame": 459,
+      "beat": "The outpost is still lit. A red optic resolves through the mist behind it.",
+      "sync": "Wind; music cuts.",
+      "bed": "Low mechanical resonance, foot impact and wind; music drops out before narration.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S03-SH02",
+      "version": "motion-v3",
+      "start_frame": 459,
+      "end_frame": 534,
+      "beat": "The foot accelerates downward, hits, and throws a dust front toward the outpost.",
+      "sync": "One deep mechanical thud.",
+      "bed": "Low mechanical resonance, foot impact and wind; music drops out before narration.",
+      "voice_ids": [
+        "N02"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S03-SH03",
+      "version": "motion-v3",
+      "start_frame": 534,
+      "end_frame": 631,
+      "beat": "The antenna whips down across the roof. The optic remains visible as the failed outpost drops into haze.",
+      "sync": "Narration; low metallic resonance.",
+      "bed": "Low mechanical resonance, foot impact and wind; music drops out before narration.",
+      "voice_ids": [
+        "N02"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S03-SH04",
+      "version": "motion-v3",
+      "start_frame": 631,
+      "end_frame": 683,
+      "beat": "New insert. The bent mast crosses the window as the last strip of cyan light stutters out.",
+      "sync": "Electrical sputter then power-off; no impact.",
+      "bed": "Carry adjacent scene bed; no invented dialogue.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S03-SH05",
+      "version": "motion-v3",
+      "start_frame": 683,
+      "end_frame": 751,
+      "beat": "New reaction. The same three telemetry marks drop out, leaving a dead point. Pico lifts his gaze from the console.",
+      "sync": "Three telemetry dropouts; brief console silence.",
+      "bed": "Carry adjacent scene bed; no invented dialogue.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S04-SH01",
+      "version": "motion-v3",
+      "start_frame": 751,
+      "end_frame": 858,
+      "beat": "The red frontier alert reaches the shared table, drawing the officials toward it.",
+      "sync": "P01 and first part of P02.",
+      "bed": "Low room tone; music nearly absent; leave a half beat after the question.",
+      "voice_ids": [
+        "P01",
+        "P02"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S04-SH02",
+      "version": "motion-v3",
+      "start_frame": 858,
+      "end_frame": 978,
+      "beat": "The outpost marker falls behind the red front. The threat reaches the next relay on the route to the gold city.",
+      "sync": "P02 ends; silence.",
+      "bed": "Low room tone; music nearly absent; leave a half beat after the question.",
+      "voice_ids": [
+        "P02"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S04-SH03",
+      "version": "motion-v3",
+      "start_frame": 978,
+      "end_frame": 1079,
+      "beat": "Pico holds on the map, lifts his head, then fixes his attention beyond it.",
+      "sync": "P03.",
+      "bed": "Low room tone; music nearly absent; leave a half beat after the question.",
+      "voice_ids": [
+        "P03"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S05-SH01",
+      "version": "motion-v3",
+      "start_frame": 1079,
+      "end_frame": 1204,
+      "beat": "Pico studies the star plot, selects a point beyond its inner rings, and reaches for the console.",
+      "sync": "P04 then P05 starts.",
+      "bed": "Rising electronics, brief pause before activation, one tactile click then a rising harmonic tone.",
+      "voice_ids": [
+        "P04",
+        "P05"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S05-SH02",
+      "version": "motion-v3",
+      "start_frame": 1204,
+      "end_frame": 1308,
+      "beat": "There is a moment of hesitation. Pico lowers his hand once, contacts the pad, and the rim catches cyan-green light.",
+      "sync": "P05 finishes; click and harmonic rise.",
+      "bed": "Rising electronics, brief pause before activation, one tactile click then a rising harmonic tone.",
+      "voice_ids": [
+        "P05"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S05-SH03",
+      "version": "motion-v3",
+      "start_frame": 1308,
+      "end_frame": 1376,
+      "beat": "New insert. The now-live rings on the window console answer as the actual spire beyond them lights up.",
+      "sync": "Relay response propagates from console to distant spire.",
+      "bed": "Carry adjacent scene bed; no invented dialogue.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S06-SH01",
+      "version": "motion-v3",
+      "start_frame": 1376,
+      "end_frame": 1526,
+      "beat": "The charge climbs the spire, collects in the ring, then fires as one narrow emerald signal.",
+      "sync": "Signal motif and D01 begins.",
+      "bed": "Signal motif blooms; radio-filtered voice remains intelligible; ambient swell fades into a quiet unresolved tone.",
+      "voice_ids": [
+        "D01"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-S06-SH02",
+      "version": "motion-v3",
+      "start_frame": 1526,
+      "end_frame": 1691,
+      "beat": "The pulse climbs through the star field and dwindles to a pinprick. The shot leaves room for an unanswered beat.",
+      "sync": "D01 finishes; tone fades.",
+      "bed": "Signal motif blooms; radio-filtered voice remains intelligible; ambient swell fades into a quiet unresolved tone.",
+      "voice_ids": [
+        "D01"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R01",
+      "id": "R01-END",
+      "version": "motion-v3",
+      "start_frame": 1691,
+      "end_frame": 1804,
+      "beat": "The established status card holds as the picture ending.",
+      "sync": "Resolve or hold the last musical texture; no new narration.",
+      "bed": "Resolve or hold the last musical texture; no new narration.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S01-SH01",
+      "version": "r02-motion-v2",
+      "start_frame": 0,
+      "end_frame": 120,
+      "beat": "Transports pass through the fixed bronze skyline.",
+      "sync": "Narrator begins.",
+      "bed": "Green signal chirp briefly; new rhythmic percussion and warm brass/synth texture.",
+      "voice_ids": [
+        "N03"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S01-SH02",
+      "version": "r02-motion-v2",
+      "start_frame": 120,
+      "end_frame": 210,
+      "beat": "Slow push in on the original avenue painting. Figures and props hold their source poses.",
+      "sync": "Narration concludes.",
+      "bed": "Green signal chirp briefly; new rhythmic percussion and warm brass/synth texture.",
+      "voice_ids": [
+        "N03"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S02-SH01",
+      "version": "r02-motion-v2",
+      "start_frame": 210,
+      "end_frame": 330,
+      "beat": "The emerald carrier arrives on an idle amber monitor in three uneven bursts.",
+      "sync": "D01X begins.",
+      "bed": "Reuse exact D01 excerpt with radio texture; local hum ducks under it.",
+      "voice_ids": [
+        "D01X"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S02-SH02",
+      "version": "r02-motion-v2",
+      "start_frame": 330,
+      "end_frame": 450,
+      "beat": "The official turns toward the monitor as the green signal continues to reflect off the console.",
+      "sync": "D01X ends; R01.",
+      "bed": "Reuse exact D01 excerpt with radio texture; local hum ducks under it.",
+      "voice_ids": [
+        "D01X",
+        "R01"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S03-SH01",
+      "version": "r02-motion-v2",
+      "start_frame": 450,
+      "end_frame": 570,
+      "beat": "The scientist gestures as a green path connects the two fields and confirms contact.",
+      "sync": "R02.",
+      "bed": "Low thoughtful underscore; pauses between lines; no dramatic crowd sounds.",
+      "voice_ids": [
+        "R02",
+        "R03"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S03-SH02",
+      "version": "r02-motion-v2",
+      "start_frame": 570,
+      "end_frame": 690,
+      "beat": "The leader's hand settles on the console. Its answer is an amber tournament bracket with open entry slots.",
+      "sync": "R03 then R04 off-camera.",
+      "bed": "Low thoughtful underscore; pauses between lines; no dramatic crowd sounds.",
+      "voice_ids": [
+        "R03",
+        "R04"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S04-SH01",
+      "version": "r02-motion-v2",
+      "start_frame": 690,
+      "end_frame": 810,
+      "beat": "The empty arena lights in order from the ring to the upper stands.",
+      "sync": "R05 begins.",
+      "bed": "Percussion begins to gather pace; relay clicks and cavernous reverb.",
+      "voice_ids": [
+        "R05"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S04-SH02",
+      "version": "r02-motion-v2",
+      "start_frame": 810,
+      "end_frame": 930,
+      "beat": "The entrance and opposite sides light in succession, then the empty ring holds.",
+      "sync": "R05 ends, percussion builds.",
+      "bed": "Percussion begins to gather pace; relay clicks and cavernous reverb.",
+      "voice_ids": [
+        "R05"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S05-SH01",
+      "version": "r02-motion-v2",
+      "start_frame": 930,
+      "end_frame": 1080,
+      "beat": "Two counter-rotating traces build around the chamber's dark aperture.",
+      "sync": "Mechanical rise and deep hum.",
+      "bed": "Mechanical rotation, harmonic buildup, resonant pulse; system line after stabilization.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S05-SH02",
+      "version": "r02-motion-v2",
+      "start_frame": 1080,
+      "end_frame": 1230,
+      "beat": "A luminous gold field fills and stabilizes inside the fixed mechanical ring.",
+      "sync": "Resonant pulse; S01.",
+      "bed": "Mechanical rotation, harmonic buildup, resonant pulse; system line after stabilization.",
+      "voice_ids": [
+        "S01"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S06-SH01",
+      "version": "r02-motion-v2",
+      "start_frame": 1230,
+      "end_frame": 1350,
+      "beat": "Gold folds into a compact carrier, flares, and starts its departure.",
+      "sync": "A01 starts.",
+      "bed": "Use shared signal motif with a warmer timbre; reply forward and intelligible.",
+      "voice_ids": [
+        "A01"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-S06-SH02",
+      "version": "r02-motion-v2",
+      "start_frame": 1350,
+      "end_frame": 1470,
+      "beat": "The gold carrier and its wavefronts recede diagonally out of frame.",
+      "sync": "A01 finishes; hopeful chord.",
+      "bed": "Use shared signal motif with a warmer timbre; reply forward and intelligible.",
+      "voice_ids": [
+        "A01"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R02",
+      "id": "R02-END",
+      "version": "r02-motion-v2",
+      "start_frame": 1470,
+      "end_frame": 1650,
+      "beat": "The scripted invitation holds on the original closing artwork.",
+      "sync": "Resolve or hold the last musical texture; no new narration.",
+      "bed": "Resolve or hold the last musical texture; no new narration.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S01-SH01",
+      "version": "r03-motion-v1",
+      "start_frame": 0,
+      "end_frame": 90,
+      "beat": "Animate waveform and golden pulse in edit.",
+      "sync": "Signal motif; A01X.",
+      "bed": "Same signal motif, exact A01 excerpt; quiet piano returns, no celebration crowd.",
+      "voice_ids": [
+        "A01X"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S01-SH02",
+      "version": "r03-motion-v1",
+      "start_frame": 90,
+      "end_frame": 210,
+      "beat": "Subtle eye change and head turn; no new body parts.",
+      "sync": "P06; soft piano.",
+      "bed": "Same signal motif, exact A01 excerpt; quiet piano returns, no celebration crowd.",
+      "voice_ids": [
+        "P06"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S02-SH01",
+      "version": "r03-motion-v1",
+      "start_frame": 210,
+      "end_frame": 330,
+      "beat": "Separate window, character silhouette, mountains and aurora; gentle drifting glow.",
+      "sync": "S02; airy swell.",
+      "bed": "Diagnostic tone, S02, gentle airy swell; leave a beat of wonder.",
+      "voice_ids": [
+        "S02"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S02-SH02",
+      "version": "r03-motion-v1",
+      "start_frame": 330,
+      "end_frame": 450,
+      "beat": "Animate aurora in restrained waves; subtle cloud drift.",
+      "sync": "Wonder beat; soft signal motif.",
+      "bed": "Diagnostic tone, S02, gentle airy swell; leave a beat of wonder.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S03-SH01",
+      "version": "r03-motion-v1",
+      "start_frame": 450,
+      "end_frame": 600,
+      "beat": "Animate scan sweep and marker pulse.",
+      "sync": "P07; P08 begins.",
+      "bed": "Scanner sweep, diagnostic chirp, voices close and clear; musical pulse builds.",
+      "voice_ids": [
+        "P07",
+        "P08"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S03-SH02",
+      "version": "r03-motion-v1",
+      "start_frame": 600,
+      "end_frame": 720,
+      "beat": "Eye change and small nod.",
+      "sync": "P08 ends; P09.",
+      "bed": "Scanner sweep, diagnostic chirp, voices close and clear; musical pulse builds.",
+      "voice_ids": [
+        "P08",
+        "P09"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S04-SH01",
+      "version": "r03-motion-v1",
+      "start_frame": 720,
+      "end_frame": 870,
+      "beat": "Animate route trace ending before marker; overlay actual wording separately.",
+      "sync": "P10.",
+      "bed": "Soft map confirmation tone, clear dialogue, rising adventurous score.",
+      "voice_ids": [
+        "P10"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S04-SH02",
+      "version": "r03-motion-v1",
+      "start_frame": 870,
+      "end_frame": 990,
+      "beat": "Tiny nod, interface slides in post.",
+      "sync": "P11; confirmation chime.",
+      "bed": "Soft map confirmation tone, clear dialogue, rising adventurous score.",
+      "voice_ids": [
+        "P11"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S05-SH01",
+      "version": "r03-motion-v1",
+      "start_frame": 990,
+      "end_frame": 1080,
+      "beat": "Wheel rotates slightly or use alternate frame; no rotor visible.",
+      "sync": "Mechanical engagement click.",
+      "bed": "Mechanical clicks, motor spool, S03, music adds light percussion.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S05-SH02",
+      "version": "r03-motion-v1",
+      "start_frame": 1080,
+      "end_frame": 1170,
+      "beat": "Indicator lights sequence; hand motion optional.",
+      "sync": "Two tactile clicks.",
+      "bed": "Mechanical clicks, motor spool, S03, music adds light percussion.",
+      "voice_ids": [
+        "S03"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S05-SH03",
+      "version": "r03-motion-v1",
+      "start_frame": 1170,
+      "end_frame": 1260,
+      "beat": "Blink, head lift, tiny wheel movement.",
+      "sync": "S03; music swells.",
+      "bed": "Mechanical clicks, motor spool, S03, music adds light percussion.",
+      "voice_ids": [
+        "S03"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S06-SH01",
+      "version": "r03-motion-v1",
+      "start_frame": 1260,
+      "end_frame": 1380,
+      "beat": "Slow wheel roll or short translation, background parallax.",
+      "sync": "N04 begins; motor softly.",
+      "bed": "Adventurous score rises; motor and wind; narrator has room; final sustained note.",
+      "voice_ids": [
+        "N04"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-S06-SH02",
+      "version": "r03-motion-v1",
+      "start_frame": 1380,
+      "end_frame": 1530,
+      "beat": "Pan/zoom out; character movement restrained; road stays fixed.",
+      "sync": "N04 ends; adventurous chord.",
+      "bed": "Adventurous score rises; motor and wind; narrator has room; final sustained note.",
+      "voice_ids": [
+        "N04"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R03",
+      "id": "R03-END",
+      "version": "r03-motion-v1",
+      "start_frame": 1530,
+      "end_frame": 1650,
+      "beat": "Hold one readable hook, then clean cut.",
+      "sync": "Resolve or hold the last musical texture; no new narration.",
+      "bed": "Resolve or hold the last musical texture; no new narration.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S01-SH01",
+      "version": "r04-motion-v1",
+      "start_frame": 0,
+      "end_frame": 120,
+      "beat": "Animate fireworks and smoke separately, parallax city.",
+      "sync": "Firework pops; T01 starts.",
+      "bed": "Crowd ambience, fireworks pops, bold percussion, announcer T01.",
+      "voice_ids": [
+        "T01"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S01-SH02",
+      "version": "r04-motion-v1",
+      "start_frame": 120,
+      "end_frame": 210,
+      "beat": "Tiny silhouette movement or light sweeps; banners sway.",
+      "sync": "T01 ends; crowd rises.",
+      "bed": "Crowd ambience, fireworks pops, bold percussion, announcer T01.",
+      "voice_ids": [
+        "T01"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S02-SH01",
+      "version": "r04-motion-v1",
+      "start_frame": 210,
+      "end_frame": 270,
+      "beat": "Two still poses or small rigid motion.",
+      "sync": "Metal click; T02 begins.",
+      "bed": "Rhythmic metallic clicks aligned with cuts, announcer T02, crowd muffled.",
+      "voice_ids": [
+        "T02"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S02-SH02",
+      "version": "r04-motion-v1",
+      "start_frame": 270,
+      "end_frame": 330,
+      "beat": "Simple step via pose cut; avoid foot morphing.",
+      "sync": "Footstep percussion.",
+      "bed": "Rhythmic metallic clicks aligned with cuts, announcer T02, crowd muffled.",
+      "voice_ids": [
+        "T02"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S02-SH03",
+      "version": "r04-motion-v1",
+      "start_frame": 330,
+      "end_frame": 420,
+      "beat": "Light sweeps, minimal movement.",
+      "sync": "T02 ends; sudden muffled ambience.",
+      "bed": "Rhythmic metallic clicks aligned with cuts, announcer T02, crowd muffled.",
+      "voice_ids": [
+        "T02"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S03-SH01",
+      "version": "r04-motion-v1",
+      "start_frame": 420,
+      "end_frame": 570,
+      "beat": "Subtle eye movement and breathing-like torso motion only; optional 3D seated render.",
+      "sync": "Muffled crowd; room tone.",
+      "bed": "Muffled crowd through walls, quiet hum, exact D01 excerpt, score stripped to soft pulse.",
+      "voice_ids": [
+        "D01Y"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S03-SH02",
+      "version": "r04-motion-v1",
+      "start_frame": 570,
+      "end_frame": 690,
+      "beat": "Eye expression changes from thoughtful to focused.",
+      "sync": "D01Y; quiet pulse.",
+      "bed": "Muffled crowd through walls, quiet hum, exact D01 excerpt, score stripped to soft pulse.",
+      "voice_ids": [
+        "D01Y"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S04-SH01",
+      "version": "r04-motion-v1",
+      "start_frame": 690,
+      "end_frame": 810,
+      "beat": "Use alternate poses or rigid rig; no invented fingers.",
+      "sync": "N05; metallic click.",
+      "bed": "Narration N05, one mechanical click, distant announcement T03, score builds.",
+      "voice_ids": [
+        "N05"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S04-SH02",
+      "version": "r04-motion-v1",
+      "start_frame": 810,
+      "end_frame": 930,
+      "beat": "Small weight shift and head turn; hold at name call.",
+      "sync": "T03; rising percussion.",
+      "bed": "Narration N05, one mechanical click, distant announcement T03, score builds.",
+      "voice_ids": [
+        "N05",
+        "T03"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S05-SH01",
+      "version": "r04-motion-v1",
+      "start_frame": 930,
+      "end_frame": 1050,
+      "beat": "Existing 3D walk clip if verified, otherwise two pose cuts and floor pan.",
+      "sync": "Two synced heavy footsteps.",
+      "bed": "Footsteps synced, crowd rises from muffled to full, percussion and brass swell; no dialogue.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S05-SH02",
+      "version": "r04-motion-v1",
+      "start_frame": 1050,
+      "end_frame": 1170,
+      "beat": "Short 3D walk or layered translation with pose changes; depth push.",
+      "sync": "Crowd builds; music swells.",
+      "bed": "Footsteps synced, crowd rises from muffled to full, percussion and brass swell; no dialogue.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S05-SH03",
+      "version": "r04-motion-v1",
+      "start_frame": 1170,
+      "end_frame": 1290,
+      "beat": "Light bloom controlled; silhouette movement into light.",
+      "sync": "Full crowd and musical crest.",
+      "bed": "Footsteps synced, crowd rises from muffled to full, percussion and brass swell; no dialogue.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S06-SH01",
+      "version": "r04-motion-v1",
+      "start_frame": 1290,
+      "end_frame": 1380,
+      "beat": "Small stance adjustment only; crowd light movement.",
+      "sync": "T04.",
+      "bed": "Announcer T04, music drops to pulse, countdown T05, crowd ducks then cut; no impact.",
+      "voice_ids": [
+        "T04"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S06-SH02",
+      "version": "r04-motion-v1",
+      "start_frame": 1380,
+      "end_frame": 1470,
+      "beat": "Tiny weight shift and eye focus; no attack.",
+      "sync": "Music narrows to pulse.",
+      "bed": "Announcer T04, music drops to pulse, countdown T05, crowd ducks then cut; no impact.",
+      "voice_ids": [
+        "T04"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-S06-SH03",
+      "version": "r04-motion-v1",
+      "start_frame": 1470,
+      "end_frame": 1560,
+      "beat": "Hold steady, subtle reflection flicker; overlay countdown in post.",
+      "sync": "T05; cut at one.",
+      "bed": "Announcer T04, music drops to pulse, countdown T05, crowd ducks then cut; no impact.",
+      "voice_ids": [
+        "T05"
+      ],
+      "timing": "provisional audio; picture action sync requires review"
+    },
+    {
+      "reel": "R04",
+      "id": "R04-END",
+      "version": "r04-motion-v1",
+      "start_frame": 1560,
+      "end_frame": 1650,
+      "beat": "Hold one readable hook, then clean cut.",
+      "sync": "Resolve or hold the last musical texture; no new narration.",
+      "bed": "Resolve or hold the last musical texture; no new narration.",
+      "voice_ids": [],
+      "timing": "provisional audio; picture action sync requires review"
+    }
+  ],
+  "outros": [
+    {
+      "id": "R01-OUTRO",
+      "start_s": 55,
+      "end_s": 57,
+      "source": "Existing approved clip required",
+      "audio": "Existing outro audio."
+    },
+    {
+      "id": "R02-OUTRO",
+      "start_s": 55,
+      "end_s": 57,
+      "source": "Existing approved clip required",
+      "audio": "Existing outro audio."
+    },
+    {
+      "id": "R03-OUTRO",
+      "start_s": 55,
+      "end_s": 57,
+      "source": "Existing approved clip required",
+      "audio": "Existing outro audio."
+    },
+    {
+      "id": "R04-OUTRO",
+      "start_s": 55,
+      "end_s": 57,
+      "source": "Existing approved clip required",
+      "audio": "Existing outro audio."
+    }
+  ]
+}

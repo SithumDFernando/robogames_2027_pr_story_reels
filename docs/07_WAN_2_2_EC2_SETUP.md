@@ -1,0 +1,11 @@
+# Watermark-free shot generation with Wan 2.2 on EC2
+
+**Status.** Deferred until the project owner is back at a computer. The current Codex workspace has no exposed GPU. The owner reported about $100 in AWS credits. Verify the remaining balance and eligible charges in AWS Billing before launching an instance.
+
+## First session
+
+1. In the intended AWS region, check the EC2 quota for **Running On-Demand G and VT instances**. A `g5.2xlarge` uses 8 vCPUs and provides one NVIDIA A10G with 24 GB VRAM and 32 GB system RAM. Check the regional hourly price and availability. Start with a current AWS Deep Learning AMI with NVIDIA drivers and PyTorch, and allow about 100 GB of gp3 storage for the environment, weights, and outputs. [EC2 G5](https://aws.amazon.com/ec2/instance-types/g5/) · [On-Demand pricing](https://aws.amazon.com/ec2/pricing/on-demand/)
+2. Confirm the GPU with `nvidia-smi`. Follow the official Wan installation instructions and download `Wan-AI/Wan2.2-TI2V-5B`. Use the official 5B image-to-video command with the first-frame image and the documented offloading flags. The upstream example targets a 24 GB GPU. [Wan 2.2 instructions](https://github.com/Wan-Video/Wan2.2) · [Model weights](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)
+3. Recreate shot `R01-S02-SH01` from `keyframes/R01-S02-SH01_v001.png`. Aim for about five seconds in portrait orientation. Keep the camera steady. Pico tilts his head toward the console as the cyan map light brightens. Keep his helmet, eyes, shell and wheel position consistent. Export the clip silent and review it on a phone. [Existing watermarked reference](../reels/clips/R01-S02-SH01-pico-console-motion-v1.mp4)
+4. Record runtime, settings and approximate AWS cost per usable take. Check the exported MP4 for a clean frame, readable motion and character continuity. If it passes, use that configuration for more shots in *The Last Hope*. Track shot IDs with [the manifest](../review/manifest.json).
+5. Download the usable MP4s and record where they are saved. Stop the instance when rendering ends. EBS storage can continue to incur charges while the instance is stopped. Follow the repository checkpoint instructions for Drive and Git. [Project instructions](../AGENTS.md)
