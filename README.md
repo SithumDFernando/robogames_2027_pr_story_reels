@@ -27,6 +27,21 @@ A cinematic, four-part PR story series introducing the journeys of **Pico** and 
 
 > Creative Draft V0.1 — pre-production documents, not final approved or released material.
 
+## Current reels
+
+The current checkpoint is the silent concept-art animatic pass with draft subtitles and a temporary outro.
+
+| Reel | Current MP4 |
+|---|---|
+| 01 · The Last Hope | [Open MP4](reels/current/reel-01-the-last-hope.mp4) |
+| 02 · The Answer | [Open MP4](reels/current/reel-02-the-answer.mp4) |
+| 03 · The Uncharted Path | [Open MP4](reels/current/reel-03-the-uncharted-path.mp4) |
+| 04 · The First Challenge | [Open MP4](reels/current/reel-04-the-first-challenge.mp4) |
+
+The branch tip keeps one current export per reel under `reels/current/`. Install Git LFS and run `git lfs pull` to retrieve the MP4s if your checkout contains pointers.
+
+Save each new checkpoint in the Google Drive archive before replacing the corresponding current files at the same paths. The planned passes are concept-art animatics, motion within the keyframes, and voice. [Google Drive Animatics archive](https://drive.google.com/drive/folders/1RURlJ8uNJuaG1f3kgmmtPT10WdYyK-C5)
+
 ## Film Studio · Phase 1
 
 [Work summary and review template](docs/06_WORK_SUMMARY.md)
