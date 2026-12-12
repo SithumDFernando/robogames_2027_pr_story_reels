@@ -15,6 +15,12 @@
 - The review export is a silent H.264 MP4 at 480 × 854 and 24 fps, about five seconds long. The free HeyGen export includes a visible watermark. Review Pico’s design continuity and how clearly the movement reads at phone size before cutting the shot into the reel.
 - [Repository clip](../reels/clips/R01-S02-SH01-pico-console-motion-v1.mp4) · [Drive checkpoint](https://drive.google.com/drive/folders/1wIYLeipt2gICKSXDI1vCLY7Z9dR9oZo3)
 
+## Silent motion review · The Last Hope
+
+- The 57-second review cut uses three generated shots at the original edit points. The city opener plays from 00:00–00:03, Pico at the console from 00:06–00:09, and the transmission tower from 00:39–00:44. The opener runs faster than the source clip to fit its three-second slot.
+- The other shots use the Film Studio keyframes and camera moves. The draft has no narration, music, sound effects, or subtitles. It includes the end card and temporary outro. All three generated shots have the free HeyGen watermark. The four baseline exports are still the current reel files.
+- [City opener clip](../reels/clips/R01-S01-SH01-city-opening-motion-v1.mp4) · [Transmission tower clip](../reels/clips/R01-S06-SH01-transmission-tower-motion-v1.mp4) · [Drive review checkpoint](https://drive.google.com/drive/folders/17cv4y_oL3W7pQUKnTbCbiT_X-OIoAMFk)
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
