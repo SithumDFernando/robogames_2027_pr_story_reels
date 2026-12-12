@@ -1,0 +1,25 @@
+# RoboGames 2027 PR review cuts
+
+These four portrait reels keep the existing picture edits and exact approved dialogue. The captions highlight selected story beats with the currently spoken word accented in each world's color. The speech follows source word alignment, and the edit files record manual picture placements in seconds. Each reel keeps a separate dialogue, ambience, original score, and effects bus for revision. The green distress signal and the gold reply share a three-note motif with distinct tone colors.
+
+The sign-off uses the event name as plain text over the existing story card. The official branded outro and the original Reel 03 energy-signal flyer were unavailable for this review. The existing animation and end cards carry the story without adding a release date, sponsor lockup, registration call, or new narrative claim.
+
+## Build a reel
+
+Use Python 3, NumPy, SciPy, Pillow, DejaVu Sans, and FFmpeg with libass and libx264. Download the matching silent source listed below, then run the renderer from the repository root. The source SHA-256 in each edit guards against pulling the historical subtitle edition or a slideshow.
+
+```sh
+python scripts/render-post-v1.py R01 /path/to/silent-picture.mp4
+```
+
+The renderer writes the portrait MP4, generated ASS, stereo mix, and four stem files under `out/post-v1/<reel>/`. All score, ambience, and effects are synthesized locally from the edit parameters. The approved voice originals and the silent picture sources remain in their established locations.
+
+## Delivery
+
+Review MP4s are archived together on Drive. The edit manifests and renderer are the versioned Git sources. [PR review archive](https://drive.google.com/drive/folders/1AjfHlUOWxe3W8Dm-tCypfS7q5UyfJ0AX)
+
+### R01 · The Last Hope
+
+Establishes Pico’s world, then gives the threat and the call for a champion the largest caption beats. The score makes space for the outpost impact. The four-frame trim is at the end of the existing closing hold to fit a 60-second review export. [Silent picture source](https://drive.google.com/file/d/10Nzvwpq_jV3z7FTd6mmY0erAdKPUcCn1/view) · [Edit manifest](R01.json) · [Review MP4](https://drive.google.com/file/d/1OU1tqqgS4FLm_t-cIpyTQN8R3sY3n-2x/view?usp=drivesdk)
+
+The 60-second export contains 1,800 frames, 8 dialogue cues, and 4 selective caption moments. Full decode passed at 1080 × 1920, 30 fps, with a stereo 48 kHz AAC mix at -15.09 LUFS and -1.35 dBTP. The Drive copy matched SHA-256 `dcd922cbb1e3771c0607473627357d7d593d49f591d34a5512ef5c1f085916e8`.

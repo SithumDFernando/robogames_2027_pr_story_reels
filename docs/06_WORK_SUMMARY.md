@@ -117,6 +117,9 @@ Reel 03, Reel 04, and Audio V1 were merged into the Film Studio branch in that o
 - The next working branch is `post-production-v1` from the integrated `main`. Audition and synchronize dialogue, then review dynamic captions tied to actual speech. The owner found Reel 01's static captions unsatisfactory for release. Keep the archived edition for comparison and use the clean master as the subtitle-free reference.
 - Foley, cinematic effects, ambience, music and recurring motifs, transitions and visual polish, approved branding and outro, the energy-signal flyer, final mixing, and 9:16 promotional exports remain open. The provisional cue and outro anchors need a picture-and-sound review as those decisions are made.
 
+## Post-production V1 PR review
+- **R01 · The Last Hope.** Delivered 60 seconds of dialogue, selective speech-aligned captions, and a locally composed sound mix. Establishes Pico’s world, then gives the threat and the call for a champion the largest caption beats. The score makes space for the outpost impact. The four-frame trim is at the end of the existing closing hold to fit a 60-second review export. [Review MP4](https://drive.google.com/file/d/1OU1tqqgS4FLm_t-cIpyTQN8R3sY3n-2x/view?usp=drivesdk)
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.

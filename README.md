@@ -2,7 +2,7 @@
 
 Four connected 9:16 promotional reels follow Pico's search for help and Rave's path through the championship tournament. The hybrid motion-comic style combines painted science-fiction worlds with restrained character animation and distinct visual motifs for the distress call, reply, and gateway.
 
-The production checkpoint includes all four animated picture cuts and the verified English dialogue recordings. Post-production will bring those elements together for the final promotional exports.
+The production checkpoint includes all four animated picture cuts and the verified English dialogue recordings. The first PR review mixes and selective-caption editions are tracked separately in the [Post-production V1 delivery](post/v1/README.md).
 
 ## Picture checkpoints
 
