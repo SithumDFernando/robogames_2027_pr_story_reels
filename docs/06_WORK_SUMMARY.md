@@ -70,6 +70,12 @@
 - At 00:49, the scripted challenger invitation appears over the original closing artwork. The 55-second draft is silent with dialogue captions off. [Drive review checkpoint](https://drive.google.com/drive/folders/1zbcdsfFryaPf6xl6bOXfYMzMH7YKqadf)
 - The [v2 shot index](../keyframes/r02-motion-v2/shot-index.json) references v1 poses for the nine shots carried forward. Run `python scripts/render-r02-motion-v2.py` with the v1 dependencies and DejaVu Sans to rebuild the review MP4.
 
+## Silent motion draft v1 · The Uncharted Path
+
+- The 55-second picture draft keeps the original Reel 03 cut points. The gold carrier and its three reply fronts arrive at the console. Pico looks up, then turns toward the separate aurora. He scans for its source, accepts the mission, checks his ground navigation, and rolls into the first bend.
+- The cyan route ends at a mapped waypoint short of the gold energy marker. The interface retains the scripted status graphics. The final four seconds hold the scripted “MISSION INITIATED / The unknown awaits.” card. The approved outro and published energy-signal flyer are pending for the release pass.
+- The [shot index](../keyframes/r03-motion-v1/shot-index.json) tracks the numbered portrait poses and their frame intervals. Run `python scripts/render-r03-motion.py` with Pillow, NumPy, OpenCV, DejaVu Sans, and FFmpeg to recreate the poses, shot clips, and silent 1080 × 1920 MP4 under `out/r03-motion-v1/`. [Drive review checkpoint](https://drive.google.com/drive/folders/1oeXo2XIggWj1K1hRj_MkubykgNkGbg6Q)
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
