@@ -47,6 +47,11 @@
 - Built 232 story poses and one end-card image across 18 shots, including inserts for the outpost blackout, Pico losing the return, and the tower responding to his press. The shot index records the 30 fps picture timing and each image's provenance. [Pose library and shot index](../keyframes/motion-v2/)
 - The separate 60-second picture checkpoint uses a static status card as the ending. The baseline remains the current export while this pass is in review. [Drive review checkpoint](https://drive.google.com/drive/folders/1N2y9pYGeegBMnnfDrAvbWzrjGvTp5Gd9)
 
+## Pico motion retakes · The Last Hope
+
+- Revised five Pico shots after feedback on the arm interpolation. The new reach, press and release use isolated forearm and glove artwork over fixed room plates. Pico's console and council head movements use a separate helmet layer. The revision adds 25 pose samples across those shots. [Retakes and full shot index](../keyframes/motion-v3/)
+- The silent v3 review uses the v2 edit timing. Review the reach, contact and arm return from 00:37–00:45. [Drive review checkpoint](https://drive.google.com/drive/folders/1ojLA3lW-gNDymejyKbyo8jufF6jUm1fn)
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
