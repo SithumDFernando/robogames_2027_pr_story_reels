@@ -12,3 +12,8 @@
 - The four slideshow baselines live in [reels/current/](reels/current/). They use Git LFS. Run `git lfs pull` if the checkout has pointers, or use the original files in [Animatics](https://drive.google.com/drive/folders/1RURlJ8uNJuaG1f3kgmmtPT10WdYyK-C5).
 - Use versioned archive subfolders for review checkpoints. Use the sibling [clean](https://drive.google.com/drive/folders/17EbwauhonvoqzJlUyrp3Hh3kQ4-MybG9) and [captioned](https://drive.google.com/drive/folders/1bi_6yVI56rR9lZzCJpD3LYt4Kj4AZLU1) folders for approved animated exports. The workflow doc lists the reference picture master and how to reproduce both versions.
 - Verify each local render and its uploaded Drive file. Put temporary renders in `out/`. Record the checkpoint and review notes in the work summary. Commit and push the source assets, timeline, caption timing, and production notes on the working branch.
+
+## Audio V1 and current cross-branch handoff
+
+- See [voice inventory](audio/v1/VOICE_INVENTORY.md), [audio plan](audio/v1/PLAN.md) and [work summary](docs/06_WORK_SUMMARY.md). 31 unique recordings confirmed completed at provider; binaries not yet archived. No music or SFX generated. Use D01 and A01 masters for the three excerpt cues.
+- Audio changes belong on `audio-v1`. Reel 03 and 04 motion V1 source indexes reside on `reel-03-motion-v1` and `reel-04-motion-v1` respectively. Do not overwrite concurrent picture work. R01 v3 has clean and static-captioned versions; R02 v2, R03 v1 and R04 v1 are dialogue-caption-free. Next caption pass must be synchronized to recorded speech, with dynamic phrase/word highlighting reviewed by owner. Existing outro pending.
