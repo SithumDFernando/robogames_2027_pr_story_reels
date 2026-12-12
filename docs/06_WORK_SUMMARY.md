@@ -93,9 +93,15 @@ The following notes are consolidated from the animation agents' branches; their 
 
 ## Voice production V1 — 13 December 2026
 
-All 31 unique Eleven v4 speech generations confirmed completed through individual generation lookups. Three excerpt cues still need extraction from D01 and A01. No music or SFX generated. David (Deep Documentary Narrator), Lip, Jack Smith, Tyler and approved supporting cast used. Owner approved narrator and cast. Review recordings via [ElevenLabs flow](https://elevenlabs.io/app/flows/RK5SAK0LEO0sC8ZyHFCu). The [Drive voice review folder](https://drive.google.com/drive/folders/1d40CaejddhEfHgZ1h6R7xsdCAD6aXI2n) exists; binary transfers are not verified and the upload attempt rejected the provider URL. Do not claim files are archived. See [voice inventory](../audio/v1/VOICE_INVENTORY.md).
+All 31 unique Eleven v4 speech generations confirmed completed through individual generation lookups. Three excerpt cues were pending extraction from D01 and A01. No music or SFX generated. David (Deep Documentary Narrator), Lip, Jack Smith, Tyler and approved supporting cast used. Owner approved narrator and cast. Review recordings via [ElevenLabs flow](https://elevenlabs.io/app/flows/RK5SAK0LEO0sC8ZyHFCu). At that checkpoint, the [Drive voice review folder](https://drive.google.com/drive/folders/1d40CaejddhEfHgZ1h6R7xsdCAD6aXI2n) was ready and binary transfer remained pending after the provider URL upload was rejected. See [voice inventory](../audio/v1/VOICE_INVENTORY.md).
 
 Owner feedback: Reel 01 static captions are not satisfactory; use actual speech-aligned dynamic captions in a later pass. Keep clean picture masters intact. R02/R03/R04 dialogue captions remain off. Retiming, actual audio QA, broadcast edits, stems and final branding pending.
+
+## Audio V1 dialogue delivery
+
+- Retrieved and verified all 31 Eleven v4 dialogue masters through speech history. The audio branch contains the original MP3s and 48 kHz, 24-bit PCM WAV editing copies by reel. [Dialogue masters and excerpts](../audio/v1/voices)
+- Extracted D01X, D01Y, and A01X from D01 and A01. Checked cut boundaries against the spoken audio and verified all 68 files with FFprobe. Retrieval and excerpt preparation used zero generation credits. [Voice inventory and checksums](../audio/v1/VOICE_INVENTORY.md)
+- All 68 files were archived in the existing Google Drive folder and verified against the repository copies by SHA-256. [Drive voice archive](https://drive.google.com/drive/folders/1d40CaejddhEfHgZ1h6R7xsdCAD6aXI2n)
 
 ## Review note template
 

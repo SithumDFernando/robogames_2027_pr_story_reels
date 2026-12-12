@@ -9,7 +9,43 @@
       "master": "N01",
       "role": "Narrator",
       "text": "In a universe built on curiosity, discovery was their greatest strength.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R01/R01-01-N01.mp3",
+          "duration_seconds": 5.642449,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "429636014d5434bc16c34f293b6cdd37792e80ba3b0452bcd1cc57e55fa0dc4e",
+          "bytes": 107633
+        },
+        "wav": {
+          "path": "audio/v1/voices/R01/R01-01-N01.wav",
+          "duration_seconds": 5.6,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "abee5090722c857f83ad54af2c38b2425e4dae8ee490f440f6919783920478c3",
+          "bytes": 806502
+        }
+      },
+      "source": {
+        "history_item_id": "LLKVG27ilKoYIs3sikMW",
+        "model_id": "eleven_v4",
+        "voice_id": "jvcMcno3QtjOzGtfpjoI",
+        "voice_name": "David - Deep Documentary Narrator",
+        "generation_prompt": "In a universe built on curiosity, discovery was their greatest strength.",
+        "generation_created_at": "2026-12-12T19:17:42.296000+00:00",
+        "history_created_at": "2026-12-12T19:17:44+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "N02",
@@ -19,7 +55,43 @@
       "master": "N02",
       "role": "Narrator",
       "text": "But something had found their world.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R01/R01-02-N02.mp3",
+          "duration_seconds": 2.847347,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "bb29425c5ce1733e0a9041521190de9fa7bf4ad3235976f8541dfb6a7d6375ea",
+          "bytes": 62911
+        },
+        "wav": {
+          "path": "audio/v1/voices/R01/R01-02-N02.wav",
+          "duration_seconds": 2.8,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "13202f487d5d4123c12dc09adee4d3a332077e06621c3eb0cbf2d38d649209dc",
+          "bytes": 403302
+        }
+      },
+      "source": {
+        "history_item_id": "1NItY7JxHCMpMkyf0obf",
+        "model_id": "eleven_v4",
+        "voice_id": "jvcMcno3QtjOzGtfpjoI",
+        "voice_name": "David - Deep Documentary Narrator",
+        "generation_prompt": "[quietly ominous] But something had found their world.",
+        "generation_created_at": "2026-12-12T19:32:43.648000+00:00",
+        "history_created_at": "2026-12-12T19:32:45+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "P01",
@@ -29,7 +101,43 @@
       "master": "P01",
       "role": "Pico official A",
       "text": "Our defenses won’t hold.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R01/R01-03-P01.mp3",
+          "duration_seconds": 1.959184,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "21fb1737c34c5182dbfef99ad320a50b507ed3f996e9dc3172f7cc5e7e02673a",
+          "bytes": 48700
+        },
+        "wav": {
+          "path": "audio/v1/voices/R01/R01-03-P01.wav",
+          "duration_seconds": 1.92,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "346be78e818770a82d60962829d7a81d744ffe03df6f3cc406f16cca52bda0d9",
+          "bytes": 276582
+        }
+      },
+      "source": {
+        "history_item_id": "kX0N4ErRPkngpbiQPWdk",
+        "model_id": "eleven_v4",
+        "voice_id": "gWtQcILcL6LhSLaUvZWx",
+        "voice_name": "Karan - Calm and Authoritative",
+        "generation_prompt": "[controlled urgency] Our defenses won’t hold.",
+        "generation_created_at": "2026-12-12T19:32:45.758000+00:00",
+        "history_created_at": "2026-12-12T19:32:47+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "P02",
@@ -39,7 +147,43 @@
       "master": "P02",
       "role": "Pico official B",
       "text": "Is there anyone left who can help us?",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R01/R01-04-P02.mp3",
+          "duration_seconds": 2.690612,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "63be9d96737cb8967ca5f65cf5b07bb47db315469f3b59ce3ef43c8e2352fdd6",
+          "bytes": 60403
+        },
+        "wav": {
+          "path": "audio/v1/voices/R01/R01-04-P02.wav",
+          "duration_seconds": 2.64,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "5f3d35e83c04bbb1863930d1411c353929202a56400a5ac65de41004bce99bec",
+          "bytes": 380262
+        }
+      },
+      "source": {
+        "history_item_id": "Xf4SDAjdzOdMXEPdzDg8",
+        "model_id": "eleven_v4",
+        "voice_id": "lXiPxoDwq0d2OK7NdaXw",
+        "voice_name": "Kristen - Storytelling & Warm Narration",
+        "generation_prompt": "[quietly desperate] Is there anyone left who can help us?",
+        "generation_created_at": "2026-12-12T19:32:48.141000+00:00",
+        "history_created_at": "2026-12-12T19:32:50+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "P03",
@@ -49,7 +193,43 @@
       "master": "P03",
       "role": "Pico",
       "text": "Perhaps… not in this universe.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R01/R01-05-P03.mp3",
+          "duration_seconds": 3.239184,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "e5eda2397ff319a14d90725e89fd7d441e3dd321c2d74bff1e7f77e47c62b138",
+          "bytes": 69180
+        },
+        "wav": {
+          "path": "audio/v1/voices/R01/R01-05-P03.wav",
+          "duration_seconds": 3.2,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "20fb2221163c9aa2de3823ccdc4b0f89638d128f2edeacfc3b95e353af7c6573",
+          "bytes": 460902
+        }
+      },
+      "source": {
+        "history_item_id": "9oNQkIEkbjuRmVLuSKhK",
+        "model_id": "eleven_v4",
+        "voice_id": "DGqQmo441r9TwJq0migX",
+        "voice_name": "Lip - Sincere, Clear & Warm",
+        "generation_prompt": "[thoughtfully] Perhaps… not in this universe.",
+        "generation_created_at": "2026-12-12T19:32:50.523000+00:00",
+        "history_created_at": "2026-12-12T19:32:52+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "P04",
@@ -59,7 +239,43 @@
       "master": "P04",
       "role": "Pico official A",
       "text": "Can you reach another universe?",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R01/R01-06-P04.mp3",
+          "duration_seconds": 2.194286,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "b371097e14742050bd3d20f016f5e71576a31572dea92d1a65a00d6979905553",
+          "bytes": 52462
+        },
+        "wav": {
+          "path": "audio/v1/voices/R01/R01-06-P04.wav",
+          "duration_seconds": 2.16,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "c85424114006bcbf4657d50ce478a85f80b9f4d334f87b3eaa0de644af9d7088",
+          "bytes": 311142
+        }
+      },
+      "source": {
+        "history_item_id": "jdJ2NaxvC1Yg16S2el5Z",
+        "model_id": "eleven_v4",
+        "voice_id": "gWtQcILcL6LhSLaUvZWx",
+        "voice_name": "Karan - Calm and Authoritative",
+        "generation_prompt": "[cautiously hopeful] Can you reach another universe?",
+        "generation_created_at": "2026-12-12T19:32:52.783000+00:00",
+        "history_created_at": "2026-12-12T19:32:54+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "P05",
@@ -69,7 +285,43 @@
       "master": "P05",
       "role": "Pico",
       "text": "There’s only one way to find out.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R01/R01-07-P05.mp3",
+          "duration_seconds": 2.194286,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "c0c5961a9a31177a2073c7560a4d9a2a545f3e812585be01c42083ed731f4863",
+          "bytes": 52462
+        },
+        "wav": {
+          "path": "audio/v1/voices/R01/R01-07-P05.wav",
+          "duration_seconds": 2.16,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "017c276489ca443fc07329038b6a44fc646b71329f3c33135df5e1c758c960e7",
+          "bytes": 311142
+        }
+      },
+      "source": {
+        "history_item_id": "ok9K3wve23RC8oYpS7iE",
+        "model_id": "eleven_v4",
+        "voice_id": "DGqQmo441r9TwJq0migX",
+        "voice_name": "Lip - Sincere, Clear & Warm",
+        "generation_prompt": "[quietly determined] There’s only one way to find out.",
+        "generation_created_at": "2026-12-12T19:32:55.176000+00:00",
+        "history_created_at": "2026-12-12T19:32:57+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "D01",
@@ -79,7 +331,43 @@
       "master": "D01",
       "role": "Pico",
       "text": "To anyone receiving this transmission… our world is under threat. We are searching for a champion.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R01/R01-08-D01.mp3",
+          "duration_seconds": 6.426122,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "a1196fba297ba92a8f80a7c76b0f4982164e2767b70135cc0844a39ff30035d7",
+          "bytes": 120171
+        },
+        "wav": {
+          "path": "audio/v1/voices/R01/R01-08-D01.wav",
+          "duration_seconds": 6.4,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "121fb2b1feea4e8a918f8e75bea0df814d72077c2655aa86629d75fe46394e62",
+          "bytes": 921702
+        }
+      },
+      "source": {
+        "history_item_id": "bIncsLxJ5xzoBPGuxWpw",
+        "model_id": "eleven_v4",
+        "voice_id": "DGqQmo441r9TwJq0migX",
+        "voice_name": "Lip - Sincere, Clear & Warm",
+        "generation_prompt": "[earnestly] [with controlled urgency] To anyone receiving this transmission… our world is under threat. We are searching for a champion.",
+        "generation_created_at": "2026-12-12T19:32:57.335000+00:00",
+        "history_created_at": "2026-12-12T19:33:00+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "N03",
@@ -89,7 +377,43 @@
       "master": "N03",
       "role": "Narrator",
       "text": "Beyond their stars lay another world. Here, greatness was earned.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R02/R02-01-N03.mp3",
+          "duration_seconds": 5.799184,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "1d42d1936ff0e8b29bc30939965b51af54b1f42733e5e483fbc5061e1a6a3a64",
+          "bytes": 110140
+        },
+        "wav": {
+          "path": "audio/v1/voices/R02/R02-01-N03.wav",
+          "duration_seconds": 5.76,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "4368fcdf6402843ae40aaee52a7f1232e542ebfd47b509c20b998558274e153b",
+          "bytes": 829542
+        }
+      },
+      "source": {
+        "history_item_id": "ISYvse1Zyqe8dha951u7",
+        "model_id": "eleven_v4",
+        "voice_id": "jvcMcno3QtjOzGtfpjoI",
+        "voice_name": "David - Deep Documentary Narrator",
+        "generation_prompt": "[with awe] Beyond their stars lay another world. Here, greatness was earned.",
+        "generation_created_at": "2026-12-12T21:13:09.926000+00:00",
+        "history_created_at": "2026-12-12T21:13:12+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "D01X",
@@ -99,7 +423,41 @@
       "master": "D01",
       "role": "EXCERPT",
       "text": "…our world is under threat. We are searching for a champion.",
-      "status": "excerpt pending"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R02/R02-02-D01X.mp3",
+          "duration_seconds": 3.918367,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "940db19534701e46d6ebfb7ea8350fd77c271adcc1cc4357d1f64ebb983cd415",
+          "bytes": 63154
+        },
+        "wav": {
+          "path": "audio/v1/voices/R02/R02-02-D01X.wav",
+          "duration_seconds": 3.87,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "78b71a610d239358792d64bc1781e84b2621f19e7a51f6833c9dced7f9d4813c",
+          "bytes": 557382
+        }
+      },
+      "excerpt": {
+        "master_cue_id": "D01",
+        "start_sample": 121440,
+        "end_sample_exclusive": 307200,
+        "sample_rate_hz": 48000,
+        "boundary_verification": "transmission ends at about 2.04 s; our starts at about 2.57 s"
+      },
+      "verification": [
+        "source and excerpt phrase boundaries checked with local speech alignment and silence analysis",
+        "WAV samples compared with master",
+        "FFprobe verified derived MP3 and WAV"
+      ]
     },
     {
       "id": "R01",
@@ -109,7 +467,43 @@
       "master": "R01",
       "role": "Rave official",
       "text": "Where did this come from?",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R02/R02-03-R01.mp3",
+          "duration_seconds": 1.880816,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "9fe03305c1a8e7f802b030463a3210349ca7553024ec18e137b8b7084cc49775",
+          "bytes": 47447
+        },
+        "wav": {
+          "path": "audio/v1/voices/R02/R02-03-R01.wav",
+          "duration_seconds": 1.84,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "2584cfb5c4fb88062a8c76f63f4331e45f3ba88f2949ede08c4da4c167065858",
+          "bytes": 265062
+        }
+      },
+      "source": {
+        "history_item_id": "9PNOC140E03bxLPCDhXA",
+        "model_id": "eleven_v4",
+        "voice_id": "mF5WrdU1593fy3PUKaSW",
+        "voice_name": "Dean - Calm & Authoritative",
+        "generation_prompt": "[surprised] [curious] Where did this come from?",
+        "generation_created_at": "2026-12-12T21:13:12.459000+00:00",
+        "history_created_at": "2026-12-12T21:13:15+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "R02",
@@ -119,7 +513,43 @@
       "master": "R02",
       "role": "Rave scientist",
       "text": "Beyond our universe. We’ve established contact.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R02/R02-04-R02.mp3",
+          "duration_seconds": 3.866122,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "2df552d2e9a19eb00a0bf5687b50ddc53e3f19fb6cfad21c72d9a876283f3b61",
+          "bytes": 79211
+        },
+        "wav": {
+          "path": "audio/v1/voices/R02/R02-04-R02.wav",
+          "duration_seconds": 3.84,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "7328a2074d2f3cd038a66e3d67bbff0e6e4f2def7a13042a539b1a8f4126a30c",
+          "bytes": 553062
+        }
+      },
+      "source": {
+        "history_item_id": "T6g8QqkvNYY4xHh3jpXd",
+        "model_id": "eleven_v4",
+        "voice_id": "lGa35u0QLnPXKK0HOdse",
+        "voice_name": "Matt - MetaLogic Neutral",
+        "generation_prompt": "[with restrained astonishment] Beyond our universe. We’ve established contact.",
+        "generation_created_at": "2026-12-12T21:13:14.700000+00:00",
+        "history_created_at": "2026-12-12T21:13:17+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "R03",
@@ -129,7 +559,43 @@
       "master": "R03",
       "role": "Rave leader",
       "text": "Then we shall answer.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R02/R02-05-R03.mp3",
+          "duration_seconds": 1.724082,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "7d5c824b051c0bcc93e530383a3ac9fe6d8aef7ae199ca96a9795e5f0169a88b",
+          "bytes": 44939
+        },
+        "wav": {
+          "path": "audio/v1/voices/R02/R02-05-R03.wav",
+          "duration_seconds": 1.68,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "3f933caf7b6cfdbdacc1c6c346309107061cf796920fb57747dd1a939c07c9ef",
+          "bytes": 242022
+        }
+      },
+      "source": {
+        "history_item_id": "nsJmgP4pMejm8YALxnZc",
+        "model_id": "eleven_v4",
+        "voice_id": "ZvSvMrn8PUoT10rsf371",
+        "voice_name": "Jack Smith - Pirate Storyteller",
+        "generation_prompt": "[with quiet authority] Then we shall answer.",
+        "generation_created_at": "2026-12-12T21:13:16.904000+00:00",
+        "history_created_at": "2026-12-12T21:13:18+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "R04",
@@ -139,7 +605,43 @@
       "master": "R04",
       "role": "Rave official",
       "text": "But who will we send?",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R02/R02-06-R04.mp3",
+          "duration_seconds": 2.194286,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "cdf7faf69b780af5704e5c163d7b0a0409b6adb3f2a27a5a519768976a35a6c7",
+          "bytes": 52462
+        },
+        "wav": {
+          "path": "audio/v1/voices/R02/R02-06-R04.wav",
+          "duration_seconds": 2.16,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "fb78db015cb4df8b1793bdff75ae6e18d73271feb2ecf89e2da10257aa78a2c0",
+          "bytes": 311142
+        }
+      },
+      "source": {
+        "history_item_id": "GdLelYOGEENPkB9HYrET",
+        "model_id": "eleven_v4",
+        "voice_id": "mF5WrdU1593fy3PUKaSW",
+        "voice_name": "Dean - Calm & Authoritative",
+        "generation_prompt": "[thoughtfully] But who will we send?",
+        "generation_created_at": "2026-12-12T21:13:19.404000+00:00",
+        "history_created_at": "2026-12-12T21:13:21+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "R05",
@@ -149,7 +651,43 @@
       "master": "R05",
       "role": "Rave leader",
       "text": "Let every challenger step forward. Let strength and skill decide our champion.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R02/R02-07-R05.mp3",
+          "duration_seconds": 5.720816,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "ffc51d1c8b352ee330d407a9cfeb49765500d9850efd0bafc7225187f869c2e1",
+          "bytes": 108887
+        },
+        "wav": {
+          "path": "audio/v1/voices/R02/R02-07-R05.wav",
+          "duration_seconds": 5.68,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "f4bf13c50844d9709e9cf6f0e823c2489199623f4e226fffdac9de7d3309da09",
+          "bytes": 818022
+        }
+      },
+      "source": {
+        "history_item_id": "TuAgfIduL0uWaalxeuEi",
+        "model_id": "eleven_v4",
+        "voice_id": "ZvSvMrn8PUoT10rsf371",
+        "voice_name": "Jack Smith - Pirate Storyteller",
+        "generation_prompt": "[with inspiring resolve] Let every challenger step forward. Let strength and skill decide our champion.",
+        "generation_created_at": "2026-12-12T21:13:21.413000+00:00",
+        "history_created_at": "2026-12-12T21:13:24+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "S01",
@@ -159,7 +697,43 @@
       "master": "S01",
       "role": "System",
       "text": "Interdimensional gateway established.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R02/R02-08-S01.mp3",
+          "duration_seconds": 2.586122,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "3d16fd833c7626ff54aba060bdab8390d36956bb2377c941813fda3c0ee38f50",
+          "bytes": 58731
+        },
+        "wav": {
+          "path": "audio/v1/voices/R02/R02-08-S01.wav",
+          "duration_seconds": 2.56,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "1f3bdde5715213979b85de8176a9e543c60b83294345e53cc2b885a8afbbd31c",
+          "bytes": 368742
+        }
+      },
+      "source": {
+        "history_item_id": "Ml8iREdnAxlbeF0XD4Zo",
+        "model_id": "eleven_v4",
+        "voice_id": "VukfMVtvHInVUWoMNPiQ",
+        "voice_name": "Herbert - Monotone and Robotic",
+        "generation_prompt": "[neutral] Interdimensional gateway established.",
+        "generation_created_at": "2026-12-12T21:13:23.680000+00:00",
+        "history_created_at": "2026-12-12T21:13:25+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "A01",
@@ -169,7 +743,43 @@
       "master": "A01",
       "role": "Rave leader",
       "text": "Your call has been heard. The gateway is open. We will send you our champion.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R02/R02-09-A01.mp3",
+          "duration_seconds": 5.485714,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "6a62a983cdef72ac39ac2d67303c1277b6fdd0f14dca7d345599cd2493f3be48",
+          "bytes": 105125
+        },
+        "wav": {
+          "path": "audio/v1/voices/R02/R02-09-A01.wav",
+          "duration_seconds": 5.44,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "182d0a570201280a19557a41e514b6249bee65e6bd7e08d9771f85dc400d3cc6",
+          "bytes": 783462
+        }
+      },
+      "source": {
+        "history_item_id": "Ef78Xq5iV4yPZiVYguH8",
+        "model_id": "eleven_v4",
+        "voice_id": "ZvSvMrn8PUoT10rsf371",
+        "voice_name": "Jack Smith - Pirate Storyteller",
+        "generation_prompt": "[reassuringly] [with quiet authority] Your call has been heard. The gateway is open. We will send you our champion.",
+        "generation_created_at": "2026-12-12T21:13:25.913000+00:00",
+        "history_created_at": "2026-12-12T21:13:28+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "A01X",
@@ -179,7 +789,41 @@
       "master": "A01",
       "role": "EXCERPT",
       "text": "Your call has been heard.",
-      "status": "excerpt pending"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R03/R03-01-A01X.mp3",
+          "duration_seconds": 1.880816,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "a95ef6b5880a11fbc82b1b15cb5047c107c991d3d9b42fada16b2d6427034b42",
+          "bytes": 30554
+        },
+        "wav": {
+          "path": "audio/v1/voices/R03/R03-01-A01X.wav",
+          "duration_seconds": 1.84,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "e4d5141268fc2d52c517fb4cd6030e206c02cc1a86e9c4e107cd7301551c5327",
+          "bytes": 265062
+        }
+      },
+      "excerpt": {
+        "master_cue_id": "A01",
+        "start_sample": 0,
+        "end_sample_exclusive": 88320,
+        "sample_rate_hz": 48000,
+        "boundary_verification": "heard ends at about 1.58 s; the starts at about 2.03 s"
+      },
+      "verification": [
+        "source and excerpt phrase boundaries checked with local speech alignment and silence analysis",
+        "WAV samples compared with master",
+        "FFprobe verified derived MP3 and WAV"
+      ]
     },
     {
       "id": "P06",
@@ -189,7 +833,43 @@
       "master": "P06",
       "role": "Pico",
       "text": "They answered…",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R03/R03-02-P06.mp3",
+          "duration_seconds": 1.48898,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "1078920dc44128e4ca7e387be4bda5de42349985f1f92b21f699639cadbdb0e8",
+          "bytes": 41177
+        },
+        "wav": {
+          "path": "audio/v1/voices/R03/R03-02-P06.wav",
+          "duration_seconds": 1.44,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "08de05d014e8aab20187913ceb8794a4e84320b55da0627d6fe11e68e694cf45",
+          "bytes": 207462
+        }
+      },
+      "source": {
+        "history_item_id": "wM8uxdM4lzaYWEvDnkLp",
+        "model_id": "eleven_v4",
+        "voice_id": "DGqQmo441r9TwJq0migX",
+        "voice_name": "Lip - Sincere, Clear & Warm",
+        "generation_prompt": "[softly] [with relieved disbelief] They answered…",
+        "generation_created_at": "2026-12-12T21:13:56.710000+00:00",
+        "history_created_at": "2026-12-12T21:13:58+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "S02",
@@ -199,7 +879,43 @@
       "master": "S02",
       "role": "System",
       "text": "Unknown energy signature detected.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R03/R03-03-S02.mp3",
+          "duration_seconds": 2.507755,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "aee2ffa6bf4ad5ee97123703c970f51e09ff3256790bcd5b0bdd102fd1655ba4",
+          "bytes": 57478
+        },
+        "wav": {
+          "path": "audio/v1/voices/R03/R03-03-S02.wav",
+          "duration_seconds": 2.48,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "023ae7d0c903b17a4c4ad171adb8df1a59d9cd312cafc2347653e17d65225153",
+          "bytes": 357222
+        }
+      },
+      "source": {
+        "history_item_id": "ugFsF6lHM0ZC6iHF72UY",
+        "model_id": "eleven_v4",
+        "voice_id": "VukfMVtvHInVUWoMNPiQ",
+        "voice_name": "Herbert - Monotone and Robotic",
+        "generation_prompt": "[neutral] Unknown energy signature detected.",
+        "generation_created_at": "2026-12-12T21:13:58.986000+00:00",
+        "history_created_at": "2026-12-12T21:14:00+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "P07",
@@ -209,7 +925,43 @@
       "master": "P07",
       "role": "Pico",
       "text": "It’s beyond the mapped regions.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R03/R03-04-P07.mp3",
+          "duration_seconds": 2.115918,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "e175d4adb5f6ebbc0dd36da6dcae214aa19db69b43d19e5eb1f3612b685ab692",
+          "bytes": 51208
+        },
+        "wav": {
+          "path": "audio/v1/voices/R03/R03-04-P07.wav",
+          "duration_seconds": 2.08,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "057322a2820fae13e776b050587286ba7ec667d17cad795defc67a85a396ae07",
+          "bytes": 299622
+        }
+      },
+      "source": {
+        "history_item_id": "axsicnQgDeXZI9TUjO7O",
+        "model_id": "eleven_v4",
+        "voice_id": "DGqQmo441r9TwJq0migX",
+        "voice_name": "Lip - Sincere, Clear & Warm",
+        "generation_prompt": "[curious] [focused] It’s beyond the mapped regions.",
+        "generation_created_at": "2026-12-12T21:14:01.646000+00:00",
+        "history_created_at": "2026-12-12T21:14:03+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "P08",
@@ -219,7 +971,43 @@
       "master": "P08",
       "role": "Pico official A",
       "text": "Can you find it?",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R03/R03-05-P08.mp3",
+          "duration_seconds": 1.48898,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "e131dda9999ade753ad0aef25db6383e74dce1d196649477a828b251bdd09bed",
+          "bytes": 41177
+        },
+        "wav": {
+          "path": "audio/v1/voices/R03/R03-05-P08.wav",
+          "duration_seconds": 1.44,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "b51dfd1e15e66f1fac87a687df042d5b790e47248b40cd10033f9b29e1de999e",
+          "bytes": 207462
+        }
+      },
+      "source": {
+        "history_item_id": "bWpBF0F3moeZCqgH2Muj",
+        "model_id": "eleven_v4",
+        "voice_id": "gWtQcILcL6LhSLaUvZWx",
+        "voice_name": "Karan - Calm and Authoritative",
+        "generation_prompt": "[with concern and trust] Can you find it?",
+        "generation_created_at": "2026-12-12T21:14:03.827000+00:00",
+        "history_created_at": "2026-12-12T21:14:05+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "P09",
@@ -229,7 +1017,43 @@
       "master": "P09",
       "role": "Pico",
       "text": "I can follow it.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R03/R03-06-P09.mp3",
+          "duration_seconds": 1.48898,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "2311eb71cc0872ff75b7454b54320fa7541291b896bb872d0d2f7012f4abfa7a",
+          "bytes": 41177
+        },
+        "wav": {
+          "path": "audio/v1/voices/R03/R03-06-P09.wav",
+          "duration_seconds": 1.44,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "51c0dfcebbc2ccbbe57f25830dc85e73d907ef0f7a71629561ca723990f05194",
+          "bytes": 207462
+        }
+      },
+      "source": {
+        "history_item_id": "sQCDjzu4T9WTmC6yToJv",
+        "model_id": "eleven_v4",
+        "voice_id": "DGqQmo441r9TwJq0migX",
+        "voice_name": "Lip - Sincere, Clear & Warm",
+        "generation_prompt": "[quietly confident] I can follow it.",
+        "generation_created_at": "2026-12-12T21:14:06.145000+00:00",
+        "history_created_at": "2026-12-12T21:14:08+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "P10",
@@ -239,7 +1063,43 @@
       "master": "P10",
       "role": "Pico official A",
       "text": "Find the gateway. Guide the champion home.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R03/R03-07-P10.mp3",
+          "duration_seconds": 3.239184,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "dc5a8fdf32474069b03ae0f5a1a0a240e921cc950e856492c041bfdc1912851f",
+          "bytes": 69180
+        },
+        "wav": {
+          "path": "audio/v1/voices/R03/R03-07-P10.wav",
+          "duration_seconds": 3.2,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "7f294ce19e0a4d11c0673b57353ef57a2cac0e88f7176e739357f52630a5e610",
+          "bytes": 460902
+        }
+      },
+      "source": {
+        "history_item_id": "Hi5lwRfFWCmV77blB8F2",
+        "model_id": "eleven_v4",
+        "voice_id": "gWtQcILcL6LhSLaUvZWx",
+        "voice_name": "Karan - Calm and Authoritative",
+        "generation_prompt": "[firmly] [encouragingly] Find the gateway. Guide the champion home.",
+        "generation_created_at": "2026-12-12T21:14:08.466000+00:00",
+        "history_created_at": "2026-12-12T21:14:10+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "P11",
@@ -249,7 +1109,43 @@
       "master": "P11",
       "role": "Pico",
       "text": "Understood.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R03/R03-08-P11.mp3",
+          "duration_seconds": 1.48898,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "9815e2fc81de1225e5ceabc9b873bfd784fabe71b99e63dc272b26b29f88b32d",
+          "bytes": 41177
+        },
+        "wav": {
+          "path": "audio/v1/voices/R03/R03-08-P11.wav",
+          "duration_seconds": 1.44,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "b0a51e7d86a337617a2ee3e1cd5a294d84e4aadc76932d06e0bbf71bdc087047",
+          "bytes": 207462
+        }
+      },
+      "source": {
+        "history_item_id": "cQXgAh95IlzdHhIABHF4",
+        "model_id": "eleven_v4",
+        "voice_id": "DGqQmo441r9TwJq0migX",
+        "voice_name": "Lip - Sincere, Clear & Warm",
+        "generation_prompt": "[sincerely] Understood.",
+        "generation_created_at": "2026-12-12T21:14:11.002000+00:00",
+        "history_created_at": "2026-12-12T21:14:12+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "S03",
@@ -259,7 +1155,43 @@
       "master": "S03",
       "role": "System",
       "text": "Navigation systems online.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R03/R03-09-S03.mp3",
+          "duration_seconds": 2.35102,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "40ccd866524b1a8e85845d94976aef1cde0d6333196cabc65f6f4adba0a431d8",
+          "bytes": 54970
+        },
+        "wav": {
+          "path": "audio/v1/voices/R03/R03-09-S03.wav",
+          "duration_seconds": 2.32,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "adba979f1af21552b86f4e0c4a1040e5b59d3350d2845617280685a6d3204185",
+          "bytes": 334182
+        }
+      },
+      "source": {
+        "history_item_id": "klzojR6Ml429jXOENG1B",
+        "model_id": "eleven_v4",
+        "voice_id": "VukfMVtvHInVUWoMNPiQ",
+        "voice_name": "Herbert - Monotone and Robotic",
+        "generation_prompt": "[neutral] Navigation systems online.",
+        "generation_created_at": "2026-12-12T21:14:13.464000+00:00",
+        "history_created_at": "2026-12-12T21:14:15+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "N04",
@@ -269,7 +1201,43 @@
       "master": "N04",
       "role": "Narrator",
       "text": "Some journeys begin without a map. They begin with the courage to explore.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R03/R03-10-N04.mp3",
+          "duration_seconds": 6.112653,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "97eb77d09a0ea936e49943670c43ef928cbd5386daf4031799b292952e0566e3",
+          "bytes": 115156
+        },
+        "wav": {
+          "path": "audio/v1/voices/R03/R03-10-N04.wav",
+          "duration_seconds": 6.08,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "c0d88337c5b8aba2f228432c6c78d91fc210f8a4aae6f662b58ce481d6b95e31",
+          "bytes": 875622
+        }
+      },
+      "source": {
+        "history_item_id": "q2s0v5mu6Iz7BFhu7NvY",
+        "model_id": "eleven_v4",
+        "voice_id": "jvcMcno3QtjOzGtfpjoI",
+        "voice_name": "David - Deep Documentary Narrator",
+        "generation_prompt": "[warmly] [with quiet inspiration] Some journeys begin without a map. They begin with the courage to explore.",
+        "generation_created_at": "2026-12-12T21:14:16.169000+00:00",
+        "history_created_at": "2026-12-12T21:14:18+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "T01",
@@ -279,7 +1247,43 @@
       "master": "T01",
       "role": "Announcer",
       "text": "Challengers from across our world, the time has come!",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R04/R04-01-T01.mp3",
+          "duration_seconds": 4.04898,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "0f47df9fca89d5876aead3d9ca7909f04c33eda8ea5d546140c4538c390a3499",
+          "bytes": 82137
+        },
+        "wav": {
+          "path": "audio/v1/voices/R04/R04-01-T01.wav",
+          "duration_seconds": 4.0,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "cadec1e2cb02d3ef55b39ee61efae1e458bd48c66c512c0ebc92ed6f05e93c55",
+          "bytes": 576102
+        }
+      },
+      "source": {
+        "history_item_id": "sXXoxk7nWKggxMpfWYH5",
+        "model_id": "eleven_v4",
+        "voice_id": "GyIXYY876myKNtA1j8NI",
+        "voice_name": "Tyler - Energetic Arena Announcer",
+        "generation_prompt": "[excited] [with commanding energy] Challengers from across our world, the time has come!",
+        "generation_created_at": "2026-12-12T21:14:40.184000+00:00",
+        "history_created_at": "2026-12-12T21:14:42+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "T02",
@@ -289,7 +1293,43 @@
       "master": "T02",
       "role": "Announcer",
       "text": "Many will enter. Each will be tested. Only one will earn the title of champion.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R04/R04-02-T02.mp3",
+          "duration_seconds": 6.19102,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "7032b7e4b79985f185f45e624b9d4b7c81c20d772d44034bc76172723e5520f7",
+          "bytes": 116410
+        },
+        "wav": {
+          "path": "audio/v1/voices/R04/R04-02-T02.wav",
+          "duration_seconds": 6.16,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "df8bf86e9beaa25e3048d4da3535695646dd09a16a85981b946365cd4f77aeef",
+          "bytes": 887142
+        }
+      },
+      "source": {
+        "history_item_id": "mNLqiXVVXf8XIqWj287E",
+        "model_id": "eleven_v4",
+        "voice_id": "GyIXYY876myKNtA1j8NI",
+        "voice_name": "Tyler - Energetic Arena Announcer",
+        "generation_prompt": "[energetically] Many will enter. Each will be tested. Only one will earn the title of champion.",
+        "generation_created_at": "2026-12-12T21:14:42.452000+00:00",
+        "history_created_at": "2026-12-12T21:14:45+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "D01Y",
@@ -299,7 +1339,41 @@
       "master": "D01",
       "role": "EXCERPT",
       "text": "We are searching for a champion.",
-      "status": "excerpt pending"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R04/R04-03-D01Y.mp3",
+          "duration_seconds": 1.906939,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "c51f81453d89abe60e48f05cd33d8c6d79932838d84c827baeb2d8c13cb84cc5",
+          "bytes": 30972
+        },
+        "wav": {
+          "path": "audio/v1/voices/R04/R04-03-D01Y.wav",
+          "duration_seconds": 1.87,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "971df182468299be2b42ecb9fc281fafc2f0b79622395fee783f8f1b80922649",
+          "bytes": 269382
+        }
+      },
+      "excerpt": {
+        "master_cue_id": "D01",
+        "start_sample": 217440,
+        "end_sample_exclusive": 307200,
+        "sample_rate_hz": 48000,
+        "boundary_verification": "threat ends at about 4.27 s; we starts at about 4.63 s"
+      },
+      "verification": [
+        "source and excerpt phrase boundaries checked with local speech alignment and silence analysis",
+        "WAV samples compared with master",
+        "FFprobe verified derived MP3 and WAV"
+      ]
     },
     {
       "id": "N05",
@@ -309,7 +1383,43 @@
       "master": "N05",
       "role": "Narrator",
       "text": "Greatness begins with the challenge you choose to face.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R04/R04-04-N05.mp3",
+          "duration_seconds": 4.04898,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "26cd99696c7d20145dfbb61386ea3073d4c33e720feff726b944071e2e60f9c5",
+          "bytes": 82137
+        },
+        "wav": {
+          "path": "audio/v1/voices/R04/R04-04-N05.wav",
+          "duration_seconds": 4.0,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "4146f0b40f77d836e066b6e33548668c8773d73e974b02879b99f04896ca074c",
+          "bytes": 576102
+        }
+      },
+      "source": {
+        "history_item_id": "LDKhKCeznI4vDV3WKyln",
+        "model_id": "eleven_v4",
+        "voice_id": "jvcMcno3QtjOzGtfpjoI",
+        "voice_name": "David - Deep Documentary Narrator",
+        "generation_prompt": "[with quiet conviction] Greatness begins with the challenge you choose to face.",
+        "generation_created_at": "2026-12-12T21:14:44.586000+00:00",
+        "history_created_at": "2026-12-12T21:14:47+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "T03",
@@ -319,7 +1429,43 @@
       "master": "T03",
       "role": "Announcer",
       "text": "Next challenger… RAVE!",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R04/R04-05-T03.mp3",
+          "duration_seconds": 2.586122,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "51197cf5f4bfc69ec602e8fe0e0e4d88c991d9dfc11537fe3a6d1b9b8fd9ff85",
+          "bytes": 58731
+        },
+        "wav": {
+          "path": "audio/v1/voices/R04/R04-05-T03.wav",
+          "duration_seconds": 2.56,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "fb3ac7cbfb435124ecdc41e2a399174836aa3e1c67dda9e2cd7dbf17f920f1d5",
+          "bytes": 368742
+        }
+      },
+      "source": {
+        "history_item_id": "AuXr6A5B2Vg34HzDlkio",
+        "model_id": "eleven_v4",
+        "voice_id": "GyIXYY876myKNtA1j8NI",
+        "voice_name": "Tyler - Energetic Arena Announcer",
+        "generation_prompt": "[excited] Next challenger… RAVE!",
+        "generation_created_at": "2026-12-12T21:14:47.258000+00:00",
+        "history_created_at": "2026-12-12T21:14:51+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "T04",
@@ -329,7 +1475,43 @@
       "master": "T04",
       "role": "Announcer",
       "text": "Challengers, prepare yourselves!",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R04/R04-06-T04.mp3",
+          "duration_seconds": 2.507755,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "93a15c0ae5717f19ade1166ce414f02c52c92635ca8097a38394a1d7f4dfaf17",
+          "bytes": 57478
+        },
+        "wav": {
+          "path": "audio/v1/voices/R04/R04-06-T04.wav",
+          "duration_seconds": 2.48,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "930e30b91869f00b1e6e6de3a8aec79986bad5e696aa0f99d1b8e7430bcac002",
+          "bytes": 357222
+        }
+      },
+      "source": {
+        "history_item_id": "ATVUTqmCDSMHP7INarGO",
+        "model_id": "eleven_v4",
+        "voice_id": "GyIXYY876myKNtA1j8NI",
+        "voice_name": "Tyler - Energetic Arena Announcer",
+        "generation_prompt": "[commanding] Challengers, prepare yourselves!",
+        "generation_created_at": "2026-12-12T21:14:49.810000+00:00",
+        "history_created_at": "2026-12-12T21:14:53+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     },
     {
       "id": "T05",
@@ -339,7 +1521,54 @@
       "master": "T05",
       "role": "Announcer",
       "text": "Three. Two. One.",
-      "status": "provider completed; binary not archived"
+      "status": "verified",
+      "files": {
+        "mp3": {
+          "path": "audio/v1/voices/R04/R04-07-T05.mp3",
+          "duration_seconds": 3.160816,
+          "codec": "mp3",
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 0,
+          "sha256": "e9d12bba00fa3a73f88544b36a2d857091c838d5ff85db083690c2eb332b5aa9",
+          "bytes": 67927
+        },
+        "wav": {
+          "path": "audio/v1/voices/R04/R04-07-T05.wav",
+          "duration_seconds": 3.12,
+          "codec": "pcm_s24le",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 24,
+          "sha256": "29ac375125a67209b34fa360c39315c5169ac6168f11a95e793b93c84349d2f2",
+          "bytes": 449382
+        }
+      },
+      "source": {
+        "history_item_id": "ILVSHprkht5OBDCjsgP2",
+        "model_id": "eleven_v4",
+        "voice_id": "GyIXYY876myKNtA1j8NI",
+        "voice_name": "Tyler - Energetic Arena Announcer",
+        "generation_prompt": "[measured] Three. Two. One.",
+        "generation_created_at": "2026-12-12T21:14:52.062000+00:00",
+        "history_created_at": "2026-12-12T21:14:54+00:00"
+      },
+      "verification": [
+        "exact tagged text and voice ID matched between Creative canvas and speech history",
+        "generation timestamps corroborated the match",
+        "FFprobe verified MP3 and WAV"
+      ]
     }
-  ]
+  ],
+  "delivery": {
+    "branch": "audio-v1",
+    "directory": "audio/v1/voices",
+    "verified_originals": 31,
+    "missing_originals": 0,
+    "verified_excerpts": 3,
+    "editing_format": "48 kHz, 24-bit PCM WAV",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1d40CaejddhEfHgZ1h6R7xsdCAD6aXI2n",
+    "drive_verified_files": 68,
+    "drive_verification": "File name, parent folder, MIME type, byte size, and SHA-256 confirmed from Drive metadata"
+  }
 }

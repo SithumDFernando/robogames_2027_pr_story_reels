@@ -15,5 +15,5 @@
 
 ## Audio V1 and current cross-branch handoff
 
-- See [voice inventory](audio/v1/VOICE_INVENTORY.md), [audio plan](audio/v1/PLAN.md) and [work summary](docs/06_WORK_SUMMARY.md). 31 unique recordings confirmed completed at provider; binaries not yet archived. No music or SFX generated. Use D01 and A01 masters for the three excerpt cues.
+- Audio V1 includes 31 verified Eleven v4 speech-history masters and three excerpts. Original MP3s and 48 kHz, 24-bit PCM WAV editing copies are in [audio/v1/voices](audio/v1/voices). The [voice inventory](audio/v1/VOICE_INVENTORY.md) records durations, hashes, and source matches. All 68 audio files were verified by SHA-256 in the [Drive voice archive](https://drive.google.com/drive/folders/1d40CaejddhEfHgZ1h6R7xsdCAD6aXI2n).
 - Audio changes belong on `audio-v1`. Reel 03 and 04 motion V1 source indexes reside on `reel-03-motion-v1` and `reel-04-motion-v1` respectively. Do not overwrite concurrent picture work. R01 v3 has clean and static-captioned versions; R02 v2, R03 v1 and R04 v1 are dialogue-caption-free. Next caption pass must be synchronized to recorded speech, with dynamic phrase/word highlighting reviewed by owner. Existing outro pending.
