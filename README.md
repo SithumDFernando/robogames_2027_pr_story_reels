@@ -29,6 +29,8 @@ A cinematic, four-part PR story series introducing the journeys of **Pico** and 
 
 ## Film Studio · Phase 1
 
+[Work summary and review template](docs/06_WORK_SUMMARY.md)
+
 The studio uses `review/manifest.json` to drive the React preview, Remotion compositions, and shot inspector. Each reel is a 1080 × 1920, 30 fps draft timeline.
 
 ### Run locally
@@ -56,7 +58,16 @@ The command writes `out/reel-01-the-last-hope.mp4` using H.264 and YUV 4:2:0. It
 npm run render -- --browser-executable=/usr/bin/chromium
 ```
 
-For a static export with subtitles off, append `--props='{"reelId":"R01","motion":false,"subtitles":false}'`. Keep the prop reel ID the same as the selected composition. The remaining composition IDs are `R02`, `R03` and `R04`.
+For a static export with subtitles off, append `--props='{"reelId":"R01","motion":false,"subtitles":false}'`. Keep the prop reel ID the same as the selected composition.
+
+To export the other three reels with the same settings, run these commands from the repository root:
+
+```sh
+npm run assets
+npx remotion render src/remotion.tsx R02 out/reel-02-the-answer.mp4 --codec=h264 --pixel-format=yuv420p --concurrency=2
+npx remotion render src/remotion.tsx R03 out/reel-03-the-uncharted-path.mp4 --codec=h264 --pixel-format=yuv420p --concurrency=2
+npx remotion render src/remotion.tsx R04 out/reel-04-the-first-challenge.mp4 --codec=h264 --pixel-format=yuv420p --concurrency=2
+```
 
 With FFmpeg installed, inspect the export:
 
