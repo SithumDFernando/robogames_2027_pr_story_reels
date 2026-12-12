@@ -40,7 +40,7 @@ The current checkpoint is the silent concept-art animatic pass with draft subtit
 
 The branch tip keeps one current export per reel under `reels/current/`. Install Git LFS and run `git lfs pull` to retrieve the MP4s if your checkout contains pointers.
 
-Save each new checkpoint in the Google Drive archive before replacing the corresponding current files at the same paths. The planned passes are concept-art animatics, motion within the keyframes, and voice. [Google Drive Animatics archive](https://drive.google.com/drive/folders/1RURlJ8uNJuaG1f3kgmmtPT10WdYyK-C5)
+Keep the four slideshow baselines in `reels/current/`. The approved clean and captioned animation exports have separate Drive folders. [Animated reel workflow and delivery locations](docs/08_ANIMATED_REEL_WORKFLOW.md)
 
 ## Film Studio · Phase 1
 

@@ -52,6 +52,11 @@
 - Revised five Pico shots after feedback on the arm interpolation. The new reach, press and release use isolated forearm and glove artwork over fixed room plates. Pico's console and council head movements use a separate helmet layer. The revision adds 25 pose samples across those shots. [Retakes and full shot index](../keyframes/motion-v3/)
 - The silent v3 review uses the v2 edit timing. Review the reach, contact and arm return from 00:37–00:45. [Drive review checkpoint](https://drive.google.com/drive/folders/1ojLA3lW-gNDymejyKbyo8jufF6jUm1fn)
 
+## Approved animated versions · The Last Hope
+
+- Published the approved v3 picture cut in separate clean and captioned editions. The clean closing hold uses the original artwork. The captioned edition uses the eight original Reel 01 captions with new cue timing and the scripted status card. Both versions run 1,804 frames at 30 fps.
+- Recorded the motion workflow, Drive delivery locations, and the Reel 02 handoff. [Animated reel workflow](08_ANIMATED_REEL_WORKFLOW.md)
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
