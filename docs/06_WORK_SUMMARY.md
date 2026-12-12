@@ -29,6 +29,14 @@
 - **00:16–00:19.** The antenna buckles and the outpost light fades as the threat’s optic brightens through the haze. [Antenna collapse](../reels/clips/R01-S03-SH03-antenna-collapse-v1.mp4)
 - Review whether the antenna collapse reads as the consequence of the impact on a phone. The sequence is available separately for review before insertion into the reel. [Drive sequence and individual clips](https://drive.google.com/drive/folders/1Mr4el5PGdN1x-q-CPlN-IoWn-rE2ESJ5)
 
+## Motion keyframe trial · The Last Hope
+
+- Created four portrait motion poses for each of the three shots previously tested in HeyGen. Each set was generated from its original clean plate. The twelve numbered PNGs are 468 × 832 review frames. [Pose sheets and PNG bundle](https://drive.google.com/drive/folders/1trlPml8JPWn_95ajTiqGD-V_SoMS0G34)
+- **R01-S01-SH01.** The foreground transport progresses along the curved roadway. [City opener poses](../keyframes/motion-v1/R01-S01-SH01)
+- **R01-S02-SH01.** Pico tilts toward the map, reacts as it brightens, then starts to settle. [Console poses](../keyframes/motion-v1/R01-S02-SH01)
+- **R01-S06-SH01.** The signal brightens, fires, and fades. [Transmission poses](../keyframes/motion-v1/R01-S06-SH01)
+- Use the four poses per shot as a starting point for the timing test. Check for background shifts or changes in the character and vehicles during playback before adding in-betweens or producing full-resolution replacements.
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
