@@ -486,7 +486,7 @@ def start_encoder(path, width, height):
     return subprocess.Popen(command, stdin=subprocess.PIPE)
 
 
-def render_shot(shot, start, end, poses_only):
+def render_shot(shot, start, end, poses_only, *, library=LIBRARY, output=OUT, draw_frame=None):
     title, action = BEATS[shot]
     shot_id = f"R02-{shot}"
     count = end-start
@@ -501,12 +501,14 @@ def render_shot(shot, start, end, poses_only):
         samples.update(range(lo, hi, 4))
     samples = sorted(frame for frame in samples if frame < count)
     intervals = dict(zip(samples, samples[1:] + [count]))
-    folder = LIBRARY / shot_id
+    folder = library / shot_id
     sources = [f"../{shot_id}_v001.png"]
     if shot.startswith(("S05", "S06")):
         sources = [f"../R02-{shot[:3]}-SH0{angle}_v001.png" for angle in (1, 2)]
-    clip = OUT / "shots" / f"{shot_id}.mp4"
-    draw_frame = renderer(shot)
+    clip = output / "shots" / f"{shot_id}.mp4"
+    original_hold = static and draw_frame is None
+    if draw_frame is None:
+        draw_frame = renderer(shot)
     poses = []
     process = None
     if not poses_only:
@@ -516,12 +518,12 @@ def render_shot(shot, start, end, poses_only):
         for frame in samples if poses_only else range(count):
             image = static_frame if static else draw_frame(frame/FPS)
             if frame in intervals:
-                if static:
+                if original_hold:
                     file = sources[0]
                 else:
                     folder.mkdir(parents=True, exist_ok=True)
                     file = f"{shot_id}/pose-{len(poses)+1:03d}.webp"
-                    image.save(LIBRARY / file, quality=87, method=3)
+                    image.save(library / file, quality=87, method=3)
                 poses.append({
                     "file": file, "shot_frame": frame, "reel_frame": start+frame,
                     "timecode": stamp(start+frame),

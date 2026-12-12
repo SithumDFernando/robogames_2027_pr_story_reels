@@ -63,6 +63,13 @@
 - Review the emerald distress call at 00:07, the open tournament decision and arena at 00:19–00:31, the gateway stabilizing at 00:36–00:41, and the separate gold reply departing at 00:41–00:49. The camera holds on fixed plates while figures, props, and light effects move. [Drive review checkpoint](https://drive.google.com/drive/folders/1XGFIE6IBT-1NU7T8k-F-L69rOAIZ-etd)
 - The [shot index](../keyframes/r02-motion-v1/shot-index.json) records 227 images over 13 shots. Run `python scripts/render-r02-motion.py` with Pillow, NumPy, SciPy, and FFmpeg to recreate the pose library, shot clips, and 1080 × 1920, 30 fps review MP4 under `out/r02-motion-v1/`.
 
+## Motion draft v2 · The Answer
+
+- At 00:04–00:07, a single push-in on the original avenue painting keeps the figures and props fixed in the image.
+- At 00:41–00:49, the gold orbit gathers around one carrier. Its wavefronts travel with it and leave a clean star field before the cut.
+- At 00:49, the scripted challenger invitation appears over the original closing artwork. The 55-second draft is silent with dialogue captions off. [Drive review checkpoint](https://drive.google.com/drive/folders/1zbcdsfFryaPf6xl6bOXfYMzMH7YKqadf)
+- The [v2 shot index](../keyframes/r02-motion-v2/shot-index.json) references v1 poses for the nine shots carried forward. Run `python scripts/render-r02-motion-v2.py` with the v1 dependencies and DejaVu Sans to rebuild the review MP4.
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
