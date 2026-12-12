@@ -1,0 +1,345 @@
+{
+  "flow_id": "RK5SAK0LEO0sC8ZyHFCu",
+  "recordings": [
+    {
+      "id": "N01",
+      "reel": "R01",
+      "filename": "R01-01-N01.mp3",
+      "generation_id": "cUJXrgRuLASZIibS9b5n",
+      "master": "N01",
+      "role": "Narrator",
+      "text": "In a universe built on curiosity, discovery was their greatest strength.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "N02",
+      "reel": "R01",
+      "filename": "R01-02-N02.mp3",
+      "generation_id": "a8fMGgJf6GxaQCDzvTXz",
+      "master": "N02",
+      "role": "Narrator",
+      "text": "But something had found their world.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "P01",
+      "reel": "R01",
+      "filename": "R01-03-P01.mp3",
+      "generation_id": "cjUgHO9CrIxuaCjYPEvQ",
+      "master": "P01",
+      "role": "Pico official A",
+      "text": "Our defenses won’t hold.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "P02",
+      "reel": "R01",
+      "filename": "R01-04-P02.mp3",
+      "generation_id": "HRz0VCa1w8HQXLvQIU7p",
+      "master": "P02",
+      "role": "Pico official B",
+      "text": "Is there anyone left who can help us?",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "P03",
+      "reel": "R01",
+      "filename": "R01-05-P03.mp3",
+      "generation_id": "HrrtU62vpi0Tcguz5iLH",
+      "master": "P03",
+      "role": "Pico",
+      "text": "Perhaps… not in this universe.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "P04",
+      "reel": "R01",
+      "filename": "R01-06-P04.mp3",
+      "generation_id": "4V1bB2uKvk3QFpFS1E8Y",
+      "master": "P04",
+      "role": "Pico official A",
+      "text": "Can you reach another universe?",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "P05",
+      "reel": "R01",
+      "filename": "R01-07-P05.mp3",
+      "generation_id": "SibEalSPy1nUQR8kJBQH",
+      "master": "P05",
+      "role": "Pico",
+      "text": "There’s only one way to find out.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "D01",
+      "reel": "R01",
+      "filename": "R01-08-D01.mp3",
+      "generation_id": "uhxZ5ikRlkENLqb9Zi16",
+      "master": "D01",
+      "role": "Pico",
+      "text": "To anyone receiving this transmission… our world is under threat. We are searching for a champion.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "N03",
+      "reel": "R02",
+      "filename": "R02-01-N03.mp3",
+      "generation_id": "NoXd16qVoBUZ8jxyI7bZ",
+      "master": "N03",
+      "role": "Narrator",
+      "text": "Beyond their stars lay another world. Here, greatness was earned.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "D01X",
+      "reel": "R02",
+      "filename": "R02-02-D01X.mp3",
+      "generation_id": null,
+      "master": "D01",
+      "role": "EXCERPT",
+      "text": "…our world is under threat. We are searching for a champion.",
+      "status": "excerpt pending"
+    },
+    {
+      "id": "R01",
+      "reel": "R02",
+      "filename": "R02-03-R01.mp3",
+      "generation_id": "QZJYWBwPxwfpQatMckiP",
+      "master": "R01",
+      "role": "Rave official",
+      "text": "Where did this come from?",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "R02",
+      "reel": "R02",
+      "filename": "R02-04-R02.mp3",
+      "generation_id": "rJAuZHHYPwmbA42sEj9O",
+      "master": "R02",
+      "role": "Rave scientist",
+      "text": "Beyond our universe. We’ve established contact.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "R03",
+      "reel": "R02",
+      "filename": "R02-05-R03.mp3",
+      "generation_id": "88HNOMY9xMniLh5KQaqy",
+      "master": "R03",
+      "role": "Rave leader",
+      "text": "Then we shall answer.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "R04",
+      "reel": "R02",
+      "filename": "R02-06-R04.mp3",
+      "generation_id": "fYT3yPZkoNsWWqqMW6xo",
+      "master": "R04",
+      "role": "Rave official",
+      "text": "But who will we send?",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "R05",
+      "reel": "R02",
+      "filename": "R02-07-R05.mp3",
+      "generation_id": "awA7QOyfKfYeC1DQjfaF",
+      "master": "R05",
+      "role": "Rave leader",
+      "text": "Let every challenger step forward. Let strength and skill decide our champion.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "S01",
+      "reel": "R02",
+      "filename": "R02-08-S01.mp3",
+      "generation_id": "A9WyC0RlhNO6KZecC5dI",
+      "master": "S01",
+      "role": "System",
+      "text": "Interdimensional gateway established.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "A01",
+      "reel": "R02",
+      "filename": "R02-09-A01.mp3",
+      "generation_id": "FuejwoNDcycaxj4GdI4M",
+      "master": "A01",
+      "role": "Rave leader",
+      "text": "Your call has been heard. The gateway is open. We will send you our champion.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "A01X",
+      "reel": "R03",
+      "filename": "R03-01-A01X.mp3",
+      "generation_id": null,
+      "master": "A01",
+      "role": "EXCERPT",
+      "text": "Your call has been heard.",
+      "status": "excerpt pending"
+    },
+    {
+      "id": "P06",
+      "reel": "R03",
+      "filename": "R03-02-P06.mp3",
+      "generation_id": "nzeGx69LgnE2z9sF0Unt",
+      "master": "P06",
+      "role": "Pico",
+      "text": "They answered…",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "S02",
+      "reel": "R03",
+      "filename": "R03-03-S02.mp3",
+      "generation_id": "Y25GqUmEgtz7gqyCgj3j",
+      "master": "S02",
+      "role": "System",
+      "text": "Unknown energy signature detected.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "P07",
+      "reel": "R03",
+      "filename": "R03-04-P07.mp3",
+      "generation_id": "wQDXiJnbydFDM7AXJiEd",
+      "master": "P07",
+      "role": "Pico",
+      "text": "It’s beyond the mapped regions.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "P08",
+      "reel": "R03",
+      "filename": "R03-05-P08.mp3",
+      "generation_id": "WPfsJmKZjWy4rLMj1Pum",
+      "master": "P08",
+      "role": "Pico official A",
+      "text": "Can you find it?",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "P09",
+      "reel": "R03",
+      "filename": "R03-06-P09.mp3",
+      "generation_id": "qp2qYS2iTuk2BKyXM55A",
+      "master": "P09",
+      "role": "Pico",
+      "text": "I can follow it.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "P10",
+      "reel": "R03",
+      "filename": "R03-07-P10.mp3",
+      "generation_id": "pXI3DJOJWCU5x7xktl2I",
+      "master": "P10",
+      "role": "Pico official A",
+      "text": "Find the gateway. Guide the champion home.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "P11",
+      "reel": "R03",
+      "filename": "R03-08-P11.mp3",
+      "generation_id": "ubtSiq1UWLKT6YWIFJ9l",
+      "master": "P11",
+      "role": "Pico",
+      "text": "Understood.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "S03",
+      "reel": "R03",
+      "filename": "R03-09-S03.mp3",
+      "generation_id": "yViRhPEV3EHYYqU9HwfB",
+      "master": "S03",
+      "role": "System",
+      "text": "Navigation systems online.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "N04",
+      "reel": "R03",
+      "filename": "R03-10-N04.mp3",
+      "generation_id": "kgjZ7n03xl6QbYltA2dy",
+      "master": "N04",
+      "role": "Narrator",
+      "text": "Some journeys begin without a map. They begin with the courage to explore.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "T01",
+      "reel": "R04",
+      "filename": "R04-01-T01.mp3",
+      "generation_id": "deHuLFOeVXnnkksCQKss",
+      "master": "T01",
+      "role": "Announcer",
+      "text": "Challengers from across our world, the time has come!",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "T02",
+      "reel": "R04",
+      "filename": "R04-02-T02.mp3",
+      "generation_id": "gFWaiiWSBZxNzol2yJK4",
+      "master": "T02",
+      "role": "Announcer",
+      "text": "Many will enter. Each will be tested. Only one will earn the title of champion.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "D01Y",
+      "reel": "R04",
+      "filename": "R04-03-D01Y.mp3",
+      "generation_id": null,
+      "master": "D01",
+      "role": "EXCERPT",
+      "text": "We are searching for a champion.",
+      "status": "excerpt pending"
+    },
+    {
+      "id": "N05",
+      "reel": "R04",
+      "filename": "R04-04-N05.mp3",
+      "generation_id": "WDbtFfIU3IkEZSCAInuo",
+      "master": "N05",
+      "role": "Narrator",
+      "text": "Greatness begins with the challenge you choose to face.",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "T03",
+      "reel": "R04",
+      "filename": "R04-05-T03.mp3",
+      "generation_id": "TAsWcvKdM66HZ3SJPkcl",
+      "master": "T03",
+      "role": "Announcer",
+      "text": "Next challenger… RAVE!",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "T04",
+      "reel": "R04",
+      "filename": "R04-06-T04.mp3",
+      "generation_id": "HaieU4APFz0GHHnIMi4m",
+      "master": "T04",
+      "role": "Announcer",
+      "text": "Challengers, prepare yourselves!",
+      "status": "provider completed; binary not archived"
+    },
+    {
+      "id": "T05",
+      "reel": "R04",
+      "filename": "R04-07-T05.mp3",
+      "generation_id": "gaJBaHDIitVmqAqxiGBZ",
+      "master": "T05",
+      "role": "Announcer",
+      "text": "Three. Two. One.",
+      "status": "provider completed; binary not archived"
+    }
+  ]
+}
