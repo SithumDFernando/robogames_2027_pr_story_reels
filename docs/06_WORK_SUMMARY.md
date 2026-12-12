@@ -57,6 +57,12 @@
 - Published the approved v3 picture cut in separate clean and captioned editions. The clean closing hold uses the original artwork. The captioned edition uses the eight original Reel 01 captions with new cue timing and the scripted status card. Both versions run 1,804 frames at 30 fps.
 - Recorded the motion workflow, Drive delivery locations, and the Reel 02 handoff. [Animated reel workflow](08_ANIMATED_REEL_WORKFLOW.md)
 
+## First uncaptioned motion draft · The Answer
+
+- Built a 55-second silent review from the original Reel 02 artwork and slideshow cut points. The end holds the original artwork for six seconds, with the official branded outro pending.
+- Review the emerald distress call at 00:07, the open tournament decision and arena at 00:19–00:31, the gateway stabilizing at 00:36–00:41, and the separate gold reply departing at 00:41–00:49. The camera holds on fixed plates while figures, props, and light effects move. [Drive review checkpoint](https://drive.google.com/drive/folders/1XGFIE6IBT-1NU7T8k-F-L69rOAIZ-etd)
+- The [shot index](../keyframes/r02-motion-v1/shot-index.json) records 227 images over 13 shots. Run `python scripts/render-r02-motion.py` with Pillow, NumPy, SciPy, and FFmpeg to recreate the pose library, shot clips, and 1080 × 1920, 30 fps review MP4 under `out/r02-motion-v1/`.
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
