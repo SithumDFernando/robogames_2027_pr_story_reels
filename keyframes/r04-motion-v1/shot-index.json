@@ -1,0 +1,1318 @@
+{
+  "version": "r04-motion-v1",
+  "reel": "R04",
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "frame_convention": "Zero-based. Starts inclusive, ends exclusive.",
+  "frame_count": 1650,
+  "duration_seconds": 55,
+  "dialogue_captions": false,
+  "has_audio": false,
+  "picture_file": "reel-04-the-first-challenge-motion-v1-silent.mp4",
+  "pose_size": [
+    540,
+    960
+  ],
+  "pose_count": 173,
+  "reference_art": [
+    "mascot imgs/Rave/Face.png",
+    "mascot imgs/Rave/1st.png",
+    "mascot imgs/Rave/symmetrical front facing.png",
+    "keyframes/R02-S04-SH01_v001.png",
+    "keyframes/R02-S04-SH02_v001.png",
+    "reels/current/reel-04-the-first-challenge.mp4"
+  ],
+  "ending": "3 / 2 / 1 at frames 1470 / 1500 / 1530. Scripted card from 1560. Approved outro unavailable at this checkpoint.",
+  "shots": [
+    {
+      "shot_id": "R04-S01-SH01",
+      "start_frame": 0,
+      "end_frame": 120,
+      "beat": "The tournament opens over the bronze city.",
+      "source_plates": [
+        "keyframes/R04-S01-SH01_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S01-SH01/pose-001.webp",
+          "absolute_frame": 0,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 3
+        },
+        {
+          "file": "R04-S01-SH01/pose-002.webp",
+          "absolute_frame": 3,
+          "shot_frame": 3,
+          "frames_until_next_pose_or_cut": 15,
+          "action": "first burst"
+        },
+        {
+          "file": "R04-S01-SH01/pose-003.webp",
+          "absolute_frame": 18,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S01-SH01/pose-004.webp",
+          "absolute_frame": 36,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S01-SH01/pose-005.webp",
+          "absolute_frame": 54,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S01-SH01/pose-006.webp",
+          "absolute_frame": 72,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S01-SH01/pose-007.webp",
+          "absolute_frame": 90,
+          "shot_frame": 90,
+          "frames_until_next_pose_or_cut": 9
+        },
+        {
+          "file": "R04-S01-SH01/pose-008.webp",
+          "absolute_frame": 99,
+          "shot_frame": 99,
+          "frames_until_next_pose_or_cut": 9,
+          "action": "final burst"
+        },
+        {
+          "file": "R04-S01-SH01/pose-009.webp",
+          "absolute_frame": 108,
+          "shot_frame": 108,
+          "frames_until_next_pose_or_cut": 12
+        }
+      ],
+      "clip_file": "R04-S01-SH01.mp4"
+    },
+    {
+      "shot_id": "R04-S01-SH02",
+      "start_frame": 120,
+      "end_frame": 210,
+      "beat": "Spectators move toward the open stadium.",
+      "source_plates": [
+        "keyframes/R04-S01-SH02_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S01-SH02/pose-001.webp",
+          "absolute_frame": 120,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S01-SH02/pose-002.webp",
+          "absolute_frame": 138,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 12
+        },
+        {
+          "file": "R04-S01-SH02/pose-003.webp",
+          "absolute_frame": 150,
+          "shot_frame": 30,
+          "frames_until_next_pose_or_cut": 6,
+          "action": "foreground step"
+        },
+        {
+          "file": "R04-S01-SH02/pose-004.webp",
+          "absolute_frame": 156,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S01-SH02/pose-005.webp",
+          "absolute_frame": 174,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S01-SH02/pose-006.webp",
+          "absolute_frame": 192,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 9
+        },
+        {
+          "file": "R04-S01-SH02/pose-007.webp",
+          "absolute_frame": 201,
+          "shot_frame": 81,
+          "frames_until_next_pose_or_cut": 9,
+          "action": "firework out"
+        }
+      ],
+      "clip_file": "R04-S01-SH02.mp4"
+    },
+    {
+      "shot_id": "R04-S02-SH01",
+      "start_frame": 210,
+      "end_frame": 270,
+      "beat": "An anonymous competitor closes a graphite fist.",
+      "source_plates": [
+        "keyframes/R04-S02-SH01_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S02-SH01/pose-001.webp",
+          "absolute_frame": 210,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 11
+        },
+        {
+          "file": "R04-S02-SH01/pose-002.webp",
+          "absolute_frame": 221,
+          "shot_frame": 11,
+          "frames_until_next_pose_or_cut": 7,
+          "action": "anticipation"
+        },
+        {
+          "file": "R04-S02-SH01/pose-003.webp",
+          "absolute_frame": 228,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 14
+        },
+        {
+          "file": "R04-S02-SH01/pose-004.webp",
+          "absolute_frame": 242,
+          "shot_frame": 32,
+          "frames_until_next_pose_or_cut": 4,
+          "action": "knuckles close"
+        },
+        {
+          "file": "R04-S02-SH01/pose-005.webp",
+          "absolute_frame": 246,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R04-S02-SH01/pose-006.webp",
+          "absolute_frame": 253,
+          "shot_frame": 43,
+          "frames_until_next_pose_or_cut": 11,
+          "action": "settle"
+        },
+        {
+          "file": "R04-S02-SH01/pose-007.webp",
+          "absolute_frame": 264,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 6
+        }
+      ],
+      "clip_file": "R04-S02-SH01.mp4"
+    },
+    {
+      "shot_id": "R04-S02-SH02",
+      "start_frame": 270,
+      "end_frame": 330,
+      "beat": "Graphite boot lifts, plants and takes weight.",
+      "source_plates": [
+        "keyframes/R04-S02-SH02_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S02-SH02/pose-001.webp",
+          "absolute_frame": 270,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 10
+        },
+        {
+          "file": "R04-S02-SH02/pose-002.webp",
+          "absolute_frame": 280,
+          "shot_frame": 10,
+          "frames_until_next_pose_or_cut": 8,
+          "action": "heel lift"
+        },
+        {
+          "file": "R04-S02-SH02/pose-003.webp",
+          "absolute_frame": 288,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 11
+        },
+        {
+          "file": "R04-S02-SH02/pose-004.webp",
+          "absolute_frame": 299,
+          "shot_frame": 29,
+          "frames_until_next_pose_or_cut": 5,
+          "action": "contact"
+        },
+        {
+          "file": "R04-S02-SH02/pose-005.webp",
+          "absolute_frame": 304,
+          "shot_frame": 34,
+          "frames_until_next_pose_or_cut": 2,
+          "action": "compression"
+        },
+        {
+          "file": "R04-S02-SH02/pose-006.webp",
+          "absolute_frame": 306,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 10
+        },
+        {
+          "file": "R04-S02-SH02/pose-007.webp",
+          "absolute_frame": 316,
+          "shot_frame": 46,
+          "frames_until_next_pose_or_cut": 8,
+          "action": "settle"
+        },
+        {
+          "file": "R04-S02-SH02/pose-008.webp",
+          "absolute_frame": 324,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 6
+        }
+      ],
+      "clip_file": "R04-S02-SH02.mp4"
+    },
+    {
+      "shot_id": "R04-S02-SH03",
+      "start_frame": 330,
+      "end_frame": 420,
+      "beat": "Anonymous competitors make final preparations.",
+      "source_plates": [
+        "keyframes/R04-S02-SH03_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S02-SH03/pose-001.webp",
+          "absolute_frame": 330,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S02-SH03/pose-002.webp",
+          "absolute_frame": 348,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 15
+        },
+        {
+          "file": "R04-S02-SH03/pose-003.webp",
+          "absolute_frame": 363,
+          "shot_frame": 33,
+          "frames_until_next_pose_or_cut": 3,
+          "action": "reach at rack"
+        },
+        {
+          "file": "R04-S02-SH03/pose-004.webp",
+          "absolute_frame": 366,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S02-SH03/pose-005.webp",
+          "absolute_frame": 384,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S02-SH03/pose-006.webp",
+          "absolute_frame": 402,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 18
+        }
+      ],
+      "clip_file": "R04-S02-SH03.mp4"
+    },
+    {
+      "shot_id": "R04-S03-SH01",
+      "start_frame": 420,
+      "end_frame": 570,
+      "beat": "Rave sits quietly. The green distress display brightens before he looks up.",
+      "source_plates": [
+        "keyframes/R04-S03-SH01_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S03-SH01/pose-001.webp",
+          "absolute_frame": 420,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S03-SH01/pose-002.webp",
+          "absolute_frame": 438,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S03-SH01/pose-003.webp",
+          "absolute_frame": 456,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S03-SH01/pose-004.webp",
+          "absolute_frame": 474,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S03-SH01/pose-005.webp",
+          "absolute_frame": 492,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 16
+        },
+        {
+          "file": "R04-S03-SH01/pose-006.webp",
+          "absolute_frame": 508,
+          "shot_frame": 88,
+          "frames_until_next_pose_or_cut": 2,
+          "action": "distress display"
+        },
+        {
+          "file": "R04-S03-SH01/pose-007.webp",
+          "absolute_frame": 510,
+          "shot_frame": 90,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S03-SH01/pose-008.webp",
+          "absolute_frame": 528,
+          "shot_frame": 108,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S03-SH01/pose-009.webp",
+          "absolute_frame": 546,
+          "shot_frame": 126,
+          "frames_until_next_pose_or_cut": 3
+        },
+        {
+          "file": "R04-S03-SH01/pose-010.webp",
+          "absolute_frame": 549,
+          "shot_frame": 129,
+          "frames_until_next_pose_or_cut": 15,
+          "action": "looks up"
+        },
+        {
+          "file": "R04-S03-SH01/pose-011.webp",
+          "absolute_frame": 564,
+          "shot_frame": 144,
+          "frames_until_next_pose_or_cut": 6
+        }
+      ],
+      "clip_file": "R04-S03-SH01.mp4"
+    },
+    {
+      "shot_id": "R04-S03-SH02",
+      "start_frame": 570,
+      "end_frame": 690,
+      "beat": "The green reflection catches Rave’s visor as he focuses.",
+      "source_plates": [
+        "keyframes/R04-S03-SH02_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S03-SH02/pose-001.webp",
+          "absolute_frame": 570,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S03-SH02/pose-002.webp",
+          "absolute_frame": 588,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 4
+        },
+        {
+          "file": "R04-S03-SH02/pose-003.webp",
+          "absolute_frame": 592,
+          "shot_frame": 22,
+          "frames_until_next_pose_or_cut": 14,
+          "action": "reflection crest"
+        },
+        {
+          "file": "R04-S03-SH02/pose-004.webp",
+          "absolute_frame": 606,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 9
+        },
+        {
+          "file": "R04-S03-SH02/pose-005.webp",
+          "absolute_frame": 615,
+          "shot_frame": 45,
+          "frames_until_next_pose_or_cut": 9,
+          "action": "focused hold"
+        },
+        {
+          "file": "R04-S03-SH02/pose-006.webp",
+          "absolute_frame": 624,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S03-SH02/pose-007.webp",
+          "absolute_frame": 642,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S03-SH02/pose-008.webp",
+          "absolute_frame": 660,
+          "shot_frame": 90,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S03-SH02/pose-009.webp",
+          "absolute_frame": 678,
+          "shot_frame": 108,
+          "frames_until_next_pose_or_cut": 12
+        }
+      ],
+      "clip_file": "R04-S03-SH02.mp4"
+    },
+    {
+      "shot_id": "R04-S04-SH01",
+      "start_frame": 690,
+      "end_frame": 810,
+      "beat": "Rave’s hand closes, making the decision visible.",
+      "source_plates": [
+        "keyframes/R04-S04-SH01_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S04-SH01/pose-001.webp",
+          "absolute_frame": 690,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 14
+        },
+        {
+          "file": "R04-S04-SH01/pose-002.webp",
+          "absolute_frame": 704,
+          "shot_frame": 14,
+          "frames_until_next_pose_or_cut": 4,
+          "action": "relaxed fingers"
+        },
+        {
+          "file": "R04-S04-SH01/pose-003.webp",
+          "absolute_frame": 708,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S04-SH01/pose-004.webp",
+          "absolute_frame": 726,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 17
+        },
+        {
+          "file": "R04-S04-SH01/pose-005.webp",
+          "absolute_frame": 743,
+          "shot_frame": 53,
+          "frames_until_next_pose_or_cut": 1,
+          "action": "fist closes"
+        },
+        {
+          "file": "R04-S04-SH01/pose-006.webp",
+          "absolute_frame": 744,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S04-SH01/pose-007.webp",
+          "absolute_frame": 752,
+          "shot_frame": 62,
+          "frames_until_next_pose_or_cut": 10,
+          "action": "settle"
+        },
+        {
+          "file": "R04-S04-SH01/pose-008.webp",
+          "absolute_frame": 762,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S04-SH01/pose-009.webp",
+          "absolute_frame": 780,
+          "shot_frame": 90,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S04-SH01/pose-010.webp",
+          "absolute_frame": 798,
+          "shot_frame": 108,
+          "frames_until_next_pose_or_cut": 12
+        }
+      ],
+      "clip_file": "R04-S04-SH01.mp4"
+    },
+    {
+      "shot_id": "R04-S04-SH02",
+      "start_frame": 810,
+      "end_frame": 930,
+      "beat": "Rave finishes rising and turns toward the lit tunnel.",
+      "source_plates": [
+        "keyframes/R04-S04-SH02_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S04-SH02/pose-001.webp",
+          "absolute_frame": 810,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S04-SH02/pose-002.webp",
+          "absolute_frame": 828,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S04-SH02/pose-003.webp",
+          "absolute_frame": 846,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 18,
+          "action": "rise complete"
+        },
+        {
+          "file": "R04-S04-SH02/pose-004.webp",
+          "absolute_frame": 864,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 11
+        },
+        {
+          "file": "R04-S04-SH02/pose-005.webp",
+          "absolute_frame": 875,
+          "shot_frame": 65,
+          "frames_until_next_pose_or_cut": 7,
+          "action": "turn toward door"
+        },
+        {
+          "file": "R04-S04-SH02/pose-006.webp",
+          "absolute_frame": 882,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 15
+        },
+        {
+          "file": "R04-S04-SH02/pose-007.webp",
+          "absolute_frame": 897,
+          "shot_frame": 87,
+          "frames_until_next_pose_or_cut": 3,
+          "action": "ready to leave"
+        },
+        {
+          "file": "R04-S04-SH02/pose-008.webp",
+          "absolute_frame": 900,
+          "shot_frame": 90,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S04-SH02/pose-009.webp",
+          "absolute_frame": 918,
+          "shot_frame": 108,
+          "frames_until_next_pose_or_cut": 12
+        }
+      ],
+      "clip_file": "R04-S04-SH02.mp4"
+    },
+    {
+      "shot_id": "R04-S05-SH01",
+      "start_frame": 930,
+      "end_frame": 1050,
+      "beat": "Low insert ties Rave’s forward motion to two distinct boot plants.",
+      "source_plates": [
+        "keyframes/R04-S05-SH01_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S05-SH01/pose-001.webp",
+          "absolute_frame": 930,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 4
+        },
+        {
+          "file": "R04-S05-SH01/pose-002.webp",
+          "absolute_frame": 934,
+          "shot_frame": 4,
+          "frames_until_next_pose_or_cut": 4,
+          "action": "weight back"
+        },
+        {
+          "file": "R04-S05-SH01/pose-003.webp",
+          "absolute_frame": 938,
+          "shot_frame": 8,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH01/pose-004.webp",
+          "absolute_frame": 946,
+          "shot_frame": 16,
+          "frames_until_next_pose_or_cut": 4
+        },
+        {
+          "file": "R04-S05-SH01/pose-005.webp",
+          "absolute_frame": 950,
+          "shot_frame": 20,
+          "frames_until_next_pose_or_cut": 4,
+          "action": "lead boot swing"
+        },
+        {
+          "file": "R04-S05-SH01/pose-006.webp",
+          "absolute_frame": 954,
+          "shot_frame": 24,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH01/pose-007.webp",
+          "absolute_frame": 962,
+          "shot_frame": 32,
+          "frames_until_next_pose_or_cut": 3
+        },
+        {
+          "file": "R04-S05-SH01/pose-008.webp",
+          "absolute_frame": 965,
+          "shot_frame": 35,
+          "frames_until_next_pose_or_cut": 4,
+          "action": "lead contact"
+        },
+        {
+          "file": "R04-S05-SH01/pose-009.webp",
+          "absolute_frame": 969,
+          "shot_frame": 39,
+          "frames_until_next_pose_or_cut": 1,
+          "action": "weight transfer"
+        },
+        {
+          "file": "R04-S05-SH01/pose-010.webp",
+          "absolute_frame": 970,
+          "shot_frame": 40,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH01/pose-011.webp",
+          "absolute_frame": 978,
+          "shot_frame": 48,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH01/pose-012.webp",
+          "absolute_frame": 986,
+          "shot_frame": 56,
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R04-S05-SH01/pose-013.webp",
+          "absolute_frame": 993,
+          "shot_frame": 63,
+          "frames_until_next_pose_or_cut": 1,
+          "action": "trail boot swing"
+        },
+        {
+          "file": "R04-S05-SH01/pose-014.webp",
+          "absolute_frame": 994,
+          "shot_frame": 64,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH01/pose-015.webp",
+          "absolute_frame": 1002,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH01/pose-016.webp",
+          "absolute_frame": 1010,
+          "shot_frame": 80,
+          "frames_until_next_pose_or_cut": 8,
+          "action": "trail contact"
+        },
+        {
+          "file": "R04-S05-SH01/pose-017.webp",
+          "absolute_frame": 1018,
+          "shot_frame": 88,
+          "frames_until_next_pose_or_cut": 6
+        },
+        {
+          "file": "R04-S05-SH01/pose-018.webp",
+          "absolute_frame": 1024,
+          "shot_frame": 94,
+          "frames_until_next_pose_or_cut": 2,
+          "action": "settle"
+        },
+        {
+          "file": "R04-S05-SH01/pose-019.webp",
+          "absolute_frame": 1026,
+          "shot_frame": 96,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH01/pose-020.webp",
+          "absolute_frame": 1034,
+          "shot_frame": 104,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH01/pose-021.webp",
+          "absolute_frame": 1042,
+          "shot_frame": 112,
+          "frames_until_next_pose_or_cut": 8
+        }
+      ],
+      "clip_file": "R04-S05-SH01.mp4"
+    },
+    {
+      "shot_id": "R04-S05-SH02",
+      "start_frame": 1050,
+      "end_frame": 1170,
+      "beat": "Rear view carries the walk toward the arena along the tunnel axis.",
+      "source_plates": [
+        "keyframes/R04-S05-SH02_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S05-SH02/pose-001.webp",
+          "absolute_frame": 1050,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH02/pose-002.webp",
+          "absolute_frame": 1058,
+          "shot_frame": 8,
+          "frames_until_next_pose_or_cut": 8,
+          "action": "anticipation"
+        },
+        {
+          "file": "R04-S05-SH02/pose-003.webp",
+          "absolute_frame": 1066,
+          "shot_frame": 16,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH02/pose-004.webp",
+          "absolute_frame": 1074,
+          "shot_frame": 24,
+          "frames_until_next_pose_or_cut": 2
+        },
+        {
+          "file": "R04-S05-SH02/pose-005.webp",
+          "absolute_frame": 1076,
+          "shot_frame": 26,
+          "frames_until_next_pose_or_cut": 6,
+          "action": "lead swing"
+        },
+        {
+          "file": "R04-S05-SH02/pose-006.webp",
+          "absolute_frame": 1082,
+          "shot_frame": 32,
+          "frames_until_next_pose_or_cut": 2
+        },
+        {
+          "file": "R04-S05-SH02/pose-007.webp",
+          "absolute_frame": 1084,
+          "shot_frame": 34,
+          "frames_until_next_pose_or_cut": 5,
+          "action": "lead contact"
+        },
+        {
+          "file": "R04-S05-SH02/pose-008.webp",
+          "absolute_frame": 1089,
+          "shot_frame": 39,
+          "frames_until_next_pose_or_cut": 1,
+          "action": "load"
+        },
+        {
+          "file": "R04-S05-SH02/pose-009.webp",
+          "absolute_frame": 1090,
+          "shot_frame": 40,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH02/pose-010.webp",
+          "absolute_frame": 1098,
+          "shot_frame": 48,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH02/pose-011.webp",
+          "absolute_frame": 1106,
+          "shot_frame": 56,
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R04-S05-SH02/pose-012.webp",
+          "absolute_frame": 1113,
+          "shot_frame": 63,
+          "frames_until_next_pose_or_cut": 1,
+          "action": "trail swing"
+        },
+        {
+          "file": "R04-S05-SH02/pose-013.webp",
+          "absolute_frame": 1114,
+          "shot_frame": 64,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH02/pose-014.webp",
+          "absolute_frame": 1122,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH02/pose-015.webp",
+          "absolute_frame": 1130,
+          "shot_frame": 80,
+          "frames_until_next_pose_or_cut": 2
+        },
+        {
+          "file": "R04-S05-SH02/pose-016.webp",
+          "absolute_frame": 1132,
+          "shot_frame": 82,
+          "frames_until_next_pose_or_cut": 6,
+          "action": "trail contact"
+        },
+        {
+          "file": "R04-S05-SH02/pose-017.webp",
+          "absolute_frame": 1138,
+          "shot_frame": 88,
+          "frames_until_next_pose_or_cut": 8,
+          "action": "load"
+        },
+        {
+          "file": "R04-S05-SH02/pose-018.webp",
+          "absolute_frame": 1146,
+          "shot_frame": 96,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH02/pose-019.webp",
+          "absolute_frame": 1154,
+          "shot_frame": 104,
+          "frames_until_next_pose_or_cut": 3
+        },
+        {
+          "file": "R04-S05-SH02/pose-020.webp",
+          "absolute_frame": 1157,
+          "shot_frame": 107,
+          "frames_until_next_pose_or_cut": 5,
+          "action": "approach hold"
+        },
+        {
+          "file": "R04-S05-SH02/pose-021.webp",
+          "absolute_frame": 1162,
+          "shot_frame": 112,
+          "frames_until_next_pose_or_cut": 8
+        }
+      ],
+      "clip_file": "R04-S05-SH02.mp4"
+    },
+    {
+      "shot_id": "R04-S05-SH03",
+      "start_frame": 1170,
+      "end_frame": 1290,
+      "beat": "Rave clears the threshold and gold light rises before the arena reverse.",
+      "source_plates": [
+        "keyframes/R04-S05-SH03_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S05-SH03/pose-001.webp",
+          "absolute_frame": 1170,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH03/pose-002.webp",
+          "absolute_frame": 1178,
+          "shot_frame": 8,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH03/pose-003.webp",
+          "absolute_frame": 1186,
+          "shot_frame": 16,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH03/pose-004.webp",
+          "absolute_frame": 1194,
+          "shot_frame": 24,
+          "frames_until_next_pose_or_cut": 2
+        },
+        {
+          "file": "R04-S05-SH03/pose-005.webp",
+          "absolute_frame": 1196,
+          "shot_frame": 26,
+          "frames_until_next_pose_or_cut": 6,
+          "action": "lead swing"
+        },
+        {
+          "file": "R04-S05-SH03/pose-006.webp",
+          "absolute_frame": 1202,
+          "shot_frame": 32,
+          "frames_until_next_pose_or_cut": 2
+        },
+        {
+          "file": "R04-S05-SH03/pose-007.webp",
+          "absolute_frame": 1204,
+          "shot_frame": 34,
+          "frames_until_next_pose_or_cut": 5,
+          "action": "threshold contact"
+        },
+        {
+          "file": "R04-S05-SH03/pose-008.webp",
+          "absolute_frame": 1209,
+          "shot_frame": 39,
+          "frames_until_next_pose_or_cut": 1,
+          "action": "load"
+        },
+        {
+          "file": "R04-S05-SH03/pose-009.webp",
+          "absolute_frame": 1210,
+          "shot_frame": 40,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH03/pose-010.webp",
+          "absolute_frame": 1218,
+          "shot_frame": 48,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH03/pose-011.webp",
+          "absolute_frame": 1226,
+          "shot_frame": 56,
+          "frames_until_next_pose_or_cut": 7
+        },
+        {
+          "file": "R04-S05-SH03/pose-012.webp",
+          "absolute_frame": 1233,
+          "shot_frame": 63,
+          "frames_until_next_pose_or_cut": 1,
+          "action": "trail swing"
+        },
+        {
+          "file": "R04-S05-SH03/pose-013.webp",
+          "absolute_frame": 1234,
+          "shot_frame": 64,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH03/pose-014.webp",
+          "absolute_frame": 1242,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH03/pose-015.webp",
+          "absolute_frame": 1250,
+          "shot_frame": 80,
+          "frames_until_next_pose_or_cut": 2
+        },
+        {
+          "file": "R04-S05-SH03/pose-016.webp",
+          "absolute_frame": 1252,
+          "shot_frame": 82,
+          "frames_until_next_pose_or_cut": 6,
+          "action": "crossing contact"
+        },
+        {
+          "file": "R04-S05-SH03/pose-017.webp",
+          "absolute_frame": 1258,
+          "shot_frame": 88,
+          "frames_until_next_pose_or_cut": 8,
+          "action": "load"
+        },
+        {
+          "file": "R04-S05-SH03/pose-018.webp",
+          "absolute_frame": 1266,
+          "shot_frame": 96,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH03/pose-019.webp",
+          "absolute_frame": 1274,
+          "shot_frame": 104,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S05-SH03/pose-020.webp",
+          "absolute_frame": 1282,
+          "shot_frame": 112,
+          "frames_until_next_pose_or_cut": 3
+        },
+        {
+          "file": "R04-S05-SH03/pose-021.webp",
+          "absolute_frame": 1285,
+          "shot_frame": 115,
+          "frames_until_next_pose_or_cut": 5,
+          "action": "light transition"
+        }
+      ],
+      "clip_file": "R04-S05-SH03.mp4"
+    },
+    {
+      "shot_id": "R04-S06-SH01",
+      "start_frame": 1290,
+      "end_frame": 1380,
+      "beat": "The reverse reveals the distance to the anonymous opponent. Both adjust stance.",
+      "source_plates": [
+        "keyframes/R04-S06-SH01_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S06-SH01/pose-001.webp",
+          "absolute_frame": 1290,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S06-SH01/pose-002.webp",
+          "absolute_frame": 1308,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 17
+        },
+        {
+          "file": "R04-S06-SH01/pose-003.webp",
+          "absolute_frame": 1325,
+          "shot_frame": 35,
+          "frames_until_next_pose_or_cut": 1,
+          "action": "Rave assesses"
+        },
+        {
+          "file": "R04-S06-SH01/pose-004.webp",
+          "absolute_frame": 1326,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S06-SH01/pose-005.webp",
+          "absolute_frame": 1344,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 2
+        },
+        {
+          "file": "R04-S06-SH01/pose-006.webp",
+          "absolute_frame": 1346,
+          "shot_frame": 56,
+          "frames_until_next_pose_or_cut": 16,
+          "action": "opponent responds"
+        },
+        {
+          "file": "R04-S06-SH01/pose-007.webp",
+          "absolute_frame": 1362,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 4
+        },
+        {
+          "file": "R04-S06-SH01/pose-008.webp",
+          "absolute_frame": 1366,
+          "shot_frame": 76,
+          "frames_until_next_pose_or_cut": 14,
+          "action": "wide brace"
+        }
+      ],
+      "clip_file": "R04-S06-SH01.mp4"
+    },
+    {
+      "shot_id": "R04-S06-SH02",
+      "start_frame": 1380,
+      "end_frame": 1470,
+      "beat": "Rave draws his weight back, plants his boot and loads into a ready stance.",
+      "source_plates": [
+        "keyframes/R04-S06-SH02_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S06-SH02/pose-001.webp",
+          "absolute_frame": 1380,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S06-SH02/pose-002.webp",
+          "absolute_frame": 1388,
+          "shot_frame": 8,
+          "frames_until_next_pose_or_cut": 3
+        },
+        {
+          "file": "R04-S06-SH02/pose-003.webp",
+          "absolute_frame": 1391,
+          "shot_frame": 11,
+          "frames_until_next_pose_or_cut": 5,
+          "action": "weight back"
+        },
+        {
+          "file": "R04-S06-SH02/pose-004.webp",
+          "absolute_frame": 1396,
+          "shot_frame": 16,
+          "frames_until_next_pose_or_cut": 6
+        },
+        {
+          "file": "R04-S06-SH02/pose-005.webp",
+          "absolute_frame": 1402,
+          "shot_frame": 22,
+          "frames_until_next_pose_or_cut": 2,
+          "action": "boot lifts"
+        },
+        {
+          "file": "R04-S06-SH02/pose-006.webp",
+          "absolute_frame": 1404,
+          "shot_frame": 24,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S06-SH02/pose-007.webp",
+          "absolute_frame": 1412,
+          "shot_frame": 32,
+          "frames_until_next_pose_or_cut": 1
+        },
+        {
+          "file": "R04-S06-SH02/pose-008.webp",
+          "absolute_frame": 1413,
+          "shot_frame": 33,
+          "frames_until_next_pose_or_cut": 5,
+          "action": "boot contact"
+        },
+        {
+          "file": "R04-S06-SH02/pose-009.webp",
+          "absolute_frame": 1418,
+          "shot_frame": 38,
+          "frames_until_next_pose_or_cut": 2,
+          "action": "compression"
+        },
+        {
+          "file": "R04-S06-SH02/pose-010.webp",
+          "absolute_frame": 1420,
+          "shot_frame": 40,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S06-SH02/pose-011.webp",
+          "absolute_frame": 1428,
+          "shot_frame": 48,
+          "frames_until_next_pose_or_cut": 1
+        },
+        {
+          "file": "R04-S06-SH02/pose-012.webp",
+          "absolute_frame": 1429,
+          "shot_frame": 49,
+          "frames_until_next_pose_or_cut": 7,
+          "action": "recovery"
+        },
+        {
+          "file": "R04-S06-SH02/pose-013.webp",
+          "absolute_frame": 1436,
+          "shot_frame": 56,
+          "frames_until_next_pose_or_cut": 5
+        },
+        {
+          "file": "R04-S06-SH02/pose-014.webp",
+          "absolute_frame": 1441,
+          "shot_frame": 61,
+          "frames_until_next_pose_or_cut": 3,
+          "action": "ready hold"
+        },
+        {
+          "file": "R04-S06-SH02/pose-015.webp",
+          "absolute_frame": 1444,
+          "shot_frame": 64,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S06-SH02/pose-016.webp",
+          "absolute_frame": 1452,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S06-SH02/pose-017.webp",
+          "absolute_frame": 1460,
+          "shot_frame": 80,
+          "frames_until_next_pose_or_cut": 8
+        },
+        {
+          "file": "R04-S06-SH02/pose-018.webp",
+          "absolute_frame": 1468,
+          "shot_frame": 88,
+          "frames_until_next_pose_or_cut": 2
+        }
+      ],
+      "clip_file": "R04-S06-SH02.mp4"
+    },
+    {
+      "shot_id": "R04-S06-SH03",
+      "start_frame": 1470,
+      "end_frame": 1560,
+      "beat": "Editorial 3, 2 and 1 over the visor. Cut away before the first strike.",
+      "source_plates": [
+        "keyframes/R04-S06-SH03_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-S06-SH03/pose-001.webp",
+          "absolute_frame": 1470,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 18,
+          "action": "3"
+        },
+        {
+          "file": "R04-S06-SH03/pose-002.webp",
+          "absolute_frame": 1488,
+          "shot_frame": 18,
+          "frames_until_next_pose_or_cut": 12
+        },
+        {
+          "file": "R04-S06-SH03/pose-003.webp",
+          "absolute_frame": 1500,
+          "shot_frame": 30,
+          "frames_until_next_pose_or_cut": 6,
+          "action": "2"
+        },
+        {
+          "file": "R04-S06-SH03/pose-004.webp",
+          "absolute_frame": 1506,
+          "shot_frame": 36,
+          "frames_until_next_pose_or_cut": 18
+        },
+        {
+          "file": "R04-S06-SH03/pose-005.webp",
+          "absolute_frame": 1524,
+          "shot_frame": 54,
+          "frames_until_next_pose_or_cut": 6
+        },
+        {
+          "file": "R04-S06-SH03/pose-006.webp",
+          "absolute_frame": 1530,
+          "shot_frame": 60,
+          "frames_until_next_pose_or_cut": 12,
+          "action": "1"
+        },
+        {
+          "file": "R04-S06-SH03/pose-007.webp",
+          "absolute_frame": 1542,
+          "shot_frame": 72,
+          "frames_until_next_pose_or_cut": 18
+        }
+      ],
+      "clip_file": "R04-S06-SH03.mp4"
+    },
+    {
+      "shot_id": "R04-END",
+      "start_frame": 1560,
+      "end_frame": 1650,
+      "beat": "Scripted title on the original closing artwork.",
+      "source_plates": [
+        "keyframes/R04-END_v001.png"
+      ],
+      "poses": [
+        {
+          "file": "R04-END/pose-001.webp",
+          "absolute_frame": 1560,
+          "shot_frame": 0,
+          "frames_until_next_pose_or_cut": 90,
+          "action": "THE CHALLENGE BEGINS"
+        }
+      ],
+      "clip_file": "R04-END.mp4"
+    }
+  ]
+}

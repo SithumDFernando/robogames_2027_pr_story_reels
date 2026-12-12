@@ -1,5 +1,11 @@
 # RoboGames 2027 · Work summary
 
+## First motion draft · The First Challenge
+
+- Reel 04 runs 55 seconds at 1080 × 1920 and 30 fps, with 1,650 frames, dialogue captions off, and no audio. The three-beat countdown leads to the scripted **THE CHALLENGE BEGINS** card at 00:52. The official branded outro remains pending. [Drive review checkpoint](https://drive.google.com/drive/folders/14XaYKf5gfLtOLRL73lCc91ci_p7JH47X)
+- At 00:31–00:43, Rave's boots lift, plant, and take weight across the approach and threshold. At 00:43–00:49, the fixed arena angles establish the space between the two competitors, then show Rave settling into his stance. The cut ends before combat.
+- Run `python scripts/render-r04-motion.py` with Pillow, NumPy, SciPy, DejaVu Sans, and FFmpeg to rebuild the 173 review poses, shot clips, and MP4 under `out/r04-motion-v1/`. The motion pass uses local compositing of the original artwork. [Renderer](../scripts/render-r04-motion.py) · [Shot index](../keyframes/r04-motion-v1/shot-index.json)
+
 ## From preproduction to the first animatics
 
 - Developed the series bible, screenplays for all four reels, and the shot prompt library. [Project files](../README.md#project-files)
