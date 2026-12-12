@@ -42,6 +42,11 @@
 - The pose library covers all 14 story shots in *The Last Hope*, with four numbered frames per shot. The three threat sets use frames from the reviewed local animation. The end card and outro are handled in the editor.
 - The shot-group index records the editing order from the opening city shot through the distress signal. It also describes the workflow for turning each shot into a silent clip and sequencing the clips in the editor. [Reel 01 pose library](../keyframes/motion-v1/README.md)
 
+## Silent picture draft v2 · The Last Hope
+
+- Built 232 story poses and one end-card image across 18 shots, including inserts for the outpost blackout, Pico losing the return, and the tower responding to his press. The shot index records the 30 fps picture timing and each image's provenance. [Pose library and shot index](../keyframes/motion-v2/)
+- The separate 60-second picture checkpoint uses a static status card as the ending. The baseline remains the current export while this pass is in review. [Drive review checkpoint](https://drive.google.com/drive/folders/1N2y9pYGeegBMnnfDrAvbWzrjGvTp5Gd9)
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
