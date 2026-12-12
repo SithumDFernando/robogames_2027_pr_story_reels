@@ -37,6 +37,11 @@
 - **R01-S06-SH01.** The signal brightens, fires, and fades. [Transmission poses](../keyframes/motion-v1/R01-S06-SH01)
 - Use the four poses per shot as a starting point for the timing test. Check for background shifts or changes in the character and vehicles during playback before adding in-betweens or producing full-resolution replacements.
 
+## Reel 01 picture assets for the clip pass
+
+- The pose library covers all 14 story shots in *The Last Hope*, with four numbered frames per shot. The three threat sets use frames from the reviewed local animation. The end card and outro are handled in the editor.
+- The shot-group index records the editing order from the opening city shot through the distress signal. It also describes the workflow for turning each shot into a silent clip and sequencing the clips in the editor. [Reel 01 pose library](../keyframes/motion-v1/README.md)
+
 ## Review note template
 
 Copy one entry per issue. Use the same entry to check the next render.
