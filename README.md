@@ -33,7 +33,7 @@ The studio uses `review/manifest.json` to drive the React preview, Remotion comp
 
 ### Run locally
 
-Use Node.js 22 or newer. From the repository root, on `film-studio-v01`:
+Use Node.js 22.12 or newer. From the repository root, on `film-studio-v01`:
 
 ```sh
 npm ci
